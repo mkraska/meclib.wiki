@@ -1,4 +1,4 @@
-## Qestion variables
+## Question variables
 
 ```
 M: matrix( [a], [b], [c] );
