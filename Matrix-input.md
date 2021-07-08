@@ -1,3 +1,9 @@
+## Qestion variables
+
+```
+M: matrix( [a], [b], [c] );
+```
+
 ## HTML template for question text
 ```
 <table border="0">
