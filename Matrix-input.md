@@ -12,8 +12,9 @@ M: matrix( [a, b], [c, d] );
    <td>\( \left[ \begin{array}{c} a & b \\ c & d \end{array} \right] = \) </td>
    <td>[[input:S_M]]</td>
    <td>\(\, optional unit\)</td>
+   <td>[[validation:S_M]]</td>
   </tr>
  </tbody>
 </table>
-<p>[[validation:S_M]] [[feedback:M]]</p>
+<p>[[feedback:M]]</p>
 ```
