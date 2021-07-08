@@ -1,7 +1,7 @@
 ## Question variables
 
 ```
-M: matrix( [a], [b], [c] );
+M: matrix( [a, b], [c, d] );
 ```
 
 ## HTML template for question text
@@ -9,7 +9,7 @@ M: matrix( [a], [b], [c] );
 <table border="0">
  <tbody>
   <tr>
-   <td>\( \left[ \begin{array}{c} a \\ b \\ c \end{array} \right] = \) </td>
+   <td>\( \left[ \begin{array}{c} a & b \\ c & d \end{array} \right] = \) </td>
    <td>[[input:S_M]]</td>
    <td>\(\, optional unit\)</td>
   </tr>
