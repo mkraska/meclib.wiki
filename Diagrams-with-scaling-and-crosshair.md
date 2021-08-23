@@ -4,6 +4,8 @@ If the optional `[fx,fy}` argument of "grid" is used, then the tick values at th
 
 The scaling can be conveyed to the crosshair object, where we also can set the decimal places of the co-ordinate infobox (appears when mouse is on crosshair)
 
+The spline objects are defined in terms of unscaled grid units. The style "pure" hides all items except the curve. Also highlighting is switched off in order to not expose the bounds of the individual splines to the user.
+
 ![](https://github.com/mkraska/meclib/blob/1d175b182567e6ae3e67c8f88ba4773b15b0bff0/iMecLib/diagram-demo.png)
 
     initdata: [ 
