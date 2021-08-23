@@ -18,3 +18,5 @@ The spline objects are defined in terms of unscaled grid units. The style "pure"
       [ "crosshair", "", [2,2], [0,0], [fx,fy], [2,1] ]
     ];
     init: stackjson_stringify(float(initdata));
+
+[diagram-demo.xml](https://github.com/mkraska/meclib/blob/main/iMecLib/diagram-demo.xml)
