@@ -1,9 +1,10 @@
 Interactive free body diagrams require a force and moment generator and eventually objects which can be activated and de-activated.
 
-In the image below you see a force generator, a moment generator, static (pre-defined, immutable) force and moment objects, as well as an interactively generated force and moment each. The option to delete objects is still missing at this stage.
+In the image below you see a force generator, a moment generator, static (pre-defined, immutable) force and moment objects, as well as an interactively generated force and moment each. 
 
 The generators consist of a name input box- It is pre-filled with a unique, unused name, which can be overwritten.
 New objects are created by simply dragging the gray arrow to some location on the canvas. 
+Objects are deleted by dragging at least one control point outside the canvas (drag the blue arrow).
 
 [jsfiddle](https://jsfiddle.net/vtmeq12x/18/)
 
