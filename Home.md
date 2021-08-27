@@ -12,8 +12,8 @@ This wiki covers
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
 - Question text authoring 
- - [[Matrix input]]
- - [[Randomized texts]]
- - [[Common format options]]
+    - [[Matrix input]]
+    - [[Randomized texts]]
+    - [[Common format options]]
 - Feedback generation with Maxima
 
