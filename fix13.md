@@ -1,0 +1,1 @@
+axial and angular support, floats in vertical direction for angle = 0
