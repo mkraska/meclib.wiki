@@ -23,7 +23,7 @@ The [["spline"]] objects are defined in terms of unscaled grid units. The style 
 
 [diagram-demo.xml](https://github.com/mkraska/meclib/blob/main/iMecLib/diagram-demo.xml)
 
-[diagram-demo.xml](https://github.com/mkraska/meclib/blob/main/iMecLib/diagram-demo.xml)
+[diagram-demo.xml](https://github.com/mkraska/meclib/iMecLib/diagram-demo.xml)
 
 ## Curves made with [["line"]]
 
