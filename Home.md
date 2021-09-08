@@ -19,11 +19,3 @@ This wiki covers
 - Feedback generation with Maxima
 
 [jsfiddle tryout](https://jsfiddle.net/vtmeq12x/33/)
-
-[Spline demo question](spline-demo.xml)
-
-![Spline Demo](https://github.com/mkraska/meclib/imeclib/spline-demo.png?raw=true "Screenshot from the spline demo question")
-
-[Diagram demo question with scaled axes and crosshair](diagram-demo.xml)
-
-[Demo question with editor for free body diagrams](fbd-demo.xml)
