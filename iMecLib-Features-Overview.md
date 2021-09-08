@@ -6,6 +6,8 @@ So the student can deactivate support elements ([[fix1]], [[fix12]], [[fix123]],
 
 Also, line loads ([[q]]) can be deactivated, this is useful if they are to be replaced by their resultant force.
 
+[[Interactive Free Body Diagrams]]
+
 ### Active and Inactive Forces and Moments
 
 [[force]] and [[moment]] objects can be active or inactive. The state can't be switched interactively by the student but is rather specified in the init variable.
@@ -13,6 +15,8 @@ Also, line loads ([[q]]) can be deactivated, this is useful if they are to be re
 Active forces/moments can be placed in the init configuration (then their name is fixed) or created by mouse drag from force/moment generator objects. Then the name can be specified before dragging. They can be deleted by dragging at least one point outside the window.
 
 So in order to change the name of a force/moment, delete the existing one and create a new one with the correct name.  
+
+[[Interactive Free Body Diagrams]]
 
 ### Interactive Splines
 
@@ -22,6 +26,8 @@ function value and the slope at the boundaries of a segment.
 Double click shows/hides the control points. 
 
 If the initial state is set to "pure", the spline is just a segment of the curve for graph display. This is just an alternative to the [[line]] object, which can be used to display arbitrary curves, specified by lists of x and y values
+
+[[Diagrams with scaling and crosshair]]
 
 ### Cross hair
 
