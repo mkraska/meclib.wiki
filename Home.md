@@ -8,6 +8,7 @@ In both versions, the graphics is populated by providing a list of lists in the 
 
 This wiki covers
 - Use of MecLib/iMecLib
+     + [[Object reference]]
      + [[Diagrams with scaling and crosshair]]
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
