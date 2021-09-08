@@ -11,6 +11,9 @@
 | [["crosshair"]] |x       | Movable |
 | [["dashpot"]]  |x       | x       |
 | [["dim"]]      |x       |         |
+| [["dir"]]      |x       | x       |
+| [["disp"]]     |x       | x       |
+| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]]      |x       | Switchable |
 | [["node"]]     |x       |         |
 | [["point"]]    |x       |         |
 | [["polygon"]]  |x       |         |
