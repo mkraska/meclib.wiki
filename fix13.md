@@ -1,4 +1,4 @@
-[ "fix13", "name", [x, y], angle, state ]
+`[ "fix13", "name", [x, y], angle, state ]`
 
 axial and angular support, floats in vertical direction for angle = 0°
 
