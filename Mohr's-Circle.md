@@ -1,6 +1,6 @@
 ![](https://github.com/mkraska/meclib/blob/08ca1b60b428a72bdbbe68f762613732a0145261/iMecLib/Mohr.png)
 
-The student can move the circle and the line for the 1-axis using the red points. This is done using the special purpose objects "circle2p" and "line2p". They return their point co-ordinates in the `names` input field.
+The student can move the circle and the line for the 1-axis using the red points. This is done using the special purpose objects [[circle2p]] and [[line2p]]. They return their point co-ordinates in the `names` input field.
 
 ```
 f:50;
