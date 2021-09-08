@@ -1,0 +1,8 @@
+`[ "fix12", "name", [x, y], angle, state ]`
+
+fixed bearing with label, horizontal base line for angle = 0
+
+- `"name"` label, typeset in MathJax math mode.
+- `[x, y]` pivot point
+- `angle `angle counter-clockwise from horizontal direction, in °
+- `state` (optional, default: `"locked"`) `"hide"` or `"show"`. If missing, object can't be switched interactively.
