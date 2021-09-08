@@ -21,15 +21,19 @@ function value and the slope at the boundaries of a segment.
 
 Double click shows/hides the control points. 
 
-If the initial state is set to "pure", the spline is just a segment of the curve for graph display.
+If the initial state is set to "pure", the spline is just a segment of the curve for graph display. This is just an alternative to the [[line]] object, which can be used to display arbitrary curves, specified by lists of x and y values
 
 ### Cross hair
 
 The [[crosshair]] object is a movable crosshair with coordinate display for reading off values from diagrams.
 
+[[Diagrams with scaling and crosshair]]
+
 ### Axes Scaling
 
 The [[grid]] object can be used to provide fixed scales for the tick labels. Scaling is also available for the [[spline]] and [[crosshair]] objects. Yet the question author has to take care of the consistency of the scales.
+
+[[Diagrams with scaling and crosshair]]
 
 ### Objects for Mohr's Circle.
 
