@@ -2,7 +2,7 @@
 
 If the optional `[fx,fy}` argument of [["grid"]] is used, then the tick values at the axes are scaled accordingly. These axes are drawn if their labels are non-empty. Here we use just a space character because the default label positioning is inappropriate. 
 
-The scaling can be conveyed to the crosshair object, where we also can set the decimal places of the co-ordinate infobox (appears when mouse is on crosshair)
+The scaling can be conveyed to the [["crosshair"]] object, where we also can set the decimal places of the co-ordinate infobox (appears when mouse is on crosshair)
 
 ## Curves made with [["spline"]]
 
