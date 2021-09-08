@@ -44,3 +44,5 @@ The [[grid]] object can be used to provide fixed scales for the tick labels. Sca
 ### Objects for Mohr's Circle.
 
 The objects [[circle2p]] and [[line2p]] are meant for interactive sketches of Mohr's circle (graphical solution of 2D eigenvalue problem)
+
+[[Mohr's Circle]]
