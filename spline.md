@@ -1,0 +1,9 @@
+`[ "spline", "eqn", [X0, Y0], [x1, y1], [x2,y2], [xt1, yt1], [xt2,yt2], style, status ]`
+
+ linear/quadratic/cubic spline for interactive function graphing.
+
+- `[X01,Y01]` origin of the local (unscaled) system. The other points are given in this local system. Note that the dynamic display of co-ordinates uses the local system. [[grid]] scaling is not respected.
+- `[x1, y1], [x2,y2]` start and end points.
+- `[xt1, yt1], [xt2, yt2]` points to define the respective tangent directions. Points are only visible in active state. If they coincide with the boundary points, no tangent condition is assumed and a quadratic or linear spline is drawn.
+- `style` currently ignored
+- `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in red. "pure" plots only the curve and switches off highlighting.
