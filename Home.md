@@ -22,7 +22,7 @@ This wiki covers
 
 [Spline demo question](spline-demo.xml)
 
-![Spline Demo](spline-demo.png?raw=true "Screenshot from the spline demo question")
+![Spline Demo](https://github.com/mkraska/meclib/imeclib/spline-demo.png?raw=true "Screenshot from the spline demo question")
 
 [Diagram demo question with scaled axes and crosshair](diagram-demo.xml)
 
