@@ -4,7 +4,7 @@
 | [["angle"]], [["angle1"]], [["angle2"]]  |x       | x       |
 | [["bar"]]      |x       | Switchable |
 | [["beam"]]     |x       | Switchable |
-| [["circle"]]   |x       |         |
+| [["circle"]]   |x       |  x      |
 | [["circle2p"]] |        | Movable |
 | [["crosshair"]] |x       | Movable |
 | [["dashpot"]]  |x       | x       |
