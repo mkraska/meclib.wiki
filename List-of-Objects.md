@@ -1,7 +1,7 @@
 
 | Object         | MecLib | iMecLib |
 |--------        |--------|---------|
-| [["angle"]], [["angle1"]], [["angle2"]]  |x       |         |
+| [["angle"]], [["angle1"]], [["angle2"]]  |x       | x       |
 | [["bar"]]      |x       | Switchable |
 | [["beam"]]     |x       | Switchable |
 | [["circle"]]   |x       |         |
