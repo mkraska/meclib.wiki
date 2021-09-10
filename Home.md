@@ -27,6 +27,12 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     ```
 In both versions, the graphics is populated by providing a list of lists in the question variables.
 
+    initdata: [
+      [ "grid", "x","y", -5,5,-4,5, 50 ],
+      ...
+    ];
+    init: stackjson_stringify(initdata);
+
 This wiki covers
 - Use of MecLib/iMecLib
      + [[List of Objects]]
