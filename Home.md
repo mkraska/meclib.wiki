@@ -45,4 +45,4 @@ This wiki covers
     - [[Common format options]]
 - Feedback generation with Maxima
 
-[jsfiddle tryout](https://jsfiddle.net/vtmeq12x/33/)
+[jsfiddle tryout](https://jsfiddle.net/Lotbzdv9/4/)
