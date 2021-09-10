@@ -8,7 +8,7 @@
 | [["circle2p"]] |        | Movable |
 | [["crosshair"]] |x       | Movable |
 | [["dashpot"]]  |x       | x       |
-| [["dim"]]      |x       |         |
+| [["dim"]]      |x       | x       |
 | [["dir"]]      |x       | x       |
 | [["disp"]]     |x       | x       |
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]]      |x       | Switchable |
@@ -21,14 +21,14 @@
 | [["mass"]]     |x       | x       |
 | [["moment"]]   |x       | Movable |
 | [["momentGen"]] |        | Generator |
-| [["node"]]     |x       |         |
-| [["point"]]    |x       |         |
-| [["polygon"]]  |x       |         |
+| [["node"]]     |x       | x       |
+| [["point"]]    |x       | x       |
+| [["polygon"]]  |x       | x       |
 | [["q"]]        |x       | Switchable |
-| [["rope"]]     |x       |         |
-| [["rot"]]      |x       |         |
+| [["rope"]]     |x       | x       |
+| [["rot"]]      |x       | x       |
 | [["spline"]]   |x       | Movable |
-| [["springc"]]  |x       |         |
+| [["springc"]]  |x       | x       |
 | [["springt"]]  |x       | x       |
 | [["wall"]]     |x       | x       |
 
