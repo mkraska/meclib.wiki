@@ -34,7 +34,7 @@ In both versions, the graphics is populated by providing a list of lists in the 
     init: stackjson_stringify(initdata);
 
 This wiki covers
-- Use of MecLib/iMecLib
+- Use of MecLib
      + [[List of Objects]]
      + [[Diagrams with scaling and crosshair]]
      + [[Interactive Free Body Diagrams]]
