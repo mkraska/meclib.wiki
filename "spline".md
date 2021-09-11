@@ -6,4 +6,4 @@
 - `[x1, y1], [x2,y2]` start and end points.
 - `[xt1, yt1], [xt2, yt2]` points to define the respective tangent directions. Points are only visible in active state. If they coincide with the boundary points, no tangent condition is assumed and a quadratic or linear spline is drawn.
 - `style` currently ignored
-- `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in red. "pure" plots only the curve and switches off highlighting.
+- `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in blue. "pure" plots only the curve and switches off highlighting.
