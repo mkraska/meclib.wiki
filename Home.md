@@ -1,8 +1,7 @@
 MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
 - **Interactive mode**: modifications by the user are stored in the STACK input field `objects` and data for support of assessment is stored in input field `names`
-  - copy `meclib.js` to the question variables
-  - add the following lines on top of the inserted block:
+  - add the following lines to question text block:
     ```
     <p hidden>[[input:objects]] [[validation:objects]]</p>
     <p hidden>[[input:names]] [[validation:names]] </p>
@@ -12,14 +11,18 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
+
+    // insert meclib.js here
+
+    [[/jsxgraph]]
     ```
+  - insert `meclib.js` at the indicated location
   - Specify properties of the input fields: 
      - `objects` type: string, no validation
      - `names` type: algebraic, no validation
 
 - **Non-interactive mode**: Modifications, if possible, aren't stored
-  - copy `meclib.js` to the question variables
-  - add the following lines on top of the inserted block:
+  - add the following lines to question text block:
     ```
     [[jsxgraph width='250px' height='250px' ]] 
     var mode  = "STACK";
@@ -28,7 +31,13 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
+
+    // insert meclib.js here
+
+    [[/jsxgraph]]
     ```
+  - insert `meclib.js` at the indicated location
+
 In both versions, the graphics is populated by providing a list of lists in the question variables.
 
     initdata: [
