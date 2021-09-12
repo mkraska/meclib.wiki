@@ -6,7 +6,7 @@ In the image below you see a force generator, a moment generator, static (pre-de
 
 The generators consist of a name input box- It is pre-filled with a unique, unused name, which can be overwritten.
 New objects are created by simply dragging the gray arrow to some location on the canvas. 
-Objects are deleted by dragging at least one control point outside the canvas (drag the blue arrow).
+Objects are deleted by doubleclicking the arrow.
 
 [jsfiddle](https://jsfiddle.net/vtmeq12x/18/)
 
