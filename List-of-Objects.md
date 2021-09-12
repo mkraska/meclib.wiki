@@ -4,10 +4,10 @@
 | [["angle"]], [["angle1"]], [["angle2"]]  | label string |
 | [["bar"]]       | Switchable    | state             |
 | [["beam"]]      | Switchable    | state             |
-| [["circle"]]    |               | label string      |
+| [["circle"]]    | Switchable    | state             |
 | [["circle2p"]]  | Movable       | [x1,y1],[x2,y2]   |
 | [["crosshair"]] | Movable       | 0                 |
-| [["dashpot"]]   |               | label string      |
+| [["dashpot"]]   | Switchable    | state             |
 | [["dim"]]       |               | label string      |
 | [["dir"]]       |               | label string      |
 | [["disp"]]      |               | label string      |
@@ -23,12 +23,12 @@
 | [["momentGen"]] | Generator     | 0                 | 
 | [["node"]]      |               | label string      |
 | [["point"]]     |               | label string      |
-| [["polygon"]]   |               | 0                 |
+| [["polygon"]]   | Switchable    | state             |
 | [["q"]]         | Switchable    | state             |
-| [["rope"]]      |               | label string      |
+| [["rope"]]      | Switchable    | state             |
 | [["rot"]]       |               | label string      |
 | [["spline"]]    | Movable       | expression f(x)   |
-| [["springc"]]   |               | label string      |
-| [["springt"]]   |               | label string      |
-| [["wall"]]      |               | 0                 |
+| [["springc"]]   | Switchable    | state             |
+| [["springt"]]   | Switchable    | state             |
+| [["wall"]]      | Switchable    | state             |
 
