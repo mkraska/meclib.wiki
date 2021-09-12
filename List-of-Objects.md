@@ -24,7 +24,7 @@
 | [["node"]]      |               | label string      |
 | [["point"]]     |               | label string      |
 | [["polygon"]]   | Switchable    | state             |
-| [["q"]]         | Switchable    | state             |
+| [["q"]]         | Switchable    | "show" or list of load indices if hidden |
 | [["rope"]]      | Switchable    | state             |
 | [["rot"]]       |               | label string      |
 | [["spline"]]    | Movable       | expression f(x)   |
