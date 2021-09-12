@@ -9,6 +9,8 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     [[jsxgraph width='500px' height='400px' input-ref-objects="stateRef" input-ref-names="fbd_names" ]]
     var mode  = "STACK";
     const initstring = {#init#};
+    const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
+      anchorX:'left', anchorY:'middle'}};
     // End of STACK header
     ```
   - Specify properties of the input fields: 
@@ -23,6 +25,8 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     var mode  = "STACK";
     var stateRef;
     const initstring = {#init#};
+    const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
+      anchorX:'left', anchorY:'middle'}};
     // End of STACK header
     ```
 In both versions, the graphics is populated by providing a list of lists in the question variables.
