@@ -1,7 +1,7 @@
 MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
 - **Interactive mode**: modifications by the user are stored in the STACK input field `objects` and data for support of assessment is stored in input field `names`
-  - add the following lines to question text block:
+  - add the following lines to the question text:
     ```
     <p hidden>[[input:objects]] [[validation:objects]]</p>
     <p hidden>[[input:names]] [[validation:names]] </p>
@@ -22,7 +22,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
      - `names` type: algebraic, no validation
 
 - **Non-interactive mode**: Modifications, if possible, aren't stored
-  - add the following lines to question text block:
+  - add the following lines to the question text:
     ```
     [[jsxgraph width='250px' height='250px' ]] 
     var mode  = "STACK";
