@@ -58,7 +58,7 @@ This wiki covers
     - [[Randomized texts]]
     - [[Common format options]]
     - [[Units Overview]]
-    - [[Interactive Diagrams with Background Images]]
+    - [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 
