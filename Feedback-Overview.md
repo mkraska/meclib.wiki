@@ -19,7 +19,7 @@
 ### Feedback for interactive graphical input
 
 - [[Sums of Forces and Moments]]
-- values and slope of splines, see below.
+- [[Values and Slope of Splines]]
 
 ### Input and validation issues
 
