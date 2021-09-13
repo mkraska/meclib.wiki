@@ -58,5 +58,6 @@ This wiki covers
     - [[Randomized texts]]
     - [[Common format options]]
 - Feedback generation with Maxima
+    - [[Feedback Overview]]
 
 [jsfiddle tryout](https://jsfiddle.net/swguer4p/27/)
