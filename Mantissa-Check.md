@@ -1,3 +1,6 @@
+Procedure based on this [forum discussion](https://moodle.org/mod/forum/discuss.php?d=414968), MantissaOK)
+
+
 ### Question variables
 
     ra(x,y):=stack_units_nums(stack_unit_si_to_si_base(x))/stack_units_nums(stack_unit_si_to_si_base(y));
