@@ -1,5 +1,3 @@
-### Generic Validation Feedback
-
 This feedback is to incicate the recognized replacement relations in free body diagrams. All de-activated objects are checked for forces or moments close to them.
 
 In order to identify the replaced items for the user, a list of textual descriptions has to be provided.
@@ -27,3 +25,23 @@ init: stackjson_stringify(float(initdata));
 description: initdata;
 description[9]: "Streckenlast zwischen A und B";
 ```
+
+### PRT
+
+Feedback variables
+```
+text:"Folgende Elemente wurden ersetzt: <br><ul>";
+for i:1 thru length(names)  do 
+  if   is( listp(names[i]) ) then (  
+    text: sconcat(text, "<li>", description[i], " durch "),
+    for j:1 thru length(names[i]) do 
+      text: sconcat(text, "\\(", string(names[ names[i][j]+1 ]), "\\), "),
+    text: sconcat(substring(text,1,slength(text)-1), "</li>" ),
+text: sconcat(text, "</ul>" )         
+);
+```
+
+
+Format: Formative
+
+Answer test:
