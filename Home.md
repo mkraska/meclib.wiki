@@ -9,7 +9,7 @@ This wiki covers
      + [[Mohr's Circle]] 
 - Question authoring 
     - [[Maxima Naming Restrictions]]
-    - [[Matrix input]]
+    - [[Matrix input]]/[[Matrix Feedback]]
     - [[Randomized texts]]
     - [[Common format options]]
     - [[Units Overview]]
