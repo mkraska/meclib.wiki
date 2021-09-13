@@ -8,6 +8,7 @@ This wiki covers
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
 - Question authoring 
+    - [[Maxima Naming Restrictions]]
     - [[Matrix input]]
     - [[Randomized texts]]
     - [[Common format options]]
