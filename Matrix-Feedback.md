@@ -1,9 +1,15 @@
+### Input 
 
-<h4>Input S_R</h4>
-<p>Input type: Matrix</p>
-<p>Model answer: R</p>
-<h4>Potential response tree R</h4>
-<p>Format: Compact</p>
-<p>Answer test: AlgEqiv</p>
-<p>Sans: S_R</p>
-<p>Tans: R</p>
+| Field | Value
+|--|-- 
+| Input type | Matrix
+| Model answer | Matrix variable
+
+### Potential response tree
+
+| Field | Value
+|--|-- 
+| Format | Compact
+| Answer test | AlgEqiv
+| SAns| `S_<name>`
+| TAns | `<namw>`
