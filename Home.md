@@ -17,4 +17,4 @@ This wiki covers
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 
-[jsfiddle tryout](https://jsfiddle.net/swguer4p/27/)
+[jsfiddle tryout](https://jsfiddle.net/yjwa3kzv/2/)
