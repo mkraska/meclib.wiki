@@ -1,4 +1,4 @@
-# Feedback 
+Here we collect procedures for creating feedback in STACK questions (with or without MecLib).
 
 ### Feedback for numeric input
 
