@@ -3,6 +3,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 ### Feedback for numeric input
 
 - [[Value Less or Greater than Expected]] 
+- [[Feedback on Numeric Precision]]
 
 ### Feedback for numeric input with units
 
