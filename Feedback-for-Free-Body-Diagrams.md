@@ -1,0 +1,10 @@
+### Activation/Deactivation 
+
+`is(names[n]="show"` is true if element with index n is activated and false if not.
+
+This can be used to check if all supports or distributed loads are de-activated.
+
+### Attached Forces and Moments
+
+if a de-activated element has active forces or moments nearby, a list of indices is returned in the `names` list
+
