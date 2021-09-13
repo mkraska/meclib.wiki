@@ -1,4 +1,4 @@
-Procedure based on this [forum discussion](https://moodle.org/mod/forum/discuss.php?d=414968), MantissaOK)
+Procedure based on this [forum discussion](https://moodle.org/mod/forum/discuss.php?d=414968).
 
 
 ### Question variables
