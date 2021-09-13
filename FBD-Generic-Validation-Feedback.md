@@ -23,6 +23,9 @@ initdata: [
 init: stackjson_stringify(float(initdata));
 
 description: initdata;
+description[5]: "Stab BC";
+description[6]: "Festlager bei A";
+description[7]: "Festlager bei C";
 description[9]: "Streckenlast zwischen A und B";
 ```
 
@@ -30,18 +33,20 @@ description[9]: "Streckenlast zwischen A und B";
 
 Feedback variables
 ```
-text:"Folgende Elemente wurden ersetzt: <br><ul>";
+text:"";
 for i:1 thru length(names)  do 
   if   is( listp(names[i]) ) then (  
     text: sconcat(text, "<li>", description[i], " durch "),
     for j:1 thru length(names[i]) do 
       text: sconcat(text, "\\(", string(names[ names[i][j]+1 ]), "\\), "),
-    text: sconcat(substring(text,1,slength(text)-1), "</li>" ),
-text: sconcat(text, "</ul>" )         
-);
+    text: sconcat(substring(text,1,slength(text)-1), "</li>" ));
+if  is(slength(text)=0) then text: "Es wurden keine Elemente ersetzt." else
+text: sconcat("Ersetzungen: <ul> ", text, "</ul>" ) ;
 ```
 
 
-Format: Formative
+PRT feedback style: Formative
 
-Answer test:
+Answer test: AlgebraicEquivalence, SAns:1, TAns:1
+
+true feedback: `{@text@}`
