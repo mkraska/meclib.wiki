@@ -53,11 +53,12 @@ This wiki covers
      + [[Diagrams with scaling and crosshair]]
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
-- Question text authoring 
+- Question authoring 
     - [[Matrix input]]
     - [[Randomized texts]]
     - [[Common format options]]
     - [[Units Overview]]
+    - [[Interactive Diagrams with Background Images]]
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 
