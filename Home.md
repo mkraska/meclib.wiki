@@ -57,6 +57,7 @@ This wiki covers
     - [[Matrix input]]
     - [[Randomized texts]]
     - [[Common format options]]
+    - [[Units Overview]]
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 
