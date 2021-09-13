@@ -18,7 +18,7 @@
 
 ### Feedback for interactive graphical input
 
-- extraction of sums of forces and moment, see below
+- [[Sums of Forces and Moments]]
 - values and slope of splines, see below.
 
 ### Input and validation issues
