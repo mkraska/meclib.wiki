@@ -20,6 +20,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 ### Feedback for interactive graphical input
 
 - [[Sums of Forces and Moments]]
+- [[Feedback for Free Body Diagrams]]
 - [[Values and Slope of Splines]]
 
 ### Input and validation issues
