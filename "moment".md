@@ -2,7 +2,7 @@
 
 Moment arrow specified by center point, tail point (defines start angle and radius) and label point (defines end angle and radial label position. Orientation is such that the angle is less then 180° (shortest arc from start angle to end angle). 
 
-In the active version, these control points can be dragged interactively. Dragging the centerpoint or the arrow translates the symbol, dragging the other points changes the shape. Doubleclick on the arrow deletes an active moment symbol.
+In the active version, these control points can be dragged interactively. Dragging the centerpoint translates the symbol, dragging the other points changes the shape. Doubleclick on the arrow deletes an active moment symbol.
 - `"name"` label, typeset in MathJax math mode
 - `[x1, y1], [x2,y2], [x3,y3]` center point, tail point, label point
 - `state` (optional, default: `"locked"`), can be set to `"active"`, then the object can be moved around interactively.
