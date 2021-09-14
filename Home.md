@@ -16,5 +16,7 @@ This wiki covers
     - [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
 - Feedback generation with Maxima
     - [[Feedback Overview]]
+- MecLib Development
+    - [[Test examples]]
 
 [jsfiddle tryout](https://jsfiddle.net/yjwa3kzv/2/)
