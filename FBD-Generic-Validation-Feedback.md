@@ -38,7 +38,7 @@ for i:1 thru length(names)  do
   if   is( listp(names[i]) ) then (  
     text: sconcat(text, "<li>", description[i], " durch "),
     for j:1 thru length(names[i]) do 
-      text: sconcat(text, "\\(", string(names[ names[i][j]+1 ]), "\\), "),
+      text: sconcat(text, "\\(", ssubst("\\;", "*", string(names[ names[i][j]+1 ])), "\\), "),
     text: sconcat(substring(text,1,slength(text)-1), "</li>" ));
 if  is(slength(text)=0) then text: "Es wurden keine Elemente ersetzt." else
 text: sconcat("Ersetzungen: <ul> ", text, "</ul>" ) ;
