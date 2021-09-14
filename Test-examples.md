@@ -1,4 +1,4 @@
-### FBD example with all type of target objects
+### FBD example with all types of target objects
 
 ```
   [ "grid", "", "", -1.5, 6.5, -2.5, 4, 40],
