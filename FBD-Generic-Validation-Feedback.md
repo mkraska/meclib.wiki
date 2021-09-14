@@ -2,6 +2,16 @@ This feedback is to incicate the recognized replacement relations in free body d
 
 In order to identify the replaced items for the user, a list of textual descriptions has to be provided.
 
+### Check of Proximity
+
+Loads (forces and moments) are tested against proximity to de-activated targets (supports, connectors, other system elements).
+
+Forces are tested for proximity of start and end points, moments are tested for proximity of the center point.
+
+Target regions are
+
+
+
 ### Question variables
 
 Here we define the description list by copying the initdata and replacing the required entries( objects with "hide" or "show" state)
