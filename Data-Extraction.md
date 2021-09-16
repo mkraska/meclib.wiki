@@ -19,7 +19,7 @@ obj: [
 ```
 and the associated names 
 
-`names: [0,0,0,"locked",[11],[9,10],"show",0,"show",A_v,A_h,B];`
+`names: [0,0,0,"locked",[12],[10,11],"show",0,"show",A_v,A_h,B];`
 
 We want to extract entries by properties:
 
@@ -40,7 +40,7 @@ results in:
 
 **Indices of forces at fixed support A**
 
-`names[sublist_indices (objects, lambda ([x], x[1]="fix12" and x[2]="A"))[1]];` results in `[9,10]`
+`names[sublist_indices (objects, lambda ([x], x[1]="fix12" and x[2]="A"))[1]];` results in `[10,11]`
 
 **active vertical force with name A_v**
 
