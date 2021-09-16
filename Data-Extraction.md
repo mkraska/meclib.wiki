@@ -41,6 +41,10 @@ results in:
 **Indices of forces at fixed support A**
 
 `names[sublist_indices (objects, lambda ([x], x[1]="fix12" and x[2]="A"))[1]];` results in `[9,10]`
+
+**active vertical force with name A_v**
+
+`sublist_indices (objects, lambda ([x], x[length(x)]="active" and x[1]="force" and (x[4]-x[3])[1]=0 and x[2]="A_v"));` results in `[10]`
  
 
 
