@@ -1,7 +1,5 @@
 How do we detect which force or moment is a replacement for what support or connection?
 
-### In Meclib
-
 In Meclib, a proximity check is made for active forces (start and end point) and active moments (center point).
 
 For isolated supports, this is sufficient for assignment.
