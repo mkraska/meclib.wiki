@@ -38,6 +38,10 @@ results in:
 
 `sublist_indices (objects, lambda ([x], x[1]="force" and x[2]="B"));`
 
+**Number of forces at object with given index**
+
+`num: length( sublist_indices (names[index], lambda ([x], obj[x][1]="force" ) ) );`
+
 **Indices of forces at fixed support A**
 
 `names[sublist_indices (objects, lambda ([x], x[1]="fix12" and x[2]="A"))[1]];` results in `[10,11]`
