@@ -23,6 +23,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 - [[Feedback for Free Body Diagrams]]
 - [[Values and Slope of Splines]]
 - [[Data Extraction]]
+- [[Logics of Reaction Assignment]]
 
 ### Input and validation issues
 
