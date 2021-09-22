@@ -42,6 +42,42 @@ matchByParallel(o,n):=block([res, llist],res: [],
 );
 ```
 
+## Feedback functions
+
+### `unidir(objects, names, index, description)`
+
+Provides feedback for reactions at unidirectional supports.
+
+- `index` Index of the support object
+- `description` Textual description of the support (like "Loslager A", "Stab BC", "Seil")
+
+Returns `[text, isOK]`
+
+- `text` Text to be used in the PRT (both branches of the top level node, use `{@text@}`)
+- `isOK` Flag indicating correct reaction. Use answer test `ATAlgEquiv(isOK, true)` 
+
+```
+unidir(o, n, i, description):=block(
+    [txt, R], txt: sconcat("<br>",description,": "),
+     /* Is object i an unidirectional support? */
+    if not member(o[i][1], ["bar", "force", "dashpot", "springt", "springc", "fix1", "rope"]) 
+    then return ([sconcat(txt, "object ", string(i), " (", o[i][1], ") is not an unidirectional support."), false]),
+    /* Is object i de-activated */ 
+    if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
+    /* Any reactions found at i? */
+    if not listp(n[i]) or n[i]=[] then return([sconcat(txt, "Keine Reaktion gefunden."), false]),
+    /* Exactly 1 reaction found? */
+    if (length(n[i]) > 1) then return( [sconcat(txt, "Mehr als eine Reaktion gefunden."), false]),
+    /* Is the reaction a force? */
+    if ( o[n[i][1]][1] # "force" ) then return ([sconcat(txt, "Die Reaktion muss eine Kraft sein."),false]),
+    R: o[n[i][1]], 
+    /* Is the force normal to the support? This is redundant if matchByParallel() has been applied */
+    if not parallelp(R, o[i]) then return ([sconcat(txt, "Die Reaktion \\(", R[2], "\\) hat nicht die richtige Richtung."),false]),
+    /* everything should be ok here */
+    return([sconcat(txt, "Freischnitt OK"),true])   
+);
+```
+
 ## Helper functions
 
 ### `direction(object)`
