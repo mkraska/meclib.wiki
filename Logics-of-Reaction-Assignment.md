@@ -96,7 +96,7 @@ direction(o):=block([v, a0, le, r1, r2, a1],
 );
 ```
 
-### `parrallelp(obj1, obj2)`
+### `parallelp(obj1, obj2)`
 
 returns `true` if two objects are parallel or `false` otherwise
 
