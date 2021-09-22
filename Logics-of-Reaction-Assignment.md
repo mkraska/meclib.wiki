@@ -29,7 +29,6 @@ matchByParallel(o,n):=block([res, llist],res: [],
         /* if names entry is not a list, copy it to result */
         if (not listp(n[i])) then res: endcons(n[i], res) else (
             /* either a nondirectional item or parallel to the force */
-            display(i, n[i]),
             llist: sublist(n[i], 
                 lambda([x], 
                     member(o[i][1], [ "fix12, fix123", "circle"]) or
