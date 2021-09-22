@@ -17,3 +17,28 @@ Implementation by:
 - Maxima function `matchByParallel()`
 
 These functions would reduce the force index lists in the names response.
+
+### `matchByParallel()`
+
+Takes the objects and names list and returns a reduced names list. The list is reduced such that indices are removed for loads which are not parallel to the item they replace. Loads of items, where parallelity can't be established, are kept.
+
+```
+matchByParallel(o,n):=block([res, llist],res: [],
+    /* for all objects */
+    for i:1 thru length(o) do (
+        /* if names entry is not a list, copy it to result */
+        if (not listp(n[i])) then res: endcons(n[i], res) else (
+            /* either a nondirectional item or parallel to the force */
+            display(i, n[i]),
+            llist: sublist(n[i], 
+                lambda([x], 
+                    member(o[i][1], [ "fix12, fix123", "circle", "rope" ]) or
+                    parallelp(o[i], o[x] )
+                )
+            ),
+            res: endcons(llist, res)
+        )
+    ),
+    return(res)
+);
+```
