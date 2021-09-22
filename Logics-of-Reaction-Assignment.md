@@ -58,5 +58,17 @@ direction(o):=block([v, a0, le, r1, r2, a1],
         r1: o[4], r2: o[6], a1: acos((r1-r2)/le),
         return(float(v+[(r2-r1)*cos(a0-a1), (r2-r1)*sin(a0-a1)]))
     )
-)
+);
+```
+
+### `parrallelp(obj1, obj2)`
+
+returns `true` if two objects are parallel or `false` otherwise
+
+```
+parallelp(a,b):= block([da,db],
+    da: direction(a), db: direction(b),
+    if listp(da) and listp(db) then 
+        return(is (abs(da[1]*db[2]-da[2]*db[1])<0.05) )
+);
 ```
