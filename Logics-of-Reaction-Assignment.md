@@ -32,7 +32,7 @@ matchByParallel(o,n):=block([res, llist],res: [],
             display(i, n[i]),
             llist: sublist(n[i], 
                 lambda([x], 
-                    member(o[i][1], [ "fix12, fix123", "circle", "rope" ]) or
+                    member(o[i][1], [ "fix12, fix123", "circle"]) or
                     parallelp(o[i], o[x] )
                 )
             ),
