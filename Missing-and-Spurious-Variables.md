@@ -9,7 +9,7 @@ spurious(%_tans,%_sans) := block([%_tansvar,%_sansvar,%_extras,simp],
   %_extras: setdifference(%_sansvar, %_tansvar),
   if length(%_extras) > 0 then 
     return( [ "<br>Unerwartete Variable: ", %_extras ] ),
-  "" );
+   ["", {} ] );
 
 missing(%_tans,%_sans) := block([%_tansvar,%_sansvar,%_missing, simp],
   simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
@@ -18,7 +18,7 @@ missing(%_tans,%_sans) := block([%_tansvar,%_sansvar,%_missing, simp],
   %_missing: setdifference(%_tansvar, %_sansvar),
   if length(%_missing) > 0 then 
     return( [ "<br>Erwartete Variable: ",    %_missing ] ),
-  "" );
+   ["", {} ] );
 ```
 **PRT**
 
@@ -27,9 +27,11 @@ Feedback variables:
 ```
 stest: spurious(tans, sans);
 mtest: missing(tans, sans);
+varsOK: is(stest[1]="") and is(mtest[1]="");
 ```
+`varsOK` is true if no missing or spurious variables are detected.
 
-any branch of the tree where you want to place the feedback (use the first test by default):
+Put this in any branch of the tree where you want to place the feedback (use the first test by default):
 
 ```
 {@stest[1]@}{@stest[2]@}
