@@ -1,0 +1,1 @@
+Tests of type "Unit..." can't handle zero values well. See [STACK issue](https://github.com/maths/moodle-qtype_stack/issues/750).
