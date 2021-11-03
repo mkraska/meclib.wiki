@@ -19,7 +19,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
   - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
   - Specify properties of the input fields: 
      - `objects` type: string, no validation
-     - `names` type: algebraic, no validation
+     - `names` type: algebraic, no validation, allow floats
 
 - **Non-interactive mode**: Modifications, if possible, aren't stored
   - add the following lines to the question text:
