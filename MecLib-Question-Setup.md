@@ -16,7 +16,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
     [[/jsxgraph]]
     ```
-  - insert `meclib.js` at the indicated location
+  - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
   - Specify properties of the input fields: 
      - `objects` type: string, no validation
      - `names` type: algebraic, no validation
@@ -36,7 +36,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
     [[/jsxgraph]]
     ```
-  - insert `meclib.js` at the indicated location
+  - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
 
 In both versions, the graphics is populated by providing a list of lists in the question variables.
 
