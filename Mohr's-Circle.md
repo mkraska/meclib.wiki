@@ -10,6 +10,14 @@ initdata: [
   [ "line2p", "1-Achse", [200,100],[250,50], f ]
 ];
 init: stackjson_stringify(float(initdata));
+
+tansdata: [ 
+  [ "grid", " ", " ", -6,6, -3, 3, 40, [f,f] ],
+  [ "circle2p", "P","P'", [50,50],[100,100], f ],
+  [ "line2p", "1-Achse", [200,100],[250,50], f ]
+];
+tans: stackjson_stringify(float(tansdata));
+
 ```
 In order to check the points P and P' and the slope of the line, you might use the following in the feedback variables. Note that this relies on object position in the list.
 
