@@ -1,6 +1,6 @@
 `[ "circle2p", "label1","label2", [x1,y1],[x2,y2], f ]`
 
-circle with two draggable perimeter points, meant for [[Mohr's circle]] construction. `f` is a scaling factor for co-ordinate display. 
+circle with two draggable perimeter points, meant for [[Mohr's circle]] construction.
 
 The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `names` input field.
 
