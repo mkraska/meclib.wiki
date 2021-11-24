@@ -10,13 +10,13 @@ If the input is with units, then use this version:
 
 ```
 ltgt(%_sans, %_tans, %_tol) := block(
-  if stack_units_nums(stack_unit_si_to_si_base(%_tans) 
-    - stack_units_nums(stack_unit_si_to_si_base(%_sans) 
-    > %_tol*stack_units_nums(stack_unit_si_to_si_base(%_tans)  
+  if stack_units_nums(stack_unit_si_to_si_base(%_tans)) 
+    - stack_units_nums(stack_unit_si_to_si_base(%_sans)) 
+    > %_tol*stack_units_nums(stack_unit_si_to_si_base(%_tans))  
   then  return("Der Wert ist zu klein. "),
-  if stack_units_nums(stack_unit_si_to_si_base(%_tans) 
-    - stack_units_nums(stack_unit_si_to_si_base(%_sans) 
-    < -%_tol*stack_units_nums(stack_unit_si_to_si_base(%_tans) 
+  if stack_units_nums(stack_unit_si_to_si_base(%_tans)) 
+    - stack_units_nums(stack_unit_si_to_si_base(%_sans)) 
+    < -%_tol*stack_units_nums(stack_unit_si_to_si_base(%_tans)) 
   then  return("Der Wert ist zu gro&szlig;. "),
   "" );
 ```
