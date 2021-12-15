@@ -1,6 +1,6 @@
 `[ "crosshair","", [x0, y0], [xref, yref], [fx, fy], [dpx, dpy] ]` 
 
-Interactive crosshair for reading off co-ordinate values.
+Interactive crosshair for reading off co-ordinate values. The crosshair snaps to objects of type [["line"]], [["spline"]] and others (if they push components to the target list).
 
 - `[x0,y0]` initial location in standard grid units
 - `[xref, yref]` (optional, default: `[0, 0]`) origin of the co-ordinate display (infobox)
