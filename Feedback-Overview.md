@@ -33,6 +33,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 - ambiguous validation: `x0` and `x_0` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412362))
 - ambiguous validation: `f(x)` and `f*x` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412082))
+- ambiguous validation: `a.b` and `a*b` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412082))
 - wrong validation: `1 *N` as `1^N` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=397717))
 - compound symbols like <img src="https://render.githubusercontent.com/render/math?math=\delta\varphi"> in input and validation ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=414174))
 - display of expressions (formatting), [forum discussion](https://moodle.org/mod/forum/discuss.php?d=413914)
