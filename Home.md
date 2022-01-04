@@ -15,6 +15,7 @@ This wiki covers
     - [[Common format options]]
     - [[Units Overview]]
     - [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
+    - [[HTML Tricks]]
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 - MecLib Development
