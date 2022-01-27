@@ -1,0 +1,1 @@
+[A compact overview of Maxima for use in STACK (in german)](https://doku.tu-clausthal.de/doku.php?id=multimedia:moodle:maxima)
