@@ -8,6 +8,7 @@ This wiki covers
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
 - Question authoring 
+    - [[Links to STACK/Maxima doc]]
     - [[Editor and Browser Settings]]
     - [[Maxima Naming Restrictions]]
     - [[Matrix input]]/[[Matrix Feedback]]
