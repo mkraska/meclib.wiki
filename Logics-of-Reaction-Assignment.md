@@ -61,9 +61,9 @@ Returns `[text, isOK]`
 ```
 unidir(o, n, i, description):=block(
     [txt, R], txt: sconcat("<br>",description,": "),
-     /* Is object i an unidirectional support? */
+     /* Is object i an unidirectional support? This feedback is for the developer of the question, therefore in english*/
     if not member(o[i][1], ["bar", "force", "dashpot", "springt", "springc", "fix1", "rope"]) 
-    then return ([sconcat(txt, "object ", string(i), " (", o[i][1], ") is not an unidirectional support."), false]),
+    then return ([sconcat(txt, "Object", string(i), " (", o[i][1], ") is not an unidirectional support."), false]),
     /* Is object i de-activated */ 
     if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
     /* Any reactions found at i? */
