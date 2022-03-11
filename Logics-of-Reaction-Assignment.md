@@ -2,7 +2,7 @@ How do we detect which force or moment matches what support or connection?
 
 In Meclib, a proximity check is made for active forces (start and end point) and active moments (center point).
 
-In general, the function hasPoint() is used to check the proximity between an object and a point. For unidirectional objects, also the distance to the centerline is evaluated using `JXG.Math.Geometry.distPointLine([1, point.X(), point.Y()], line.stdform)` and a narrow tolerance is applied as to not accept misplaced reactions.
+In general, the function `hasPoint()` is used to check the proximity between an object and a point. For unidirectional objects, also the distance to the centerline is evaluated using `JXG.Math.Geometry.distPointLine([1, point.X(), point.Y()], line.stdform)` and a narrow tolerance is applied as to not accept misplaced reactions.
 
 For isolated supports, this is sufficient for matchmaking.
 
@@ -18,7 +18,7 @@ Implementation by:
 - Maxima function `matchByName()`
 - Maxima function `matchByParallel()`
 
-These functions would reduce the force index lists in the names response.
+These functions would reduce the force index lists in the `names` response.
 
 ### `matchByParallel()`
 
