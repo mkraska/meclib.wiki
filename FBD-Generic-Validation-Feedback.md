@@ -8,8 +8,6 @@ Loads (forces and moments) are tested against proximity to de-activated targets 
 
 Forces are tested for proximity of start and end points, moments are tested for proximity of the center point.
 
-Target regions are
-
 
 
 ### Question variables
