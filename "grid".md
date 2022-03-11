@@ -6,3 +6,5 @@
 - `xmin, xmax, ymin, ymax` co-ordinate values of the left, right, lower, upper edge of the window respectively. If max < min, then axis direction is reversed.
 - `pix` distance between grid lines in pixels
 - `[fx, fy]` (optional, defaults to `[1, 1]`) scaling factors for the tick values of the axes. Only relevant if axes are actually displayed (non-empty labels) 
+
+**Hint:** If the default label placement doesn't fit your needs, then use a space as axis label (`" "`) and place the actual label using the [[label]] object.
