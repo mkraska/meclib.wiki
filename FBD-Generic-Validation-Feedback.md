@@ -1,4 +1,4 @@
-This feedback is to incicate the recognized replacement relations in free body diagrams. All de-activated objects are checked for forces or moments close to them.
+This feedback is to indicate the recognized replacement relations in free body diagrams. All de-activated objects are checked for forces or moments close to them.
 
 In order to identify the replaced items for the user, a list of textual descriptions has to be provided.
 
