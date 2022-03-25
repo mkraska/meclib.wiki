@@ -64,3 +64,7 @@ tansdata: [
 ];
 tans: stackjson_stringify(float(tansdata));
 ```
+
+###Assessment
+
+[[Sums of Forces and Moments]]
