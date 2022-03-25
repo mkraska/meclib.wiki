@@ -1,5 +1,5 @@
 
-| Object          | Interactivity | Return value      |
+| Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
 | [["angle"]], [["angle1"]], [["angle2"]]  | label string |
 | [["bar"]]       | Switchable    | state             |
