@@ -1,3 +1,7 @@
+"Switchable" means that the object can be activated or deactivated by double-click.
+
+"Movable" means that the object or it's control points can be dragged around with the mouse.
+
 
 | Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
