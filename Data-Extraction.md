@@ -50,15 +50,6 @@ results in:
 
 `sublist_indices (objects, lambda ([x], x[length(x)]="active" and x[1]="force" and (x[4]-x[3])[1]=0 and x[2]="A_v"));` results in `[10]`
 
-### Property Functions
 
-#### Parallel Objects
-
-`a` and `b` are items from the object list with 2-point based location (force, bar, spring, dashpot, but not rope).
-```
-parallelp(a,b):= block([da,db], 
-  da: a[4]-a[3], db: b[4]-b[3],
-  return(is (abs(da[1]*db[2]-da[2]*db[1])<0.05) )); 
-```
 
 
