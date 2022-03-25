@@ -1,7 +1,7 @@
 
 | Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
-| [["angle"]], [["angle1"]], [["angle2"]]  | label string |
+| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |
 | [["bar"]]       | Switchable    | state             |
 | [["beam"]]      | Switchable    | state             |
 | [["circle"]]    | Switchable    | state             |
