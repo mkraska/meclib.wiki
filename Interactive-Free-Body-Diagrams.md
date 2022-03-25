@@ -67,4 +67,7 @@ tans: stackjson_stringify(float(tansdata));
 
 ### Assessment
 
-[[Sums of Forces and Moments]]
+[[Data Extraction]] Usage examples of Maxima functions `sublist` and `sublist_indices` for searching the Meclib return variables `objects` and `names`
+[[Sums of Forces and Moments]] How to derive sum of forces and moments based on Meclib objects.
+[[FBD Generic Validation Feedback]] How to display the generic result of the proximity check in Meclib.
+[[Logics of Reaction Assignment]] Maxima helper functions to match user-generated forces or moments to deactivated objects.
