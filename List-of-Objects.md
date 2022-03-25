@@ -6,16 +6,16 @@
 | Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |
-| [["bar"]]       | Switchable    | state             |
+| [["bar"]]       | Switchable    | "show" or list of load indices if hidden         |
 | [["beam"]]      | Switchable    | state             |
 | [["circle"]]    | Switchable    | state             |
 | [["circle2p"]]  | Movable       | [x1,y1],[x2,y2]   |
 | [["crosshair"]] | Movable       | 0                 |
-| [["dashpot"]]   | Switchable    | state             |
+| [["dashpot"]]   | Switchable    | "show" or list of load indices if hidden             |
 | [["dim"]]       |               | label string      |
 | [["dir"]]       |               | label string      |
 | [["disp"]]      |               | label string      |
-| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switchable | state |
+| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switchable | "show" or list of load indices if hidden  |
 | [["force"]]     | Movable       | expression        |
 | [["forceGen"]]  | Generator     | 0                 | 
 | [["grid"]]      |               | 0                 |
@@ -29,10 +29,10 @@
 | [["point"]]     |               | label string      |
 | [["polygon"]]   | Switchable    | state             |
 | [["q"]]         | Switchable    | "show" or list of load indices if hidden |
-| [["rope"]]      | Switchable    | state             |
+| [["rope"]]      | Switchable    | "show" or list of load indices if hidden             |
 | [["rot"]]       |               | label string      |
 | [["spline"]]    | Movable       | expression f(x)   |
-| [["springc"]]   | Switchable    | state             |
-| [["springt"]]   | Switchable    | state             |
-| [["wall"]]      | Switchable    | state             |
+| [["springc"]]   | Switchable    | "show" or list of load indices if hidden             |
+| [["springt"]]   | Switchable    | "show" or list of load indices if hidden              |
+| [["wall"]]      | Switchable    | "show" or list of load indices if hidden              |
 
