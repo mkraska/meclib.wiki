@@ -36,11 +36,11 @@ results in:
 
 **Force B**
 
-`sublist_indices (objects, lambda ([x], x[1]="force" and x[2]="B"));`
+`sublist_indices (objects, lambda ([x], x[1]="force" and x[2]="B"));` results in `[12]`
 
 **Number of forces at object with given index**
 
-`num: length( sublist_indices (names[index], lambda ([x], obj[x][1]="force" ) ) );`
+`num: length( sublist_indices (names[index], lambda ([x], obj[x][1]="force" ) ) );` for `index=5` results in `1` and for  `index=6` results in `2`
 
 **Indices of forces at fixed support A**
 
