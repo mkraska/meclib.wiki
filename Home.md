@@ -12,6 +12,7 @@ This wiki covers
     - [[Editor and Browser Settings]]
     - [[Maxima Naming Restrictions]]
     - [[Matrix input]]/[[Matrix Feedback]]
+    - [[Enforcing numeric input]]
     - [[Randomized texts]]
     - [[Common format options]]
     - [[Units Overview]]
