@@ -1,0 +1,1 @@
+Sometimes you want the students to input numbers. "Numeric" accepts anything except variables. Function names and operators have to be suppressed explicitly using the "forbidden words" field.
