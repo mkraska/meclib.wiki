@@ -39,3 +39,4 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 - display of expressions (formatting), [forum discussion](https://moodle.org/mod/forum/discuss.php?d=413914)
 - handling of derivatives in input ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=413723))
 - input of pure integers or floats ([forum diskussion](https://moodle.org/mod/forum/discuss.php?d=405460))
+- refusal of `-1*cm` in "units" input. Use `stackunit(var, unit)` instead of `var*unit` in the model answer field to avoid this.  ([github issue](https://github.com/maths/moodle-qtype_stack/issues/782))
