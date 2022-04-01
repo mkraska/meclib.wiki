@@ -5,3 +5,5 @@ floating bearing with label, support in vertical direction for angle = 0
 - `[x, y]` pivot point
 - `angle` angle counter-clockwise from horizontal direction, in °
 - `state` (optional, default: "locked") "hide" or "show". If missing, object can't be switched interactively.
+
+See [[Feedback for "fix1"]] for feedback functions in free body diagrams.
