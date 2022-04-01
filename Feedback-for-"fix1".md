@@ -1,4 +1,4 @@
-[["fix1]] is a unidirectional support. It is to be replaced by a single reaction force.
+[["fix1"]] is a unidirectional support. It is to be replaced by a single reaction force.
 
 Checks done by the `fb_fix1()`:
 
