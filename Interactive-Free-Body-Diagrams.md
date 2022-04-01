@@ -2,9 +2,9 @@
 
 - prepare an interactive meclib question according to [[MecLib Question Setup]] in interactive mode.
 - for debugging purposes keep the input fields unhidden.
-- set up the meclib control ist `initdata` as shown below.
+- set up the meclib control list `initdata` as shown below.
 - in the preview, compose the correct solution and transfer the result to another set of variables `tansdata` and `tans` much like `initdata` and `init`. Use `tans` as model answer for the `objects` input field. This allows you to generate the correct answer in the preview.
-- Add PRTs as required.
+- Add PRTs as required. Use the specific feedback functions.
 
 ### Force and Moment Generators
 
