@@ -12,6 +12,6 @@ if a de-activated element has active forces or moments nearby, a list of indices
 
 ### Feedback for specific objects
 
-[[Feedback for "fix1"]]
-[[Feedback for "fix12"]]
+- [[Feedback for "fix1"]]
+- [[Feedback for "fix12"]]
 
