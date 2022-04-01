@@ -31,8 +31,10 @@ results in:
 
 **All active forces**
 
-`sublist (objects, lambda ([x], x[length(x)]="active" and x[1]="force"));` results in
+`sublist (objects, lambda ([x], last(x)="active" and x[1]="force"));` results in
 `[10,11,12]`
+
+`length(sublist_indices (obj, lambda ([x], x[1]="force" and last(x)="active")));` results in `3`.
 
 **Force B**
 
@@ -48,7 +50,7 @@ results in:
 
 **active vertical force with name A_v**
 
-`sublist_indices (objects, lambda ([x], x[length(x)]="active" and x[1]="force" and (x[4]-x[3])[1]=0 and x[2]="A_v"));` results in `[10]`
+`sublist_indices (objects, lambda ([x], last(x)="active" and x[1]="force" and (x[4]-x[3])[1]=0 and x[2]="A_v"));` results in `[10]`
 
 
 
