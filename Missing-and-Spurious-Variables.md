@@ -32,7 +32,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
 
 ### Feedback Variables
 
-`txt: fb_var(sans, tans, vars);`
+`txt: fb_vars(sans, tans, vars);`
 
 Checks for missing and spurious vars and if none are found, checks for the terms with the variables in vars being ok.
 
