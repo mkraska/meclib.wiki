@@ -1,39 +1,41 @@
- Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/662).
+Checks for missing and spurious vars and if none are found, checks for the terms with variables from a given set. 
+
+Application: feedback for equillibrium conditions (sums of forces or moments).
+
+Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/662).
  See also this [Moodle forum post](https://moodle.org/mod/forum/discuss.php?d=424219#p1708698).
- 
-```
-spurious(%_tans,%_sans) := block([%_tansvar,%_sansvar,%_extras,simp],
-  simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
-  %_sansvar: setify(listofvars(%_sans)),
-  %_tansvar: setify(listofvars(%_tans)),
-  %_extras: setdifference(%_sansvar, %_tansvar),
-  if length(%_extras) > 0 then 
-    return( [ "<br>Unerwartete Variable: ", %_extras ] ),
-   ["", {} ] );
 
-missing(%_tans,%_sans) := block([%_tansvar,%_sansvar,%_missing, simp],
-  simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
-  %_sansvar: setify(listofvars(%_sans)),
-  %_tansvar: setify(listofvars(%_tans)),
-  %_missing: setdifference(%_tansvar, %_sansvar),
-  if length(%_missing) > 0 then 
-    return( [ "<br>Erwartete Variable: ",    %_missing ] ),
-   ["", {} ] );
-```
-**PRT**
-
-Feedback variables: 
+### Question Variables
 
 ```
-stest: spurious(tans, sans);
-mtest: missing(tans, sans);
-varsOK: is(stest[1]="") and is(mtest[1]="");
+fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
+    simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
+    txt: "",
+    %_sansvar: setify(listofvars(%_sans)),
+    %_tansvar: setify(listofvars(%_tans)),
+    /* Check for spurious (extra) vars */
+    %_extras: setdifference(%_sansvar, %_tansvar),
+    if length(%_extras) > 0 then 
+    txt: sconcat(txt,"Unerwartete Variable: \\(", stack_disp_comma_separate(listify(%_extras)), "\\). " ),
+    /* Check for missing vars */
+    %_missing: setdifference(%_tansvar, %_sansvar),
+    if length(%_missing) > 0 then 
+    txt: sconcat(txt,"Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
+    /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
+    if txt#"" then return(txt),
+    L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
+    if length(L)=0 then return( ""),
+    if length(L)=1 then return(sconcat("Pr&uuml;fen Sie den Term mit \\(", L[1], "\\).")),
+    return(sconcat("Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(L ), "\\).")),
+  "" );
 ```
-`varsOK` is true if no missing or spurious variables are detected.
 
-Put this in any branch of the tree where you want to place the feedback (use the first test by default):
+### Feedback Variables
 
-```
-{@stest[1]@}{@stest[2]@}
-{@mtest[1]@}{@mtest[2]@}
-```
+`txt: fb_var(sans, tans, vars);`
+
+Checks for missing and spurious vars and if none are found, checks for the terms with the variables in vars being ok.
+
+### Feedback Node
+
+`{@txt@}`
