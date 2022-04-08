@@ -25,8 +25,8 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     if txt#"" then return(txt),
     L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
     if length(L)=0 then return( ""),
-    if length(L)=1 then return(sconcat("Pr&uuml;fen Sie den Term mit \\(", L[1], "\\).")),
-    return(sconcat("Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(L ), "\\).")),
+    if length(L)=1 then return(sconcat(" Pr&uuml;fen Sie den Term mit \\(", L[1], "\\).")),
+    return(sconcat(" Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(L ), "\\).")),
   "" );
 ```
 
