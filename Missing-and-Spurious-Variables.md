@@ -34,7 +34,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
 
 `txt: fb_vars(sans, tans, vars);`
 
-Checks for missing and spurious vars and if none are found, checks for the terms with the variables in vars being ok.
+Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check.
 
 ### Feedback Node
 
