@@ -39,3 +39,7 @@ Checks for missing and spurious vars by comparing the lists of variables in `tan
 ### Feedback Node
 
 `{@txt@}`
+
+You also can put the function call directly into the false branch of the PRT.
+
+`{@fb_vars(sans, tans, vars)@}`
