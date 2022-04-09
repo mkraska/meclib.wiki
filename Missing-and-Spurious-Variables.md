@@ -16,11 +16,11 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
     if length(%_extras) > 0 then 
-    txt: sconcat(txt,"Unerwartete Variable: \\(", stack_disp_comma_separate(listify(%_extras)), "\\). " ),
+    txt: sconcat(txt," Unerwartete Variable: \\(", stack_disp_comma_separate(listify(%_extras)), "\\)." ),
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then 
-    txt: sconcat(txt,"Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
+    txt: sconcat(txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
     if txt#"" then return(txt),
     L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
