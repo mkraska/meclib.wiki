@@ -43,3 +43,11 @@ Checks for missing and spurious vars by comparing the lists of variables in `tan
 You also can put the function call directly into the false branch of the PRT.
 
 `{@fb_vars(sans, tans, vars)@}`
+
+If you don't want a comparison of coefficients:
+
+`{@fb_vars(sans, tans, [])@}`
+
+If you want to check the coefficients of all variables:
+
+`{@fb_vars(sans, tans, listofvars(tans))@}`
