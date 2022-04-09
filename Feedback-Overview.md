@@ -16,7 +16,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 ### Feedback for symbolic input
 
-- [[Missing and Spurious Variables]] and check for correct coefficients 
+- [[fb_vars]] Missing and spurious variables and check for correct coefficients 
 - [[Correct Coefficient of Variables]]
 - correct dimension (simplifies to the same base unit)? This requires specification of units for each variable. ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=406908#p1673135), [Github issue](https://github.com/maths/moodle-qtype_stack/issues/665))
 - off by a numeric factor? (note, expressions aren't necessarily products)
