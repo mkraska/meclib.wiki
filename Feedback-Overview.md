@@ -29,6 +29,10 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 - [[Data Extraction]]
 - [[Logics of Reaction Assignment]]
 
+### Other special purpose feedback
+
+- [[fb_HAG]] feedback rectangular triangles (hypothenuse too short or too long)
+
 ### Input and validation issues
 
 - ambiguous validation: `x0` and `x_0` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412362))
