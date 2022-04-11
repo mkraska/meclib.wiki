@@ -53,3 +53,41 @@ If you don't want a comparison of coefficients:
 If you want to check the coefficients of all variables:
 
 `{@fb_vars(sans, tans, listofvars(tans))@}`
+
+## STACK 4.4
+
+Here, we have the `castext()` function and the `[[castext /]]` block.
+
+```
+fb_strip_list(_list_of_things):= castext("[[define _first='true'/]][[foreach _thing='_list_of_things']][[if test='not _first']], [[else]][[define _first='false'/]][[/if]]{@_thing@}[[/foreach]]"); /* function proposed by Matti Harjula 2022 04 10 */
+
+fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
+    simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
+    txt: castext(""),
+    %_sansvar: setify(listofvars(%_sans)),
+    %_tansvar: setify(listofvars(%_tans)),
+    /* Check for spurious (extra) vars */
+    %_extras: setdifference(%_sansvar, %_tansvar),
+    if length(%_extras) > 0 then (
+      txt: castext_concat(txt, castext(" Unerwartete Variable: ") ),
+      txt: castext_concat(txt, fb_strip_list(listify(%_extras)) ),
+      txt: castext_concat(txt, castext("." ) ) ),
+    /* Check for missing vars */
+    %_missing: setdifference(%_tansvar, %_sansvar),
+    if length(%_missing) > 0 then  (
+      txt: castext_concat(txt, castext(" Erwartete Variable: ") ),
+      txt: castext_concat(txt, fb_strip_list(listify(%_missing)) ),
+      txt: castext_concat(txt, castext("." ) ) ),
+    if txt # castext("") then return(txt),
+    /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
+    L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
+    if length(L)=0 then return(txt),
+    if length(L)=1 then return( castext(" Pr&uuml;fen Sie den Term mit {@L[1]@}.") ),
+    txt: castext_concat( castext(" Pr&uuml;fen Sie die Terme mit "), fb_strip_list(L) ), 
+    castext_concat(txt, castext(".") ) 
+);
+```
+
+This is how to place the feedback in a html field of a PRT node:
+
+`[[castext evaluated="fb_vars(S_Fx, Fx, [F_1, F_2])" /]]`
