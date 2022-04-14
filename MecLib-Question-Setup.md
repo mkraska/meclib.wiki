@@ -38,6 +38,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     ```
   - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
 
+
 In both versions, the graphics is populated by providing a list of lists in the question variables.
 
     initdata: [
@@ -45,3 +46,7 @@ In both versions, the graphics is populated by providing a list of lists in the 
       ...
     ];
     init: stackjson_stringify(initdata);
+
+In STACK 4.4, you can insert meclib using the inclusion block instead of bulk pasting from clipboard:
+
+`[[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]`
