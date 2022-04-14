@@ -76,7 +76,7 @@ unidir(o, n, i, description):=block(
     /* Is the force normal to the support? */
     if not parallelp(R, o[i]) then return ([sconcat(txt, "Die Reaktion \\(", R[2], "\\) hat nicht die richtige Richtung."),false]),
     /* everything should be ok here */
-    return([sconcat(txt, "Freischnitt OK"),true])   
+    return([sconcat(txt, "Reaktion \\(", R[2], "\\) gefunden."),true])
 );
 );
 ```
