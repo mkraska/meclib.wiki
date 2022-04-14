@@ -61,9 +61,9 @@ Returns `[text, isOK]`
 ```
 unidir(o, n, i, description):=block(
     [txt, R], txt: sconcat("<br>",description,": "),
-     /* Is object i an unidirectional support? This feedback is for the developer of the question, therefore in english*/
-    if not member(o[i][1], ["bar", "force", "dashpot", "springt", "springc", "fix1", "rope"]) 
-    then return ([sconcat(txt, "Object", string(i), " (", o[i][1], ") is not an unidirectional support."), false]),
+    /* Is object i an unidirectional support? */
+    if not member(o[i][1], ["bar", "dashpot", "springt", "springc", "fix1", "rope"]) 
+    then return ([sconcat(txt, "object ", string(i), "(",o[i][1],") is not an unidirectional support."), false]),
     /* Is object i de-activated */ 
     if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
     /* Any reactions found at i? */
@@ -73,10 +73,11 @@ unidir(o, n, i, description):=block(
     /* Is the reaction a force? */
     if ( o[n[i][1]][1] # "force" ) then return ([sconcat(txt, "Die Reaktion muss eine Kraft sein."),false]),
     R: o[n[i][1]], 
-    /* Is the force normal to the support? This is redundant if matchByParallel() has been applied */
+    /* Is the force normal to the support? */
     if not parallelp(R, o[i]) then return ([sconcat(txt, "Die Reaktion \\(", R[2], "\\) hat nicht die richtige Richtung."),false]),
     /* everything should be ok here */
     return([sconcat(txt, "Freischnitt OK"),true])   
+);
 );
 ```
 
