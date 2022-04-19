@@ -1,6 +1,6 @@
 [["fix123"]] is a built-in support with no degree of freedom. It is to be replaced by two reaction forces and a moment.
 
-Checks done by the `fb_fix123()`:
+Checks done by `fb_fix123()`:
 
 - Is the object really of type [["fix123"]] (just for developers)?
 - Is the object deactivated?
@@ -11,18 +11,12 @@ Checks done by the `fb_fix123()`:
 - Do the names of the reactions match the name of the support point?
 
 
-Checks done by the `fb_fix12_name()`:
+To be checked additionally for reaction forces:
 
-- Is the base name a single character?
 - Is there a direction index?
 - Is the index a single character?
 - Is the index one of x, y, h(orizontal), v(ertical)?
 - Does the index match the actual direction?
-
-First, the validity of the reactions is tested, then both reactions are tested for correct naming and consistency between direction index in the name and actual direction of the object.
-
-
-In Arbeit...
 
 ### Typical PRT
 
@@ -31,11 +25,8 @@ In Arbeit...
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_fix12(obj, names, i_fix12, "Festlager B");
-[ntext, nOK]: ( 
-  [name1text, OK1] : fb_fix12_name(obj, names[i_fix12][1]), 
-  [name2text, OK2] :  fb_fix12_name(obj, names[i_fix12][2]), 
-  [sconcat(name1text, " ", name2text), OK1 and OK2])
+[text, isOK]: fb_fix123(obj, names, i_fix123, "Einspannung bei B");
+[ntext, nOK]: TBD
 ```
 
 **PRT node 1** test for correct direction
@@ -82,37 +73,4 @@ fb_fix123(o, n, i, description):=block(
     /* everything should be ok here */
     return([sconcat(txt, "Reaktionskräfte \\(", n[lf[1]], ",", n[lf[2]], "\\) und Moment \\(", n[lm[1]], "\\) gefunden."),true])
 );
-
 ```
-### `fb_fix123_name(o, n, i)`
-
-- `o` list of objects
-- `n` names field
-- `i` index of [["fix12"]] object
-
-```
-fb_fix123_name(o,i):=block();
-```
-fb_fix123(o, n, i, description):=block(
-    [txt, R], txt: sconcat("<br>",description,": "),
-    /* Is object i a built-in support? */
-    if not member(o[i][1], ["fix123"]) 
-    then return ([sconcat(txt, "object ", string(i), "(",o[i][1],") is not a built-in support."), false]),
-    /* Is object i de-activated */ 
-    if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
-    /* Any reactions found at i? */
-    if not listp(n[i]) or n[i]=[] then return([sconcat(txt, "Keine Reaktion gefunden."), false]),
-    /* Too few reactions found? */
-    if (length(n[i]) <3) then return( [sconcat(txt, "Weniger als drei Reaktionen gefunden."), false]),
-    /* Too many reactions found? */
-    if (length(n[i]) >3) then return( [sconcat(txt, "Mehr als drei Reaktionen gefunden."), false]),
-    /* 2 forces and 1 moment?*/
-    lf: sublist(n[i], lambda ([x], o[x][1]="force")),
-    lm: sublist(n[i], lambda ([x], o[x][1]="moment")),
-    if ( length(lf) # 2 or length(lm) #1) then return ([sconcat(txt, "Kräfte: ",  length(lf), ", Momente: ", length(lm), " gefunden"),false]),
-    /* Forces not parallel? */
-    if (parallelp( o[lf[1]], o[lf[2]] ) ) then return([sconcat(txt, "Die Reaktionen \\(", o[lf[1]][2], "\\) und \\(", o[lf[2]][2], "\\) sind parallel."), false]),
-    /* everything should be ok here */
-    return([sconcat(txt, "Reaktionskräfte \\(", o[lf[1]][2], ",", o[lf[2]][2], "\\) und Moment \\(", o[lm[1]][2], "\\) gefunden."),true])
-);
-
