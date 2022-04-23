@@ -82,5 +82,4 @@ fb_fix1_name(o, n, i):=block(
     /* everything should be ok here */
     return(["",true])   
 );
-);
 ```
