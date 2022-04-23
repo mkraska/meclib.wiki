@@ -23,4 +23,3 @@ This wiki covers
 - MecLib Development
     - [[Test examples]]
 
-[jsfiddle tryout](https://jsfiddle.net/yjwa3kzv/2/)
