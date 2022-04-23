@@ -1,38 +1,43 @@
-"Switchable" means that the object can be activated or deactivated by double-click.
+Interactivity legend:
 
-"Movable" means that the object or it's control points can be dragged around with the mouse.
+- "Switch": object can be activated or deactivated by double-click.
+- "Move": object or it's control points can be dragged around with the mouse.
+- "Delete": object can be deleted by double-click (if active)
+- "Generate": object can generate [["force"]] or [["moment"]] objects by dragging sample objects with the mouse.
+
+Return value: only relevant for interactive input
 
 
 | Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |
-| [["bar"]]       | Switchable    | "show" or list of load indices if hidden         |
-| [["beam"]]      | Switchable    | state             |
-| [["circle"]]    | Switchable    | state             |
-| [["circle2p"]]  | Movable       | [x1,y1],[x2,y2]   |
-| [["crosshair"]] | Movable       | 0                 |
-| [["dashpot"]]   | Switchable    | "show" or list of load indices if hidden             |
+| [["bar"]]       | Switch    | "show" or list of load indices if hidden         |
+| [["beam"]]      | Switch    | state             |
+| [["circle"]]    | Switch    | state             |
+| [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |
+| [["crosshair"]] | Move       | 0                 |
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |
 | [["dim"]]       |               | label string      |
 | [["dir"]]       |               | label string      |
 | [["disp"]]      |               | label string      |
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switchable | "show" or list of load indices if hidden  |
-| [["force"]]     | Movable       | expression        |
-| [["forceGen"]]  | Generator     | 0                 | 
+| [["force"]]     | Move, delete       | expression        |
+| [["forceGen"]]  | Generate    | 0                 | 
 | [["grid"]]      |               | 0                 |
 | [["label"]]     |               | 0                 |
 | [["line"]]      |               | 0                 |
-| [["line2p"]]    | Movable       | [x1,y1],[x2,y2]   |
+| [["line2p"]]    | Move    | [x1,y1],[x2,y2]   |
 | [["mass"]]      |               | 0                 |
-| [["moment"]]    | Movable       | expression        |
-| [["momentGen"]] | Generator     | 0                 | 
+| [["moment"]]    | Move, delete      | expression        |
+| [["momentGen"]] | Generate    | 0                 | 
 | [["node"]]      |               | label string      |
 | [["point"]]     |               | label string      |
-| [["polygon"]]   | Switchable    | state             |
-| [["q"]]         | Switchable    | "show" or list of load indices if hidden |
-| [["rope"]]      | Switchable    | "show" or list of load indices if hidden             |
+| [["polygon"]]   | Switch    | state             |
+| [["q"]]         | Switch    | "show" or list of load indices if hidden |
+| [["rope"]]      | Switch    | "show" or list of load indices if hidden             |
 | [["rot"]]       |               | label string      |
-| [["spline"]]    | Movable       | expression f(x)   |
-| [["springc"]]   | Switchable    | "show" or list of load indices if hidden             |
-| [["springt"]]   | Switchable    | "show" or list of load indices if hidden              |
-| [["wall"]]      | Switchable    | "show" or list of load indices if hidden              |
+| [["spline"]]    | Move       | expression f(x)   |
+| [["springc"]]   | Switch   | "show" or list of load indices if hidden             |
+| [["springt"]]   | Switch    | "show" or list of load indices if hidden              |
+| [["wall"]]      | Switch    | "show" or list of load indices if hidden              |
 
