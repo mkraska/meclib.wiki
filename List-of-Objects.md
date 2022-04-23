@@ -20,7 +20,7 @@ Return value: only relevant for interactive input
 | [["dim"]]       |               | label string      |
 | [["dir"]]       |               | label string      |
 | [["disp"]]      |               | label string      |
-| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switchable | "show" or list of load indices if hidden  |
+| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |
 | [["force"]]     | Move, delete       | expression        |
 | [["forceGen"]]  | Generate    | 0                 | 
 | [["grid"]]      |               | 0                 |
