@@ -92,16 +92,7 @@ fb_fix12(o, n, i, description):=block(
 - `o` list of objects
 - `n` names field
 - `i` index of [["fix12"]] object
-fb_fix1_name(o, n, i):=block(
-    [R], 
-    if not listp(names[i]) then return(["",false]),
-    R: o[names[i][1]], 
-    /* name checking */
-    if slength(R[2]) # 1 then return(["Ein einzelner Buchstabe sollte f&uuml;r die Bezeichnung der Kraft ausreichen.",false]),
-    if R[2] # o[i][2] then return(["Der Name der Reaktionskraft sollte zum Namen des Lagerpunkts passen.", false]),
-    /* everything should be ok here */
-    return(["",true])   
-);
+
 ```
 fb_fix12_name(o,i):=block([dir, name, nl, base, idx],
     name: o[i][2], nl: split(name,"_"),
