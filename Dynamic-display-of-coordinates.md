@@ -4,7 +4,7 @@ By default, the values are given in grid coordinates with one digit of decimal p
 
 Scaling and decimal precision of the display can be modified by optional arguments of the [["grid"]] object. 
 
-Note that this doesn't change the coordinate system for the definition of objects, it is just a display feature.
+Note that this doesn't change the coordinate system for the definition of objects, it is just a display feature. Only the [["circle2p"]] and [["line2p"]] are defined in display coordinates.
 
 [["spline"]] objects have their own local coordinate system with individual scaling and decimal precision.
 
