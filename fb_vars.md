@@ -15,19 +15,19 @@ Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/
 ```
 fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
-    txt: "",
-    %_sansvar: setify(listofvars(%_sans)),
+    %_txt: "",
+    %_sansvar:setify(listo fvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
     if length(%_extras) > 0 then 
-    txt: sconcat(txt," Unerwartete Variable: \\(", stack_disp_comma_separate(listify(%_extras)), "\\)." ),
+    %_txt: sconcat(%_txt," Unerwartete Variable: \\(", stack_disp_comma_separate(listify(%_extras)), "\\)." ),
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then 
-    txt: sconcat(txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
+    %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
-    if txt#"" then return(txt),
+    if %_txt # "" then return(%_txt),
     L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
     if length(L)=0 then return( ""),
     if length(L)=1 then return(sconcat(" Pr&uuml;fen Sie den Term mit \\(", L[1], "\\).")),
@@ -66,27 +66,27 @@ fb_strip_list(_list_of_things):= castext("[[define _first='true'/]][[foreach _th
 
 fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
-    txt: castext(""),
+    %_txt: castext(""),
     %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
     if length(%_extras) > 0 then (
-      txt: castext_concat(txt, castext(" Unerwartete Variable: ") ),
-      txt: castext_concat(txt, fb_strip_list(listify(%_extras)) ),
-      txt: castext_concat(txt, castext("." ) ) ),
+      %_txt: castext_concat(%_txt, castext(" Unerwartete Variable: ") ),
+      %_txt: castext_concat(%_txt, fb_strip_list(listify(%_extras)) ),
+      %_txt: castext_concat(%_txt, castext("." ) ) ),
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then  (
-      txt: castext_concat(txt, castext(" Erwartete Variable: ") ),
-      txt: castext_concat(txt, fb_strip_list(listify(%_missing)) ),
-      txt: castext_concat(txt, castext("." ) ) ),
-    if txt # castext("") then return(txt),
+      %_txt: castext_concat(%_txt, castext(" Erwartete Variable: ") ),
+      %_txt: castext_concat(%_txt, fb_strip_list(listify(%_missing)) ),
+      %_txt: castext_concat(%_txt, castext("." ) ) ),
+    if %_txt # castext("") then return(txt),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
     L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
-    if length(L)=0 then return(txt),
+    if length(L)=0 then return(%_txt),
     if length(L)=1 then return( castext(" Pr&uuml;fen Sie den Term mit {@L[1]@}.") ),
-    txt: castext_concat( castext(" Pr&uuml;fen Sie die Terme mit "), fb_strip_list(L) ), 
+    %_txt: castext_concat( castext(" Pr&uuml;fen Sie die Terme mit "), fb_strip_list(L) ), 
     castext_concat(txt, castext(".") ) 
 );
 ```
