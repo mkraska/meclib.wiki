@@ -3,7 +3,10 @@ Checks for missing and spurious vars and if none are found, checks for the terms
 Application: feedback for equillibrium conditions (sums of forces or moments).
 
 Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/662).
+
  See also this [Moodle forum post](https://moodle.org/mod/forum/discuss.php?d=424219#p1708698).
+
+https://github.com/maths/moodle-qtype_stack/issues/793 discusses if this could become a STACK answer test.
 
 ## STACK 4.3
 
