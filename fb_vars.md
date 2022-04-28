@@ -16,7 +16,7 @@ Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/
 fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
     %_txt: "",
-    %_sansvar:setify(listo fvars(%_sans)),
+    %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
