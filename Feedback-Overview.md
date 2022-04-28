@@ -35,7 +35,8 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 ### Input and validation issues
 
-- ambiguous validation: `x0` and `x_0` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412362))
+- Impossible input: `F_1x` is not allowed ([STACK issue #792](https://github.com/maths/moodle-qtype_stack/issues/792))
+- ambiguous validation: `x0` and `x_0` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412362)). Recommendation: always use `x_0` in question variables and in input instructions. Eventually forbid the underscore-less versions at input level.
 - ambiguous validation: `f(x)` and `f*x` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=412082))
 - ambiguous validation: `a.b` and `a*b` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=430424))
 - wrong validation: `1 *N` as `1^N` ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=397717))
