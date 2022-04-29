@@ -1,4 +1,15 @@
-Checks for missing and spurious vars and if none are found, checks for the terms with variables from a given set. 
+### Feedback for symbolic input
+
+`txt: fb_vars(sans, tans, vars);`
+
+Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check.
+
+- `sans` student's answer (usually the same as in the PRT node)
+- `tans` teacher's answer (usually the same as in the PRT node)
+- `vars` list with vars, for which a check of coefficient is made. If not needed, set it to `[]`.
+
+![image](https://user-images.githubusercontent.com/12987918/165973610-e0f20dfd-3a37-4333-a60e-4766378e13b7.png)
+
 
 Application: feedback for equillibrium conditions (sums of forces or moments).
 
@@ -28,7 +39,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then 
-    %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\). " ),
+    %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
     if %_txt # "" then return(%_txt),
     L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
@@ -40,9 +51,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
 
 ### Feedback Variables
 
-`txt: fb_vars(sans, tans, vars);`
 
-Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check.
 
 ### Feedback Node
 
