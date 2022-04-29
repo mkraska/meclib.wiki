@@ -7,6 +7,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 ### Feedback for numeric input with units
 
+- [[fb_unit]] generic feedback function for unit input
 - Correct base units? (is done with UnitRelative and Co)
 - Is the value provided strictly numeric (not an un- or just partly simplified expression)? (how to do this?) -> for numeric input only, you have the extra options `intnum` and `floatnum`
 - [[Value Less or Greater than Expected]] 
