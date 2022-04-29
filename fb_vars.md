@@ -1,6 +1,6 @@
 ### Feedback for symbolic input
 
-`txt: fb_vars(sans, tans, vars);`
+`fb_vars(sans, tans, vars)`
 
 Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check.
 
