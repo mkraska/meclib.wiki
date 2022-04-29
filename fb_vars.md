@@ -55,10 +55,6 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
 
 ### Feedback Node
 
-`{@txt@}`
-
-You also can put the function call directly into the false branch of the PRT.
-
 `{@fb_vars(sans, tans, vars)@}`
 
 If you don't want a comparison of coefficients:
