@@ -49,10 +49,6 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
   "" );
 ```
 
-### Feedback Variables
-
-
-
 ### Feedback Node
 
 `{@fb_vars(sans, tans, vars)@}`
