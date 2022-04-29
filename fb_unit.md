@@ -18,7 +18,7 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_txt: "", %_snum, %tnum],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
   /* special feedback if teacher's answer is zero */
-  if %_tnum+1.0=1.0  then return("<br>Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;"),
+  if %_tnum+1.0=1.0  then return("<br>Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
   /* Mantissa check */
   if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) <%_tol
   then  %_txt: sconcat(%_txt, "<br>Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
