@@ -1,8 +1,8 @@
 ### Feedback function for units input.
 
 This function performs the following checks with units:
-- Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion.
-- is the sign correct?
+- Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
+- is the sign correct? [[Check of Sign]]
 
 `fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
