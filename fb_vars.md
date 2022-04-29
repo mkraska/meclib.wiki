@@ -27,7 +27,7 @@ https://github.com/maths/moodle-qtype_stack/issues/793 discusses if this could b
 ### Question Variables
 
 ```
-fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
+fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt, %_L],
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
     %_txt: "",
     %_sansvar: setify(listofvars(%_sans)),
@@ -42,10 +42,10 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
     if %_txt # "" then return(%_txt),
-    L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
-    if length(L)=0 then return( ""),
-    if length(L)=1 then return(sconcat(" Pr&uuml;fen Sie den Term mit \\(", L[1], "\\).")),
-    return(sconcat(" Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(L ), "\\).")),
+    %_L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
+    if length(%_L)=0 then return( ""),
+    if length(%_L)=1 then return(sconcat(" Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).")),
+    return(sconcat(" Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).")),
   "" );
 ```
 
@@ -68,7 +68,7 @@ Here, we have the `castext()` function and the `[[castext /]]` block.
 ```
 fb_strip_list(_list_of_things):= castext("[[define _first='true'/]][[foreach _thing='_list_of_things']][[if test='not _first']], [[else]][[define _first='false'/]][[/if]]{@_thing@}[[/foreach]]"); /* function proposed by Matti Harjula 2022 04 10 */
 
-fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt],
+fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt, %_L],
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
     %_txt: castext(""),
     %_sansvar: setify(listofvars(%_sans)),
@@ -87,10 +87,10 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
       %_txt: castext_concat(%_txt, castext("." ) ) ),
     if %_txt # castext("") then return(txt),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
-    L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
-    if length(L)=0 then return(%_txt),
-    if length(L)=1 then return( castext(" Pr&uuml;fen Sie den Term mit {@L[1]@}.") ),
-    %_txt: castext_concat( castext(" Pr&uuml;fen Sie die Terme mit "), fb_strip_list(L) ), 
+    %_L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
+    if length(%_L)=0 then return(%_txt),
+    if length(%_L)=1 then return( castext(" Pr&uuml;fen Sie den Term mit {@%_L[1]@}.") ),
+    %_txt: castext_concat( castext(" Pr&uuml;fen Sie die Terme mit "), fb_strip_list(%_L) ), 
     castext_concat(txt, castext(".") ) 
 );
 ```
