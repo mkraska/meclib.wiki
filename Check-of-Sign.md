@@ -1,5 +1,7 @@
 Procedure based on this [forum discussion](https://moodle.org/mod/forum/discuss.php?d=414968).
 
+This check is implemented in the feedback function [[fb_unit]].
+
 
 ### Question variables
 
