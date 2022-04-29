@@ -27,4 +27,4 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_txt: "", %_snum, %tnum],
 
 Put this to the feedback text of the `false` branch of the first node.
 
-`{@fb_unit(sans, tans, tol)@}
+`{@fb_unit(sans, tans, tol)@}`
