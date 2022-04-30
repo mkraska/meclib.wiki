@@ -30,6 +30,7 @@ https://github.com/maths/moodle-qtype_stack/issues/793 discusses if this could b
 
 ```
 fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt, %_L],
+    /* copy this to the PRT: {@fb_vars(sans, tans, [])@} */
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
     %_txt: "",
     %_sansvar: setify(listofvars(%_sans)),
