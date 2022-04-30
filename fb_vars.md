@@ -36,7 +36,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     %_tansvar: setify(listofvars(%_tans)),
     /* Say nothing is tans is free of vars (e.g. because it is zero) */
     if emptyp(%_tansvar) then return(""),
-    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    /* Say nothing if tans is free of vars (e.g. because it is zero) */
     if emptyp(%_tansvar) then return(""),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
@@ -79,7 +79,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     %_txt: castext(""),
     %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
-    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    /* Say nothing if tans is free of vars (e.g. because it is zero) */
     if emptyp(%_tansvar) then return(""),
     /* Say nothing is tans is free of vars (e.g. because it is zero) */
     if emptyp(%_tansvar) then return(""),
