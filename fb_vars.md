@@ -2,7 +2,9 @@
 
 `fb_vars(sans, tans, vars)`
 
-Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check.
+Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check. If
+
+If `tans` doesn't contain any variable, then no feedback is given (a random result might be zero occasionally).
 
 - `sans` student's answer (usually the same as in the PRT node)
 - `tans` teacher's answer (usually the same as in the PRT node)
@@ -32,6 +34,10 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     %_txt: "",
     %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
+    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    if emptyp(%_tansvar) then return(""),
+    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    if emptyp(%_tansvar) then return(""),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
     if length(%_extras) > 0 then 
@@ -73,6 +79,10 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     %_txt: castext(""),
     %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
+    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    if emptyp(%_tansvar) then return(""),
+    /* Say nothing is tans is free of vars (e.g. because it is zero) */
+    if emptyp(%_tansvar) then return(""),
     /* Check for spurious (extra) vars */
     %_extras: setdifference(%_sansvar, %_tansvar),
     if length(%_extras) > 0 then (
