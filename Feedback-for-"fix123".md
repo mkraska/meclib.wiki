@@ -21,6 +21,8 @@ Checks done by `fb_fix123_names()`:
   - Is the base name equal to `M`?
   - Does the index match the support name?
 
+Example question: FBD Tutorial Einspannung (I) at [abacus.aalto.fi/develop/4.4beta](https://abacus.aalto.fi/develop/4.4beta)
+
 ### Typical PRT
 
 **Feedback variables:**
@@ -73,7 +75,6 @@ fb_fix123(o, n, i, description):=block(
     /* everything should be ok here */
     return([sconcat(txt, "Reaktionskräfte \\(", n[lf[1]], ",", n[lf[2]], "\\) und Moment \\(", n[lm[1]], "\\) gefunden."),true])
 );
-
 ```
 
 ### [txt, isOK]: `fb_fix123_names(o, n, i, description)`
