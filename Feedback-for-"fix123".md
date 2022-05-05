@@ -50,8 +50,6 @@ Algebraic test for `nOK = true` and feedback of `{@ntext@}` in the `false` branc
 - `i` index of [["fix123"]] object
 - `description` string with Text to identify the object for the user
 
-Requires: [[fb_force_hvxy]], function for detailled feedback on force names.
-
 ```
 fb_fix123(o, n, i, description):=block(
     [sname: o[i][2], txt: sconcat("<br>",description)],
@@ -87,6 +85,7 @@ fb_fix123(o, n, i, description):=block(
 - `i` index of [["fix123"]] object
 - `description` string with Text to identify the object for the user 
 
+Requires: [[fb_force_hvxy]], function for detailled feedback on force names.
 
 ```
 fb_fix123_names(o, n, i, description):=block(
