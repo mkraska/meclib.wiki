@@ -8,15 +8,18 @@ Checks done by `fb_fix123()`:
 - Are there exactly three reactions?
 - Are two reactions of type [["force"]] and one of type [["moment"]]?
 - Are the two forces non-parallel?
+
+Checks done by `fb_fix123_names()`:
+
 - Do the names of the reactions match the name of the support point?
-
-
-To be checked additionally for reaction forces:
-
-- Is there a direction index?
-- Is the index a single character?
-- Is the index one of x, y, h(orizontal), v(ertical)?
-- Does the index match the actual direction?
+- For force reactions
+  - Is there a direction index?
+  - Is the index a single character?
+  - Is the index one of x, y, h(orizontal), v(ertical)?
+  - Does the index match the actual direction?
+- For moment reactions:
+  - Is the base name equal to `M`?
+  - Does the index match the support name?
 
 ### Typical PRT
 
@@ -26,7 +29,7 @@ To be checked additionally for reaction forces:
 ```
 obj: stackjson_parse(objects);
 [text, isOK]: fb_fix123(obj, names, i_fix123, "Einspannung bei B");
-[ntext, nOK]: TBD
+[ntext, nOK]: fb_fix123_names(obj, names, i_fix123, "Einspannung bei B");
 ```
 
 **PRT node 1** test for correct direction
@@ -38,8 +41,10 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 Algebraic test for `nOK = true` and feedback of `{@ntext@}` in the `false` branch (with penalty of 0.5).
 
 
-### `fb_fix123(o, n, i, description)`
+### [txt, isOK]: `fb_fix123(o, n, i, description)`
 
+- `txt` feedback text
+- `isOK` correctness flag
 - `o` list of objects
 - `n` names field
 - `i` index of [["fix123"]] object
@@ -48,7 +53,7 @@ Algebraic test for `nOK = true` and feedback of `{@ntext@}` in the `false` branc
 
 ```
 fb_fix123(o, n, i, description):=block(
-    [sname: o[i][2], txt: sconcat("<br>",description,": ")],
+    [sname: o[i][2], txt: sconcat("<br>",description)],
     /* Is object i a built-in support? */
     if not member(o[i][1], ["fix123"]) 
     then return ([sconcat(txt, "object ", string(i), "(",o[i][1],") is not a built-in support."), false]),
@@ -66,11 +71,8 @@ fb_fix123(o, n, i, description):=block(
     if ( length(lf) # 2 or length(lm) #1) then return ([sconcat(txt, "Kräfte: ",  length(lf), ", Momente: ", length(lm), " gefunden"),false]),
     /* Forces not parallel? */
     if (parallelp( o[lf[1]], o[lf[2]] ) ) then return([sconcat(txt, "Die Reaktionen \\(", n[lf[1]], "\\) und \\(", n[lf[2]], "\\) sind parallel."), false]),
-    /* Names match name of support? */
-   if (sname # first(charlist( o[lf[1]][2] ))  ) then return([sconcat(txt, "Der Name \\(", n[lf[1]], "\\) passt nicht zum Name des Lagerpunktes."), false]), 
-    if (sname # first(charlist( o[lf[2]][2] ))  ) then return([sconcat(txt, "Der Name \\(", n[lf[2]], "\\) passt nicht zum Name des Lagerpunktes."), false]),
-    if (sname # last(charlist( o[lm[1]][2] ))  ) then return([sconcat(txt, "Der Name \\(", n[lm[1]], "\\) passt nicht zum Name des Lagerpunktes."), false]),
     /* everything should be ok here */
     return([sconcat(txt, "Reaktionskräfte \\(", n[lf[1]], ",", n[lf[2]], "\\) und Moment \\(", n[lm[1]], "\\) gefunden."),true])
 );
+
 ```
