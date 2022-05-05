@@ -87,11 +87,10 @@ fb_fix12(o, n, i, description):=block(
     return([sconcat(txt, "Reaktionen \\(", R1[2], ",", R2[2], "\\) gefunden. "),true])  
 );
 ```
-### `fb_fix12_name(o, n, i)`
+### `fb_fix12_name(o, i)`
 
 - `o` list of objects
-- `n` names field
-- `i` index of [["fix12"]] object
+- `i` index of [["force"]] object
 
 ```
 fb_fix12_name(o,i):=block([dir, name, nl, base, idx],
