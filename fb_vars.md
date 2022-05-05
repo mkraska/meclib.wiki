@@ -63,7 +63,9 @@ If you don't want a comparison of coefficients:
 
 If you want to check the coefficients of all variables:
 
-`{@fb_vars(sans, tans, listofvars(tans))@}`
+```
+{@fb_vars(sans, tans, listofvars(tans))@}`
+```
 
 ## STACK 4.4
 
