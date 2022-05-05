@@ -2,7 +2,7 @@
 
 ### Activation/Deactivation 
 
-`is(names[n]="show"` is true if element with index n is activated and false if not.
+`names[n]="show"` is true if element with index n is activated and false if not.
 
 This can be used to check if all supports or distributed loads are de-activated.
 
@@ -16,4 +16,4 @@ if a de-activated element has active forces or moments nearby, a list of indices
 - [[Feedback for "fix12"]]
 - [[Feedback for "fix123"]]
 - [[Feedback for "fix13"]]
-
+- [[Feedback for unidirectional supports]]
