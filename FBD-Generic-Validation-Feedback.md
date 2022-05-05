@@ -1,3 +1,5 @@
+(conceptual test, use the more specific tests in [[Feedback for Free Body Diagrams]])
+
 This feedback is to indicate the recognized replacement relations in free body diagrams. All de-activated objects are checked for forces or moments close to them.
 
 In order to identify the replaced items for the user, a list of textual descriptions has to be provided.
