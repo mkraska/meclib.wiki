@@ -10,6 +10,10 @@ This can be used to check if all supports or distributed loads are de-activated.
 
 if a de-activated element has active forces or moments nearby, a list of indices is returned in the `names` list
 
+### Helper functions
+
+- [[direction()]] Identify the direction of objects, e.g. for parallelity check
+
 ### Feedback for specific objects
 
 - [[Feedback for "fix1"]]
