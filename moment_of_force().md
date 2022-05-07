@@ -2,10 +2,11 @@
 
 Returns the moment of the [["force"]] object about point `p`
 
-- `M` moment about z (counterclockwise positive)
-- `[px, py]` point of reference, given as a co-ordinate list
-- `f` size of the force (usually taken from the "names" input field)
-- `rname` grid unit length
+- `M` moment about z (counterclockwise positive).
+- `[px, py]` point of reference, given as a numeric co-ordinate list
+- `f` object of type [["force"]]
+- `fname` (algebraic expression) size of the force (usually taken from the "names" input field). 
+- `rname` (algebraic expression) grid unit length
 
 The force vector is computed from startpoint and endpoint. The vector is then normalized and multiplied by `fname`. The radius vector is computed from the start point and the reference point and multiplied by `rname`.
 
