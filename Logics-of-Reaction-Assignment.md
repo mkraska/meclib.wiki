@@ -85,25 +85,4 @@ unidir(o, n, i, description):=block(
 
 [[direction()]]
 
-### `parallelp(obj1, obj2)`
-
-returns `true` if two objects are parallel or `false` otherwise
-
-```
-parallelp(a,b):= block([da,db],
-    da: direction(a), db: direction(b),
-    if listp(da) and listp(db) then 
-        return(is (abs(da[1]*db[2]-da[2]*db[1])<0.05) )
-);
-```
-
-## Feedback on fixed supports
-
-Fixed supports require two non-parallel reactions. 
-If there are other forces applied to the same point, the reactions of the support must be identified by name.
-
-Sequence of checks:
-
-- is the fixed support deactivated?
-- are there at least two non-parallel forces?
-- are the forces aligned with x and y?
+[[parallelp()]]
