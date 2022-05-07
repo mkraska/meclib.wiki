@@ -10,6 +10,12 @@ Checks done by the `fb_unidir()`:
 - Is the reaction of type [["force"]]?
 - Is the reaction normal to the direction of unconstrained translation?
 
+Example question: FBD Tutorial Parallelführung (I) at [abacus.aalto.fi/develop/4.4beta](https://abacus.aalto.fi/develop/4.4beta)
+
+![image](https://user-images.githubusercontent.com/12987918/167032590-29fb587d-4098-464f-abdc-11c83979358a.png)
+
+Point A has a unidirectional support formed by a bar and a pinned support.
+
 There is no dedicated name checking, as the force name doesn't need to follow particular rules.
 
 See [[Feedback for "fix1"]] for more specific feedback, in particular name checking. 
