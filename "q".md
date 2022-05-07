@@ -9,3 +9,5 @@ Line load.
 - `state` (optional, default: `"locked"`) `"locked"`, `"hide"` or `"show"`. If missing, object can't be switched interactively.
 
 ![image](https://user-images.githubusercontent.com/12987918/167251790-e9169553-6de5-4fbf-a978-247f2d946d26.png)
+
+How to generate [[Feedback for line loads]]
