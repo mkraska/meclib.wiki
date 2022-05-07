@@ -12,7 +12,9 @@ if a de-activated element has active forces or moments nearby, a list of indices
 
 ### Helper functions
 
+- [[angle()]] angle between two directional objects
 - [[direction()]] Identify the direction of objects, e.g. for parallelity check
+- [[parallelp()]] Check if two directional objects are parallel
 
 ### Feedback for specific objects
 
