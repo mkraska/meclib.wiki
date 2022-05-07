@@ -17,3 +17,4 @@ if a de-activated element has active forces or moments nearby, a list of indices
 - [[Feedback for "fix123"]]
 - [[Feedback for "fix13"]]
 - [[Feedback for unidirectional supports]]
+- [[Feedback for line loads]]
