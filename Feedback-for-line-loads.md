@@ -39,29 +39,13 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 - `n` names field
 - `i` index of [["fix13"]] object
 - `description` string with Text to identify the object for the user
+- `q1` value at startpoint
+- `q2` value at endpoint
+- `le` grid unit length
 
 ```
-fb_q(o, n, i, description):=block(
-    [sname: o[i][2], txt: sconcat("<br>",description)],
-    /* Is object a frictionless support? */
-    if not member(o[i][1], ["fix13"]) 
-    then return ([sconcat(txt, "object ", string(i), "(",o[i][1],") is not a frictionless support."), false]),
-    /* Is object i de-activated */ 
-    if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
-    /* Any reactions found at i? */
-    if not listp(n[i]) or n[i]=[] then return([sconcat(txt, "Keine Reaktion gefunden."), false]),
-    /* Too few reactions found? */
-    if (length(n[i]) <2) then return( [sconcat(txt, "Weniger als zwei Reaktionen gefunden."), false]),
-    /* Too many reactions found? */
-    if (length(n[i]) >2) then return( [sconcat(txt, "Mehr als zwei Reaktionen gefunden."), false]),
-    /* 1 force and 1 moment?*/
-    lf: sublist(n[i], lambda ([x], o[x][1]="force")),
-    lm: sublist(n[i], lambda ([x], o[x][1]="moment")),
-    if ( length(lf) # 1 or length(lm) #1) then return ([sconcat(txt, "Kräfte: ",  length(lf), ", Momente: ", length(lm), " gefunden"),false]),
-    /* Forces in correct direction? */
-    if (not parallelp( o[i], o[lf[1]] ) ) then return([sconcat(txt, "Die Reaktion \\(", n[lf[1]], "\\) hat nicht die richtige Richtung."), false]),
-    /* everything should be ok here */
-    return([sconcat(txt, "Reaktionskraft \\(", n[lf[1]], "\\) und Moment \\(", n[lm[1]], "\\) gefunden."),true])
+fb_q(o, n, i, description, q1, q2, le):=block(
+   
 );
 ```
 
