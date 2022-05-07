@@ -1,6 +1,6 @@
 returns a direction vector for objects which have a direction or `false` otherwise. 
 
-Helper function for [[Feedback on Free Body Diagrams]]
+Helper function for [[Feedback for Free Body Diagrams]]
 
 ```
 direction(o):=block([v, a0, le, r1, r2, a1],
