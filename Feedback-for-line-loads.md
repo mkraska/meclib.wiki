@@ -12,6 +12,8 @@ Checks done by `fb_q()`:
   - Correct value?
   - Correct position? Must go through the centroid of the line load
 
+This function is used for [[Feedback for Free Body Diagrams]]
+
 
 Example question: "FBD Tutorial Streckenlastresultierende (I)" at [abacus.aalto.fi/develop/4.4beta](https://abacus.aalto.fi/develop/4.4beta)
 
@@ -32,7 +34,7 @@ obj: stackjson_parse(objects);
 Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 
 
-### [txt, isOK]: `fb_q(o, n, i, description)`
+### [txt, isOK]: `fb_q(o, n, i, description, q1, q2, le)`
 
 - `txt` feedback text
 - `isOK` correctness flag
