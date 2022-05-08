@@ -52,6 +52,8 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 - `q2` value at endpoint
 - `le` grid unit length
 
+**Note: Function requires [[fb_vars]]**
+
 ```
 fb_q(o, n, i, description,q1,q2,le):=block(
     [varcheck, txt: sconcat("<br>",description), v: o[i][5]-o[i][4], ir, ir1, ir2],
