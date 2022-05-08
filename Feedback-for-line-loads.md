@@ -23,7 +23,7 @@ This function is used for [[Feedback for Free Body Diagrams]]
 
 Example question: "FBD Tutorial Streckenlastresultierende (I)" at [abacus.aalto.fi/develop/4.4beta](https://abacus.aalto.fi/develop/4.4beta)
 
-![image](https://user-images.githubusercontent.com/12987918/167272728-1ed90eae-ff77-459d-9dda-f90f0c0ef4c8.png)
+![image](https://user-images.githubusercontent.com/12987918/167292063-b935d10e-54b7-4b1f-b0bc-56354611f188.png)
 
 ### Typical PRT
 
