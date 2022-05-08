@@ -19,6 +19,14 @@ Checks done by the `fb_fix12_name()` (only if there are one or two reaction forc
 - Is the index one of x, y, h(orizontal), v(ertical)?
 - Does the index match the actual direction?
 
+Example: 
+
+- "FBD Tutorial Festlager (I)" <br>
+![image](https://user-images.githubusercontent.com/12987918/167303657-be9d0742-7bdd-47e0-a018-dffd2ee7b756.png)
+
+
+- "FBD demo (l)"
+
 
 ### Typical PRT
 
