@@ -32,7 +32,7 @@ Example question: "FBD Tutorial Streckenlastresultierende (I)" at [abacus.aalto.
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_q(obj, names, i_q, "Streckenlast: ", q_0, q_0, a);```
+[text, isOK]: fb_q(obj, names, i_q, "Streckenlast: ", q_0, q_0, a);
 ```
 
 **PRT node 1** 
