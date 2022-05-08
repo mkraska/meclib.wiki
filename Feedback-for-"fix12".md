@@ -6,20 +6,18 @@ Checks done by the `fb_fix12()`:
 - Is the object deactivated?
 - Has meclib found any reactions by proximity check?
 - Are there exactly two reactions?
-- Are both reactions of type [["force"]] as opposed to [["moment"]]?
+- Are both reactions of type [["force"]]?
 - Are the names of the reactions unique (not identical)?
-- Do the names of the reactions match the name of the support point?
 - Do the reactions have different directions?
 
-Checks done by the `fb_fix12_name()`:
+Checks done by the `fb_fix12_name()` (only if there are one or two reaction forces):
 
 - Is the base name a single character?
+- Does the base name match the name of the support point?
 - Is there a direction index?
 - Is the index a single character?
 - Is the index one of x, y, h(orizontal), v(ertical)?
 - Does the index match the actual direction?
-
-First, the validity of the reactions is tested, then both reactions are tested for correct naming and consistency between direction index in the name and actual direction of the object.
 
 
 ### Typical PRT
@@ -29,11 +27,8 @@ First, the validity of the reactions is tested, then both reactions are tested f
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_fix12(obj, names, i_fix12, "Festlager B");
-[ntext, nOK]: if isOK then ( [name1text, OK1] : fb_fix12_name(obj, names[i_fix12][1]), 
-  [name2text, OK2] :  fb_fix12_name(obj, names[i_fix12][2]), 
-  [sconcat(name1text, " ", name2text), OK1 and OK2])
-else ["", false];
+[text, isOK]: fb_fix12(obj, names, i_A, "Lagerung bei A");
+[ntext, nOK]: fb_fix12_names(obj, names, i_A, "");
 ```
 
 **PRT node 1** test for correct direction
@@ -45,8 +40,10 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 Algebraic test for `nOK = true` and feedback of `{@ntext@}` in the `false` branch (with penalty of 0.5).
 
 
-### `fb_fix12(o, n, i, description)`
+### `[txt, isOK]: fb_fix12(o, n, i, description)`
 
+- `txt` feedback text
+- `isOK` test result
 - `o` list of objects
 - `n` names field
 - `i` index of [["fix12"]] object
@@ -75,50 +72,67 @@ fb_fix12(o, n, i, description):=block(
     then return ([sconcat(txt, "Die Reaktion \\(", R2[2], "\\) muss eine Kraft sein."),false]),
     /* Equal names? */
     if (R1[2] = R2[2]) then return ([sconcat(txt, "Die Reaktionen müssen verschiedene Namen haben."),false]),
-    /* Names match name of support? */
-    L1: charlist(R1[2]), L2: charlist(R2[2]),
-    if (first(L1) # o[i][2]) 
-    then return ([sconcat(txt, "Der Name \\(", R1[2], "\\) passt nicht zum Name des Lagerpunkts."),false]),
-    if (first(L2) # o[i][2]) 
-    then return ([sconcat(txt, "Der Name \\(", R2[2], "\\) passt nicht zum Name des Lagerpunkts."),false]),
     /* Are the reactions non-parallel? */
     if parallelp(R1, R2) then return ([sconcat(txt, "Die Reaktionen \\(", R1[2], ",", R2[2], "\\) sind parallel."),false]),
     /* everything should be ok here */
     return([sconcat(txt, "Reaktionen \\(", R1[2], ",", R2[2], "\\) gefunden. "),true])  
 );
 ```
-### `fb_fix12_name(o, i)`
+### `[txt, isOK]: fb_fix12_names(o, n, i, description)`
 
+- `txt` feedback text
+- `isOK` test result
 - `o` list of objects
-- `i` index of [["force"]] object
+- `n` names field
+- `i` index of [["fix12"]] object
+- `description` string with Text to identify the object for the user
 
 ```
-fb_fix12_name(o,i):=block([dir, name, nl, base, idx],
-    name: o[i][2], nl: split(name,"_"),
-    /* base name single character? */
-    if slength(first(nl)) > 1 
-    then return([sconcat("\\(", name, "\\): Physikalische Gr&ouml;&szlig;en immer nur mit einem Buchstabe und eventuell Index schreiben, z.B. <code>F_1</code>." ),false]),
-    /* is there an index? */
-    if length(nl) # 2 
-    then return([sconcat("\\(", name, "\\) sollte einen Richtungsindex (x, y, h, v) haben."),false]),
-    /* are name and index just a single character? */
-    idx: last(nl),
-    if slength(idx) > 1 
-    then return([sconcat("\\(", name, "\\): Ein Buchstabe sollte für den Index reichen." ),false]),
-    /* is the index known? */
-    if not member(sdowncase(idx), ["h","v","x","y"]) 
-    then return([sconcat("\\(", name, "\\): Der Richtungsindex sollte h, v, x oder y sein"),false]),
-    /* check directions */
-    dir: direction(o[i]),
-    if (sdowncase(idx)="h" and abs(dir[2]) > 0.01) then
-    return([sconcat("\\(", name, "\\) m&uuml;sste eine horizontale Kraft bezeichnen."),false]),   
-    if (sdowncase(idx)="v" and abs(dir[1]) > 0.01) then
-    return([sconcat("\\(", name, "\\) m&uuml;sste eine vertikale Kraft bezeichnen."),false]),         
-    if (sdowncase(idx)="x" and (abs(dir[2]) > 0.01 or dir[1] <0) ) then
-    return([sconcat("\\(", name, "\\) m&uuml;sste eine Kraft in positive x-Richtung (nach rechts) bezeichnen."),false]),         
-    if (sdowncase(idx)="y" and (abs(dir[1]) > 0.01 or dir[2] <0) ) then
-    return([sconcat("\\(", name, "\\) m&uuml;sste eine Kraft in positive y-Richtung (nach oben) bezeichnen."),false]),  
-    /* Name is ok */
-    return(["",true])
-);
-```
+fb_fix12_names(o, n, i, description):=block(
+    [dir, idx, nl, L, R, txt: description, flag:false],
+    /* do the non-name checks to avoid runtime-errors */
+    if not member(o[i][1], ["fix12"]) then return (["", false]),
+    /* Is object i de-activated */ 
+    if ( last(o[i]) # "hide") then return (["", false]),
+    /* Any reactions found at i? */
+    if not listp(n[i]) or n[i]=[] then return(["", false]),
+    /* Exactly 2 reaction found? */
+    if (length(n[i]) > 2) then return( ["", false]),  
+    for ir in n[i] do (      /* loop over the reactions */
+       R: o[ir],
+       /* Is the reaction a force? */
+       if ( R[1] # "force" ) then return,
+       /* Extract name parts */
+       nl: split(R[2],"_"),
+       /* base name single character? */    
+       if slength(nl[1]) > 1 then (flag:true,
+          txt: sconcat(txt, "<br>\\(", R[2], 
+            "\\): Physikalische Gr&ouml;&szlig;en immer nur mit einem Buchstabe und eventuell Index schreiben, z.B. <code>F_1</code>." ),
+             return(return)),
+       /* force name matches support name?*/
+       if is(nl[1] # o[i][2]) then (flag:true, 
+            txt: sconcat(txt, "<br>Der Name \\(", R[2], "\\) passt nicht zum Name des Lagerpunkts.")),
+       /* is there an index? */
+       if length(nl) # 2 then (flag: true,
+         txt:sconcat(txt, "<br>\\(", R[2], "\\) sollte einen Richtungsindex (x, y, h, v) haben.")),
+       /* is  index just a single character? */
+       idx: last(nl),
+       if slength(idx) > 1 then (flag:true,
+        txt: sconcat(txt,"<br>\\(", R[2], "\\): Ein Buchstabe sollte für den Index reichen." )),
+       /* is the index known? */
+       if not member(sdowncase(idx), ["h","v","x","y"]) then (flag:true,
+            txt: sconcat(txt, "<br>\\(", R[2], "\\): Der Richtungsindex sollte h, v, x oder y sein")),
+       /* check directions */
+       dir: direction(R),
+       if (sdowncase(idx)="h" and abs(dir[2]) > 0.01) then (flag:true,
+            txt: sconcat(txt, "<br>\\(", R[2], "\\) m&uuml;sste eine horizontale Kraft bezeichnen.")),   
+       if (sdowncase(idx)="v" and abs(dir[1]) > 0.01) then (flag:true,
+            txt: sconcat(txt, "<br>\\(", R[2], "\\) m&uuml;sste eine vertikale Kraft bezeichnen.")),         
+       if (sdowncase(idx)="x" and (abs(dir[2]) > 0.01 or dir[1] <0) ) then (flag:true,
+            txt: sconcat(txt, "<br>\\(", R[2], "\\) m&uuml;sste eine Kraft in positive x-Richtung (nach rechts) bezeichnen.")),         
+       if (sdowncase(idx)="y" and (abs(dir[1]) > 0.01 or dir[2] <0) ) then(flag:true,
+            txt: sconcat(txt, "<br>\\(", R[2], "\\) m&uuml;sste eine Kraft in positive y-Richtung (nach oben) bezeichnen."))
+    ),
+ if flag then return([txt,false]),
+   ["",true]
+);```
