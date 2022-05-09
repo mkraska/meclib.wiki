@@ -42,6 +42,8 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 - `i` index of `fix1` object
 - `description` string with Text to identify the object for the user
 
+**Requires: [[parallelp()]]**
+
 ```
 fb_unidir(o, n, i, description):=block(
     [txt, R], txt: sconcat("<br>",description),
