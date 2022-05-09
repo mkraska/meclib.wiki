@@ -51,6 +51,8 @@ In both versions, the graphics is populated by providing a list of lists in the 
 
 In STACK 4.4, you can insert meclib using the inclusion block instead of bulk pasting from clipboard:
 
-`[[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]`
+
+    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
+
 
 This link points to the newest version of meclib. However, for changes to take effect, the question with the inclusion block has to be edited and saved. Any dummy edit will do.
