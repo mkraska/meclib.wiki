@@ -1,3 +1,8 @@
+2022 05 09
+- Introduction of the constant `loadColor`
+- Enforce consistent appearance of [["force"]], [["moment"]] and [["q"]] objects
+- Change was required due to modified default colors in JSXGraph 1.4.3
+
 2022 04 25
  - Reorganization of [[Dynamic display of coordinates]].
  - Default scale and decimal precision can be set by [["grid"]].
