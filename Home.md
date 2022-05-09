@@ -21,5 +21,6 @@ This wiki covers
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 - MecLib Development
+    - [[History]]
     - [[Test examples]]
 
