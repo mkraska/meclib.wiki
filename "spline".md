@@ -13,7 +13,7 @@ The object returns the function of the graph as algebraic expression (polynom of
 
 See [[Values and Slope of Splines]] on how to generate feedback on splines.
 
-### Bedienhinweise für den Anwender
+### Usage hint (copy to the question text)
 
 ```
 <details><summary><strong>Hinweise zur Bedienung</strong></summary>
