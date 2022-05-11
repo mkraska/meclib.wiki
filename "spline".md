@@ -9,3 +9,14 @@ The object returns the function of the graph as algebraic expression (polynom of
 - `style` currently ignored
 - `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in blue. "pure" plots only the curve and switches off highlighting.
 
+### Bedienhinweise für den Anwender
+
+```
+<details><summary><strong>Hinweise zur Bedienung</strong></summary>
+<il>
+<li>Doppelklick auf blaue Kurve: Ein/Ausschalten der Steuerpunkte</li>
+<li>Kreisring ziehen: Funktionswert ändern</li>
+<li>Vollkreis ziehen: Tangente einstellen</li>
+</il>
+</details>
+```
