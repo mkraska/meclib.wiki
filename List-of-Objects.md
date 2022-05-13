@@ -11,6 +11,7 @@ Return value: only relevant for interactive input
 | Object          | Interactivity | Return value in `names` |
 |--------         |--------       |---------          |
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |
+| [["axes"]]       |          |                 |
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         |
 | [["beam"]]      | Switch    | state             |
 | [["circle"]]    | Switch    | state             |
