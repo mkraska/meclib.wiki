@@ -2,7 +2,7 @@
 
 - `text` Feedback text, consists of the range indication in the first line and eventual messages in the subsequent lines.
 - `isOK` (boolean), test result
-- `sans`, `tans` (expression) polynomial representation of the spline. For static (non-randomized) tasks you can get `tans` from the temporarily unhidden `names` input field. The polynomials are in unscaled grid coordinates. 
+- `sans`, `tans` (expression) polynomial representation of the spline. The polynomials are in unscaled grid coordinates. For static (non-randomized) tasks you can set the curves to the correct state and get the corresponding `tans` from the `names` response in the question preview (response history). The polynomials are in unscaled grid coordinates. 
 - `x1`, `x2` (numbers) boundaries of the x-range in local coordinates (offset and scale as set by [["spline"]]
 - `fx` scale factor for x direction, for internal conversion of local min/max coordinates to grid coordinates
 
@@ -37,6 +37,8 @@ fb_spline(%_sans,%_tans,%_x1,%_x2, %_f):=block( [simp,%_s1,%_s2, %_ftol, %_dtol,
 
 ### Feedback Variables
 
+Provide a PRT for each [["spline"]] object. Student's answer is obtained from the `names` field of the corresponding [["spline"]] object.
+
 ```
 S_Q1: names[i_Q1];
 [text, isOK]: fb_spline(S_Q1,Q1,0,0.5, 0.25);
@@ -48,7 +50,7 @@ Test for identity of the curves:
 
 `AlgebraicEquivalence(isOK, true)`.
 
-Display the interval and eventual hints on wrong values or wrong slope on either side of the interval. Use this in both branches of the node.
+Use this in both branches of the node. 
 
 ```
 \(Q \) für  \(x /L\) {@text@}
