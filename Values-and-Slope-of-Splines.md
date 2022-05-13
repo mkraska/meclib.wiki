@@ -56,6 +56,6 @@ Use this in both branches of the node.
 \(Q \) für  \(x /L\) {@text@}
 ```
 
-Example: TM1 09 05
+### Example: TM1 09 05
 
 ![image](https://user-images.githubusercontent.com/12987918/168266963-2aac2c0d-94aa-4195-a858-4da1ee283b57.png)
