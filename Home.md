@@ -5,6 +5,7 @@ This wiki covers
      + [[List of Objects]]
      + [[Moving and Switching Objects]]
      + [[Diagrams with scaling and crosshair]]
+     + [[Interactive Diagrams with "spline"]]
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
 - Question authoring 
