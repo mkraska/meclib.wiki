@@ -55,17 +55,17 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
 
 ### Feedback Node
 
-`{@fb_vars(sans, tans, vars)@}`
+    {@fb_vars(sans, tans, vars)@}`
 
 If you don't want a comparison of coefficients:
 
-`{@fb_vars(sans, tans, [])@}`
+    {@fb_vars(sans, tans, [])@}
+
 
 If you want to check the coefficients of all variables:
 
-```
-{@fb_vars(sans, tans, listofvars(tans))@}`
-```
+    {@fb_vars(sans, tans, listofvars(tans))@}`
+
 
 ## STACK 4.4
 
