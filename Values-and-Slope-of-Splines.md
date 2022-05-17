@@ -3,7 +3,7 @@
 - `text` Feedback text, consists of the range indication in the first line and eventual messages in the subsequent lines.
 - `isOK` (boolean), test result
 - `sans`, `tans` (expression) polynomial representation of the spline. The polynomials are in unscaled grid coordinates. For static (non-randomized) tasks you can set the curves to the correct state and get the corresponding `tans` from the `names` response in the question preview (response history). The polynomials are in unscaled grid coordinates. 
-- `x1`, `x2` (numbers) boundaries of the x-range in local coordinates (offset and scale as set by [["spline"]]
+- `x1`, `x2` (numbers) boundaries of the x-range in local coordinates (offset and scale as set by [["spline"]])
 - `fx` scale factor for x direction, for internal conversion of local min/max coordinates to grid coordinates
 
 The test consists of checking the value and the slope at the boundaries with tolerance of 0.02 in grid coordinates.
