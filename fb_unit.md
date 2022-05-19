@@ -9,7 +9,11 @@ This function performs the following checks with units:
 `fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
 - `tans` teacher's answer,
-- `tol` absolute tolerance for the deviation of the `log(sans/tans)` from an integer value.
+- `tol` relative tolerance for the mantissa.
+
+Examples for the tolerance: 
+
+
 
 ### Question variables
 
@@ -22,14 +26,12 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %tnum],
   /* check of the sign */
   if %_snum/%_tnum <0 then return(" Pr&uuml;fen Sie das Vorzeichen."),
   /* Mantissa check */
-  if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) <%_tol
+  if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) < (log(1+%_tol)/log(10))
   then return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
 /* general hint on precision */
   else return(sconcat(" Der Wert weicht um ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "% ab")), 
 [%_snum,%_tnum] );
-
 ```
-
 ### PRT
 
 Put this to the feedback text of the `false` branch of the first node.
