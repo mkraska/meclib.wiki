@@ -30,7 +30,7 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %tnum],
   then return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
 /* general hint on precision */
   else return(sconcat(" Der Wert weicht um ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "% ab")), 
-[%_snum,%_tnum] );
+"");
 ```
 ### PRT
 
