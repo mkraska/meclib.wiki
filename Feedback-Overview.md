@@ -2,6 +2,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 ### Feedback for numeric input
 
+- [[fb_number]] generic feedback for numeric input
 - [[Value Less or Greater than Expected]] 
 - [[Feedback on Numeric Precision]]
 
