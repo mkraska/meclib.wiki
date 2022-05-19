@@ -9,7 +9,7 @@ This function performs the following checks with units:
 `fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
 - `tans` teacher's answer,
-- `tol` relative tolerance for the mantissa.
+- `tol` relative tolerance for the mantissa. Set it to zero to avoid the tests and just display the deviation.
 
 Examples for the tolerance: 
 
@@ -21,22 +21,30 @@ Examples for the tolerance:
 fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
+  /* if tol=0 just indicate deviation */
+   if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
   /* special feedback if teacher's answer is zero */
   if %_tnum+1.0=1.0  then return(" Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
   /* check of the sign */
   if %_snum/%_tnum <0 then return(" Pr&uuml;fen Sie das Vorzeichen."),
   /* Mantissa check */
-  if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) < (log(1+%_tol)/log(10))
+  if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) <%_tol
   then return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
 /* general hint on precision */
-  else return(sconcat(" Der Wert weicht um ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "% ab")), 
-"");
+  else return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
+[%_snum,%_tnum] );
+
 ```
 ### PRT
 
 Put this to the feedback text of the `false` branch of the first node.
 
     {@fb_unit(sans, tans, tol)@}
+
+In the `true` branch of the first node, use this to suppress the tests and just display the deviation:
+
+    {@fb_unit(sans, tans, 0)@}
+
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
 
