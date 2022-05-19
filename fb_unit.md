@@ -9,7 +9,7 @@ This function performs the following checks with units:
 `fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
 - `tans` teacher's answer,
-- `tol` absolute tolerance for the deviation of the `log(sans/tans)` from an integer value
+- `tol` absolute tolerance for the deviation of the `log(sans/tans)` from an integer value.
 
 ### Question variables
 
