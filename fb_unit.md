@@ -18,7 +18,7 @@ Examples for the tolerance:
 ### Question variables
 
 ```
-fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %tnum],
+fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
   /* special feedback if teacher's answer is zero */
