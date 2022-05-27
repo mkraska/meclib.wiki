@@ -18,22 +18,26 @@ Examples for the tolerance:
 ### Question variables
 
 ```
-fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum],
+fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
   /* if tol=0 just indicate deviation */
-   if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
+  if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
   /* special feedback if teacher's answer is zero */
   if %_tnum+1.0=1.0  then return(" Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
   /* check of the sign */
   if %_snum/%_tnum <0 then return(" Pr&uuml;fen Sie das Vorzeichen."),
+  /* go back if error is less than tolerance */
+  if abs((%_snum-%_tnum)/%_tnum) < %_tol then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
+  /* OoM and mantissa error */
+  %_oom: log(abs(%_snum/%_tnum))/log(10),
+  %_mnt: 10^( %_oom - round(%_oom)),
   /* Mantissa check */
-  if abs(round( log(abs(%_snum/%_tnum))/log(10))-log(abs(%_snum/%_tnum))/log(10)) <%_tol
-  then return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
-/* general hint on precision */
+  if abs(1-%_mnt) <%_tol and abs(%_oom)>0.1 then 
+    return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
+  /* general hint on precision */
   else return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
 [%_snum,%_tnum] );
-
 ```
 ### PRT
 
