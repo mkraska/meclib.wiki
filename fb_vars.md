@@ -66,6 +66,12 @@ If you want to check the coefficients of all variables:
 
     {@fb_vars(sans, tans, listofvars(tans))@}`
 
+Feedback for vector components in a matrix answer test:
+
+    {@fb_vars(S_RF[1,1], RF[1,1], [], "\\(x\\):")@}
+    {@fb_vars(S_RF[2,1], RF[2,1], [], "<br>\\(y\\):")@}
+    {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "<br>\\(z\\):")@}
+
 
 ## STACK 4.4
 
