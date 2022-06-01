@@ -1,14 +1,15 @@
 ### Feedback for symbolic input
 
-`fb_vars(sans, tans, vars)`
+`fb_vars(sans, tans, vars, label)`
 
-Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check. If
+Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check (or just use two arguments).
 
 If `tans` doesn't contain any variable, then no feedback is given (a random result might be zero occasionally).
 
 - `sans` student's answer (usually the same as in the PRT node)
 - `tans` teacher's answer (usually the same as in the PRT node)
-- `vars` list with vars, for which a check of coefficient is made. If not needed, set it to `[]`.
+- `vars` (optional) list with vars, for which a check of coefficient is made. If not needed but you want a label, set it to `[]`
+- `label` (optional) Text to preceed the feedback text. Only used if there is actual feedback text (you won't get just the label with nothing to follow).
 
 ![image](https://user-images.githubusercontent.com/12987918/165973610-e0f20dfd-3a37-4333-a60e-4766378e13b7.png)
 
@@ -29,9 +30,11 @@ https://github.com/maths/moodle-qtype_stack/issues/793 discusses if this could b
 ### Question Variables
 
 ```
-fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt, %_L],
+fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,%_extras, %_missing,simp, %_txt, %_L],
+    if length(%_opt)>0 then %_vars: %_opt[1] else %_vars: [], 
+    if length(%_opt)>1 then %_label: %_opt[2] else %_label: "",
+    %_txt: %_label,
     simp: true, /* Extract vars with simp:true does mean that "x/x+y" -> [y] */
-    %_txt: "",
     %_sansvar: setify(listofvars(%_sans)),
     %_tansvar: setify(listofvars(%_tans)),
     /* Say nothing if tans is free of vars (e.g. because it is zero) */
@@ -45,28 +48,31 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     if length(%_missing) > 0 then 
     %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
-    if %_txt # "" then return(%_txt),
+    if %_txt # %_label then return(%_txt),
     %_L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
     if length(%_L)=0 then return( ""),
-    if length(%_L)=1 then return(sconcat(" Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).")),
-    return(sconcat(" Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).")),
+    if length(%_L)=1 then return(sconcat(%_label," Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).")),
+    return(sconcat(%_label," Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).")),
   "" );
 ```
 
 ### Feedback Node
 
-    {@fb_vars(sans, tans, vars)@}`
+    {@fb_vars(sans, tans, vars, label)@}`
 
-If you don't want a comparison of coefficients:
+If you don't want a label:
 
-    {@fb_vars(sans, tans, [])@}
+    {@fb_vars(sans, tans, vars)@}
 
+If you don't want a label and don't want to check the coefficients:
+
+    {@fb_vars(sans, tans)@}
 
 If you want to check the coefficients of all variables:
 
     {@fb_vars(sans, tans, listofvars(tans))@}`
 
-Feedback for vector components in a matrix answer test:
+Feedback for vector components in a matrix answer test. Labels are provided to specify to which component the feedback applies.
 
     {@fb_vars(S_RF[1,1], RF[1,1], [], "\\(x\\):")@}
     {@fb_vars(S_RF[2,1], RF[2,1], [], "<br>\\(y\\):")@}
