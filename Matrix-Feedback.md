@@ -14,6 +14,14 @@
 | SAns| `S_<name>`
 | TAns | `<name>`
 
+You can apply [[fb_vars]] to the individual components. Provide labels to specify to which component the feedback applies.
+
+    {@fb_vars(S_RF[1,1], RF[1,1], [], "\\(x\\):")@}
+    {@fb_vars(S_RF[2,1], RF[2,1], [], "<br>\\(y\\):")@}
+    {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "<br>\\(z\\):")@}
+
+
+
 ### Potential response tree for numeric answers
 
     toList(m):= args(transpose(m))[1];
