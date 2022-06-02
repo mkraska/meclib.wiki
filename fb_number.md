@@ -31,7 +31,9 @@ fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt],
     return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
   /* general hint on precision */
   else return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
-[%_snum,%_tnum] );```
+[%_snum,%_tnum] );
+```
+
 ### PRT
 
 Put this to the feedback text of the `false` branch of the first node.
