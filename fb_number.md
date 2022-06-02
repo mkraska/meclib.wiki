@@ -40,9 +40,9 @@ Put this to the feedback text of the `false` branch of the first node.
 
     {@fb_number(sans, tans, tol)@}
 
-In the  `true` branch of the first set the tolerance to zero, otherwise the feedback may be wrong.
+In the `true` branch of the first answer test set the tolerance to zero, otherwise the feedback may be wrong.
 
-    {@fb_number(sans, tans, tol)@}
+    {@fb_number(sans, tans, 0)@}
 
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
