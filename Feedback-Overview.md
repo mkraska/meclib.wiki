@@ -34,6 +34,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 ### Other special purpose feedback
 
 - [[fb_HAG]] feedback rectangular triangles (hypothenuse too short or too long)
+- [[Matrix Feedback]]
 
 ### Input and validation issues
 
