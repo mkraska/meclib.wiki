@@ -20,8 +20,6 @@ You can apply [[fb_vars]] to the individual components. Provide labels to specif
     {@fb_vars(S_RF[2,1], RF[2,1], [], "<br>\\(y\\):")@}
     {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "<br>\\(z\\):")@}
 
-
-
 ### Potential response tree for numeric answers
 
     toList(m):= args(transpose(m))[1];
@@ -32,3 +30,9 @@ You can apply [[fb_vars]] to the individual components. Provide labels to specif
 | Answer test | NumRelative
 | SAns| `toList(S_<name>)`
 | TAns | `toList(<name>)`
+
+You can apply [[fb_number]] to the individual components. Provide labels to specify to which component the feedback applies.
+
+    <br>\(x\): {@fb_number(S_A[1,1], A[1,1], 0.005)@}
+    <br>\(y\): {@fb_number(S_A[2,1], A[2,1], 0.005)@}
+    <br>\(z\): {@fb_number(S_A[3,1], A[3,1], 0.005)@}
