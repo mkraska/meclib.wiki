@@ -17,3 +17,6 @@ version with two arrows
 - `[xc, yc]` center point
 - `[xs,ys]` end point of radial baseline 
 - `angle` angle in °, counterclockwise from base line.
+
+
+![Angle](https://user-images.githubusercontent.com/105876203/171674037-4a7bca7a-f39f-4c11-b635-144903b9c8a3.JPG)
