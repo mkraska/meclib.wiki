@@ -50,4 +50,8 @@ In the `true` branch of the first answer test set the tolerance to zero, otherwi
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
 
+You can use the function for [[Matrix Feedback]] to the individual components. Provide labels to specify to which component the feedback applies.
 
+    <br>\(x\): {@fb_number(S_A[1,1], A[1,1], 0.005)@}
+    <br>\(y\): {@fb_number(S_A[2,1], A[2,1], 0.005)@}
+    <br>\(z\): {@fb_number(S_A[3,1], A[3,1], 0.005)@}
