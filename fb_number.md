@@ -1,10 +1,11 @@
 ### Feedback function for numeric input.
 
 This function performs the following checks with numbers:
+- If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large). If student's answer is also zero, then zero absolute deviation is indicated. 
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
 - % deviation, see also [[Feedback on Numeric Precision]]
-- if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
+
 
 `fb_number(sans, tans, tol)`
 - `sans` student's answer, 
@@ -18,7 +19,9 @@ fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt],
   /* if tol=0 just indicate deviation */
   if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
   /* special feedback if teacher's answer is zero */
-  if %_tnum+1.0=1.0  then return(" Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
+  if %_tnum+1.0=1.0  then 
+     if %_snum+1.0=1.0 then return("Abweichung: 0") 
+     else return(" Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
   /* check of the sign */
   if %_snum/%_tnum <0 then return(" Pr&uuml;fen Sie das Vorzeichen."),
   /* go back if error is less than tolerance */
