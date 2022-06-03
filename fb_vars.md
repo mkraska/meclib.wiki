@@ -48,11 +48,11 @@ fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,
     if length(%_missing) > 0 then 
     %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
-    if %_txt # %_label then return(%_txt),
+    if %_txt # %_label then return(sconcat(%_txt, "<br>")),
     %_L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
     if length(%_L)=0 then return( ""),
-    if length(%_L)=1 then return(sconcat(%_label," Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).")),
-    return(sconcat(%_label," Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).")),
+    if length(%_L)=1 then return(sconcat(%_label," Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).<br>")),
+    return(sconcat(%_label," Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).<br>")),
   "" );
 ```
 
@@ -74,9 +74,9 @@ If you want to check the coefficients of all variables:
 
 Feedback for vector components in a matrix answer test. Labels are provided to specify to which component the feedback applies.
 
-    {@fb_vars(S_RF[1,1], RF[1,1], [], "\\(x\\):")@}
-    {@fb_vars(S_RF[2,1], RF[2,1], [], "<br>\\(y\\):")@}
-    {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "<br>\\(z\\):")@}
+    {@fb_vars(S_RF[1,1], RF[1,1], [],      "\\(x\\):")@}
+    {@fb_vars(S_RF[2,1], RF[2,1], [],      "\\(y\\):")@}
+    {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "\\(z\\):")@}
 
 
 ## STACK 4.4
