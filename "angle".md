@@ -13,7 +13,11 @@ try it yourself: https://jsfiddle.net/ks5yaqzn/5/
 
 `[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
 
+![Angle1](https://user-images.githubusercontent.com/105876203/172453236-6c9108e3-9038-4999-afe7-4d574c5ffe02.JPG)
+
 version with single arrow
+
+try it yourself: https://jsfiddle.net/ks5yaqzn/10/
 
 `[ "angle2", "name", [xc, yc], [xs,ys], radius, angle ]` 
 
