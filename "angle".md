@@ -24,6 +24,9 @@ try it yourself: https://jsfiddle.net/ks5yaqzn/10/
 ![Angle2](https://user-images.githubusercontent.com/105876203/172453391-2c4f314a-ef74-4562-8ffa-27a94b76a3a7.JPG)
 
 version with two arrows
+
+try it yourself: https://jsfiddle.net/ks5yaqzn/12/
+
 - `"name"` label text, typeset in MathJax math mode
 - `[xc, yc]` center point
 - `[xs,ys]` end point of radial baseline 
