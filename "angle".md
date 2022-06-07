@@ -8,6 +8,8 @@ angular dimension consisting of two radial lines, arc and label.
 
 symbol for right angle (dot inside arc)
 
+Test it: https://jsfiddle.net/ks5yaqzn/5/
+
 
 `[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
 
