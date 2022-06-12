@@ -1,5 +1,9 @@
 `[ "crosshair","", [x0, y0], [xref, yref], [fx, fy], [dpx, dpy] ]` 
 
+![image](https://user-images.githubusercontent.com/105876203/173238611-4350e2a5-a44d-4311-ac54-47d9e2fac8c1.png)
+
+try it yourself: https://jsfiddle.net/y37enaqm/7/
+
 Interactive crosshair for indicating or reading off co-ordinate values. The crosshair snaps to objects of type [["line"]], [["spline"]] and others (if they push components to the target list).
 
 - `[x0,y0]` initial location in standard grid units
