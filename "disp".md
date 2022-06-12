@@ -1,5 +1,9 @@
 `[ "disp", "name", [x,y], angle, offset, length]` 
 
+![image](https://user-images.githubusercontent.com/105876203/173241523-f36213c7-4cfe-4b2a-a0b6-e293b0799ccf.png)
+
+try it yourself: https://jsfiddle.net/y37enaqm/24/
+
 small red arrow with label (indication of displacement). Same as [[dir]], except for the color.
 - `"name"` label, typeset in MathJax math mode
 - `[x,y]` start point
