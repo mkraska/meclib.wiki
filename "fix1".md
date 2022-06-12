@@ -2,7 +2,7 @@
 
 ![fix1_angle](https://user-images.githubusercontent.com/105876203/173241649-a797611f-0fd0-47fb-b93e-1aced80b583a.JPG)
 
-try it yourself:
+try it yourself: https://jsfiddle.net/y37enaqm/27/
 
 floating bearing with label, support in vertical direction for angle = 0
 - `"name"` label, typeset in MathJax math mode.
