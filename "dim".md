@@ -2,7 +2,7 @@
 
 ![Dim_off-1](https://user-images.githubusercontent.com/105876203/173238862-a83b9d18-d283-4af7-b117-150ff85cfae4.JPG)
 
-try it yourself: https://jsfiddle.net/y37enaqm/12/
+try it yourself: https://jsfiddle.net/y37enaqm/16/
 
 Linear dimension with label
 - `"name"` label text, typeset in MathJax math mode (stars `*` are replaced by small spaces `\;`)
