@@ -1,5 +1,10 @@
 `[ "fix13", "name", [x, y], angle, state ]`
 
+![fix13_pivot point](https://user-images.githubusercontent.com/105876203/173431429-7f034ba9-a6fb-4af1-902e-561ccb0190ef.JPG)
+
+try it yourself: https://jsfiddle.net/6orgcfwu/9/
+
+
 axial and angular support, floats in vertical direction for angle = 0°
 
 - `"name"` label, typeset in MathJax math mode.
