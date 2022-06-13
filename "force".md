@@ -7,6 +7,7 @@ the offset value in this picture is -10
 try it yourself: https://jsfiddle.net/6orgcfwu/14/
 
 
+
 force vector (blue arrow with blue label). In the active version, the vector has two control point for interactive modification. The tail point can be dragged to translate the arrow, the head point can be used to change direction and length. 
 
 Doubleclick on the arrow deletes an active force vector. 
