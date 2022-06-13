@@ -2,6 +2,10 @@
 
 ![image](https://user-images.githubusercontent.com/105876203/173431963-85096eee-e15a-4efd-b46b-1f891fc3d134.png)
 
+the offset value in this picture is -10
+
+try it yourself: https://jsfiddle.net/6orgcfwu/14/
+
 
 force vector (blue arrow with blue label). In the active version, the vector has two control point for interactive modification. The tail point can be dragged to translate the arrow, the head point can be used to change direction and length. 
 
