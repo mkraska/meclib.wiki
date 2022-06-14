@@ -1,5 +1,9 @@
 `[ "rope", "name", [x1, y1], r1, [x2,y2], r2 ]` 
 
+![image](https://user-images.githubusercontent.com/105876203/173608799-3e4fb767-fac2-46de-8d12-f960975f03b4.png)
+
+try it yourself: https://jsfiddle.net/swur5gbn/50/
+
 Tangent line to two circles with center and radius given. Negative r values select the tangent point on the left side from the line C1-C2.
 Represents ropes running between disks.
 - `"name"` label text, typeset as normal text. Add `\\(` and `\\)` to enforce math mode.
