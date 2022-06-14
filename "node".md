@@ -1,5 +1,9 @@
 `[ "node", "name", [x,y], off ]` 
 
+![image](https://user-images.githubusercontent.com/105876203/173604939-51e5648b-c91e-4b08-9c7f-cde44013ab88.png)
+
+try it yourself: https://jsfiddle.net/swur5gbn/32/
+
 Node (small white circle, typically indicates hinge point) with label. 
 - `"name"` label text, typeset in MathJax math mode.
 - `[x,y]` center point
