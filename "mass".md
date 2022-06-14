@@ -1,4 +1,4 @@
-'[ "mass", "name", [x1, y1], r, off ] '
+`[ "mass", "name", [x1, y1], r, off ] `
 
 black filled circle with label
 - `"name"` label, typeset in MathJax math mode
