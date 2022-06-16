@@ -32,10 +32,13 @@ try it yourself: https://jsfiddle.net/ks5yaqzn/12/
 - `[xs,ys]` end point of radial baseline 
 - `angle` angle in °, counterclockwise from base line.
 
+![image](https://user-images.githubusercontent.com/12987918/174116659-71c2ec29-16c0-4073-8d5a-99ca6760f9ab.png)
 
-`     [`
-       `[ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],`
-       `["angle", ".", [2,-2],[3,-2],0.4,90],`
-       `["point", "C", [2,-2]],`
-       `["point", "S", [3,-2]]`
-     `]`
+```     
+[  
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  ["angle", ".", [2,-2],[3,-2],0.4,90],
+  ["point", "C", [2,-2]],
+  ["point", "S", [3,-2]]
+]
+```     
