@@ -33,3 +33,9 @@ try it yourself: https://jsfiddle.net/ks5yaqzn/12/
 - `angle` angle in °, counterclockwise from base line.
 
 
+`     [`
+       `[ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],`
+       `["angle", ".", [2,-2],[3,-2],0.4,90],`
+       `["point", "C", [2,-2]],`
+       `["point", "S", [3,-2]]`
+     `]`
