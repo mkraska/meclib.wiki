@@ -39,11 +39,21 @@ version with single arrow
 
 `[ "angle2", "name", [xc, yc], [xs,ys], radius, angle ]` 
 
-![Angle2](https://user-images.githubusercontent.com/105876203/172453391-2c4f314a-ef74-4562-8ffa-27a94b76a3a7.JPG)
-
 version with two arrows
 
-try it yourself: https://jsfiddle.net/ks5yaqzn/12/
+![image](https://user-images.githubusercontent.com/105876203/174659932-45555f93-0f85-40d9-9615-6a05a094e9a3.png)
+
+```
+[  
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  ["angle1", ".", [2,-2],[3,-2],0.4,45],
+  ["point", "C", [2,-2]],
+  ["point", "S", [3,-2]]
+]
+
+```
+<br><br>
+
 
 - `"name"` label text, typeset in MathJax math mode
 - `[xc, yc]` center point
