@@ -2,7 +2,7 @@
 
 angular dimension consisting of two radial lines, arc and label. 
 
-######Right Angle
+###### Right Angle
 
 `[ "angle", ".", [xc, yc], [xs,ys], radius, (-)90 ] `
 
