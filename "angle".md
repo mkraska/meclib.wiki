@@ -4,11 +4,19 @@ angular dimension consisting of two radial lines, arc and label.
 
 `[ "angle", ".", [xc, yc], [xs,ys], radius, (-)90 ] `
 
-![Angle](https://user-images.githubusercontent.com/105876203/172452317-3cddc994-fe4c-4eb0-8a98-f5fffe32b565.JPG)
-
 symbol for right angle (dot inside arc)
 
-try it yourself: https://jsfiddle.net/ks5yaqzn/5/
+
+![image](https://user-images.githubusercontent.com/105876203/174659026-3c2fa9a5-f734-47e9-9e55-83923fa9dca4.png)
+
+```     
+[  
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  ["angle", ".", [2,-2],[3,-2],0.4,90],
+  ["point", "C", [2,-2]],
+  ["point", "S", [3,-2]]
+]
+``` 
 
 
 `[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
