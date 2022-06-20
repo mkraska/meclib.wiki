@@ -17,7 +17,7 @@ symbol for right angle (dot inside arc)
   ["point", "S", [3,-2]]
 ]
 ``` 
-<br>
+<br><br>
 
 `[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
 
