@@ -23,7 +23,7 @@ symbol for right angle (dot inside arc)
 
 version with single arrow
 
-![image](https://user-images.githubusercontent.com/105876203/174659397-bcc9cec7-54e3-4674-9372-4e0501494c84.png)
+![image](https://user-images.githubusercontent.com/105876203/174660229-488b0663-2e8e-4383-9171-1a67a2276179.png)
 
 ```
 [  
