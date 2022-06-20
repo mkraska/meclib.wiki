@@ -36,10 +36,11 @@ version with single arrow
   ["point", "C", [2,-2]],
   ["point", "S", [3,-2]]
 ]
-
 ```
 
 <br><br>
+
+### Two Arrows Angle
 
 `[ "angle2", "name", [xc, yc], [xs,ys], radius, angle ]` 
 
