@@ -21,11 +21,21 @@ symbol for right angle (dot inside arc)
 
 `[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
 
-![Angle1](https://user-images.githubusercontent.com/105876203/172453236-6c9108e3-9038-4999-afe7-4d574c5ffe02.JPG)
-
 version with single arrow
 
-try it yourself: https://jsfiddle.net/ks5yaqzn/10/
+![image](https://user-images.githubusercontent.com/105876203/174659397-bcc9cec7-54e3-4674-9372-4e0501494c84.png)
+
+```
+[  
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  ["angle1", ".", [2,-2],[3,-2],0.4,45],
+  ["point", "C", [2,-2]],
+  ["point", "S", [3,-2]]
+]
+
+```
+
+<br><br>
 
 `[ "angle2", "name", [xc, yc], [xs,ys], radius, angle ]` 
 
