@@ -4,9 +4,7 @@
 
 angular dimension consisting of two radial lines, arc and label
 
-<br>
 
-***Explaination:***
 
 - `"name"` label text, typeset in MathJax math mode
 - `[xc, yc]` center point
