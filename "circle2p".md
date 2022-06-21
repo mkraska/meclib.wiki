@@ -1,8 +1,5 @@
 `[ "circle2p", "label1","label2", [x1,y1],[x2,y2], f ]`
 
-
-try it yourself: https://jsfiddle.net/ks5yaqzn/36/
-
 circle with two draggable perimeter points, meant for [[Mohr's circle]] construction.
 
 The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `names` input field.
