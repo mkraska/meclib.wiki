@@ -18,6 +18,7 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
     [ "grid", "","", -5,6,-5,5, 50 ],
     [ "circle", "name", [2, 2], 1 , 45],
     [ "point", "C", [2,2]],
+    [ "point", "P", [3,2]],
     [ "dir", "R", [2,2], -45, 15, 1]
 ]
 ```
