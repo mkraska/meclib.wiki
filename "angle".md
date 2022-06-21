@@ -1,4 +1,3 @@
-# Angle
 
 `[ "angle", "name", [xc, yc], [xs,ys], radius, angle ] `
 
@@ -11,7 +10,6 @@ angular dimension consisting of two radial lines, arc and label
 - `[xs,ys]` end point of radial baseline 
 - `angle` angle in °, counterclockwise from base line.
 
-<br>
 
 ### Right Angle
 
@@ -30,7 +28,6 @@ symbol for right angle (dot inside arc)
   ["point", "S", [3,-2]]
 ]
 ``` 
-<br><br>
 
 ### Single Arrow Angle
 
@@ -49,7 +46,6 @@ version with single arrow
 ]
 ```
 
-<br><br>
 
 ### Two Arrows Angle
 
