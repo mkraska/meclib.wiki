@@ -1,9 +1,5 @@
 `[ "fix12", "name", [x, y], angle, state ]`
 
-![image](https://user-images.githubusercontent.com/105876203/173430753-99c3f080-0cb9-40a0-94ef-121860e5d4f8.png)
-
-try it yourself: https://jsfiddle.net/6orgcfwu/1/
-
 
 fixed bearing with label, horizontal base line for angle = 0
 
@@ -13,3 +9,13 @@ fixed bearing with label, horizontal base line for angle = 0
 - `state` (optional, default: `"locked"`) `"hide"` or `"show"`. If missing, object can't be switched interactively.
 
 See [[Feedback for "fix12"]] for feedback functions in free body diagrams.
+
+![image](https://user-images.githubusercontent.com/105876203/175362079-e093f104-6bc2-4206-b32f-fa89644e2f4f.png)
+
+```
+[
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "fix12", "name", [2, 2], 0 ],
+  [ "point", "pivot point", [2,2] ]
+]
+```
