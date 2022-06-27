@@ -8,7 +8,7 @@ small arrow with label (indication of coordinate axes).
 - `offset` (optional, defaults to 10 pixels) distance from arrow to text anchor point in pixels. If `offset` < 0, then the label is placed at the tail of the arrow, otherwise at the head.
 - `length` (optional, defaults to equivalent of 24 pixels), in standard grid units 
 
-![image](https://user-images.githubusercontent.com/105876203/175360736-35b31eb3-d496-4a7e-bbf6-dacd65025300.png)
+![image](https://user-images.githubusercontent.com/105876203/176009791-6f03ec4d-a812-4246-9b82-dc6ec7374493.png)
 
 ```
 [
