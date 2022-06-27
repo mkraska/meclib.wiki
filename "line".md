@@ -1,8 +1,5 @@
 `[ "line", "name", [x1, x2,...], [y1, y2,...] ,dash, th ]` 
 
-![image](https://user-images.githubusercontent.com/105876203/173602291-2c37b891-ab2a-4751-9cbf-1cea8c64e7ee.png)
-
-try it yourself: https://jsfiddle.net/swur5gbn/12/
 
 
 polyline with optional dash style ( "--", ".", "-."..defaults to solid line) and thickness (defaults to 0.8)
@@ -10,3 +7,14 @@ polyline with optional dash style ( "--", ".", "-."..defaults to solid line) and
 - `[x1, x2,...], [y1, y2,...]` lists of x and y values. Must have same length.
 - `dash` (optional, defaults to `"-"`) line style. possible values: `"-", "--", ".", "-."` (self explaining)
 - `th` (optional, default: 0.8) thickness in pixel
+
+![image](https://user-images.githubusercontent.com/105876203/176011919-2de88923-4064-46c6-9906-bb6ed6ffb7ed.png)
+
+
+```
+[
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "line", "name", [1, 2,3,4], [1,2,2,1] ],
+  [ "line", "name", [2,3], [1,1] ]
+]
+```
