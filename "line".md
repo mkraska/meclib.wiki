@@ -8,13 +8,13 @@ polyline with optional dash style ( "--", ".", "-."..defaults to solid line) and
 - `dash` (optional, defaults to `"-"`) line style. possible values: `"-", "--", ".", "-."` (self explaining)
 - `th` (optional, default: 0.8) thickness in pixel
 
-![image](https://user-images.githubusercontent.com/105876203/176011919-2de88923-4064-46c6-9906-bb6ed6ffb7ed.png)
+![image](https://user-images.githubusercontent.com/105876203/176012291-9a4b5e8c-8b4f-4c67-b03e-e2f9bea05eb9.png)
 
 
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
   [ "line", "name", [1, 2,3,4], [1,2,2,1] ],
-  [ "line", "name", [2,3], [1,1] ]
+  [ "line", "name", [2,3], [1,1],"--" ]
 ]
 ```
