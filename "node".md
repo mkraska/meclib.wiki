@@ -2,8 +2,6 @@
 
 
 
-try it yourself: https://jsfiddle.net/swur5gbn/32/
-
 Node (small white circle, typically indicates hinge point) with label. 
 - `"name"` label text, typeset in MathJax math mode.
 - `[x,y]` center point
