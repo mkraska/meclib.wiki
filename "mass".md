@@ -1,8 +1,6 @@
 `[ "mass", "name", [x1, y1], r, off ] `
 
 
-try it yourself: https://jsfiddle.net/swur5gbn/23/
-
 
 black filled circle with label
 - `"name"` label, typeset in MathJax math mode
