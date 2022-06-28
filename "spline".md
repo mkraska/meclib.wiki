@@ -27,3 +27,19 @@ See [[Values and Slope of Splines]] on how to generate feedback on splines.
 </il>
 </details>
 ```
+
+![image](https://user-images.githubusercontent.com/105876203/176248374-8d380994-c726-4d78-a318-7cece58dabc3.png)
+
+```
+[
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "spline", "", [1, 1], [0, 1], [2,1], [0.5, 0], [0.5,1], "", "active" ],
+  [ "point", "0", [1,1] ],
+  [ "point", "1", [1,2] ],
+  [ "point", "2", [3,2] ],
+  [ "point", "t1", [1.5,1] ],
+  [ "point", "t2", [1.5,2] ]
+]
+```
+
+
