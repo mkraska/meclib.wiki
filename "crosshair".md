@@ -15,7 +15,7 @@ Usage examples:
 - indicating locations of centroids
 - indication of reference points for moments
 
-![image](https://user-images.githubusercontent.com/105876203/173238611-4350e2a5-a44d-4311-ac54-47d9e2fac8c1.png)
+![image](https://user-images.githubusercontent.com/12987918/176376204-933e736b-651a-403a-974f-25bcf2b23c48.png)
 
 ```
 [
