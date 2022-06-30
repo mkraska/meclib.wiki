@@ -10,13 +10,13 @@ The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `
 
 See also [["line2p"]] for draggable line and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
 
-![image](https://user-images.githubusercontent.com/105876203/174867194-5b67443e-6f8b-4f4d-90fe-805414ab5470.png)
+![image](https://user-images.githubusercontent.com/105876203/176689728-0651cc03-e158-4b31-8765-062568e5054e.png)
 
 ```
 [
     [ "grid", "","", -5,6,-5,5, 50 ],
     [ "circle2p", "label1","label2", [-1,0],[1,0] ],
-    [ "point", "1", [-1,0]],
-    [ "point", "2", [1,0]]
+    ["label", "1", [-1.3,0]],
+    ["label", "2", [1.2,-0.2]]
 ]
 ```
