@@ -8,13 +8,16 @@ small arrow with label (indication of coordinate axes).
 - `offset` (optional, defaults to 10 pixels) distance from arrow to text anchor point in pixels. If `offset` < 0, then the label is placed at the tail of the arrow, otherwise at the head.
 - `length` (optional, defaults to equivalent of 24 pixels), in standard grid units 
 
-![image](https://user-images.githubusercontent.com/105876203/176009791-6f03ec4d-a812-4246-9b82-dc6ec7374493.png)
+![image](https://user-images.githubusercontent.com/105876203/176698719-20c0cefd-3cf6-4fee-ac21-8f0e170732b6.png)
 
 ```
 [
-  [ "grid", "x","y", -5,5,-4,5, 50, [1,1], [0,0] ],
+  [ "grid", "","", -5,5,-4,5, 50, [1,1], [0,0] ],
   [ "dir", "name", [2,1], 45, 10, 2],
-  [ "point", "start point", [2,1] ]
+  [ "point", "start point", [2,1] ],
+  [ "angle1", "\\alpha", [2, 1], [3,1], 0.7, 45 ],
+  [ "dir", "name", [-2,1], 45, -10, 2],
+  [ "angle1", "\\alpha", [-2, 1], [-1,1], 0.7, 45 ]
 ]
 ```
 
