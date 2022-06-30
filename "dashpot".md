@@ -8,11 +8,13 @@ dashpot (for oscillators)
 - `offset` (optional, default: equivalent to r plus 8 pixels) lateral offset of the label
 
 
-![image](https://user-images.githubusercontent.com/105876203/173238780-3c4b4566-aba6-4a91-aa4d-d61eff32d8dc.png)
+![image](https://user-images.githubusercontent.com/105876203/176697424-410351d2-522f-418f-acd0-f47c1fda0bf9.png)
 
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [1,1], [0,0] ],
-  [ "dashpot", "name", [1,1], [3,1]]
+  [ "dashpot", "d", [1,1], [3,1]],
+  [ "point", "1", [1,1] ],
+  [ "point", "2", [3,1] ]
 ]
 ```
