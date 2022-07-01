@@ -27,11 +27,12 @@ Now assume that the result is proportional to the square root of L.
 
 It is not recommended to randomize also the question of 'to' or 'by', because this might get complicated with feedback.
 ```
+Lexp: -0.5; 
 Li: rand(length(template))+1;
 Ltext: template[Li][2];
 Lfactor: template[Li][1];
-Lauf: Lfactor^(-0.5)*100;
-Lum: (Lfactor^(-0.5)-1)*100;
+Lauf: Lfactor^Lexp*100;
+Lum: (Lfactor^Lexp-1)*100;
 ```
 
 ### Question text
