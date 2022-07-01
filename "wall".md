@@ -4,16 +4,16 @@
 Normal line with thin hatching at left side, specified by start and end point. 
 - `"name"` not used
 - `[x1, y1], [x2,y2]` start and end point
-- `angle` angle in ° of the hatch lines from the base line(usually +45/-45).
+- `angle` angle in ° of the hatch lines from the base line (usually +45/-45). The range is limited to -90...90°.
 
-![image](https://user-images.githubusercontent.com/105876203/176251010-03942109-6934-423e-8978-b11791235639.png)
-
+![image](https://user-images.githubusercontent.com/12987918/176925613-379b000e-8ad5-456a-828d-3d966fc48e07.png)
 
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "wall", "name", [1, 2], [4,2] , -45],
-  [ "point", "1", [1,2],8 ],
-  [ "point", "2", [4,2],7 ]
+  [ "wall", "name", [1, 2], [2,2] , 45],
+  [ "angle1", "\\alpha", [2,2], [3,2], 0.6, 45],
+  [ "label", "1", [1,1.8] ],
+  [ "label", "2", [2,1.8] ]
 ]
 ```
