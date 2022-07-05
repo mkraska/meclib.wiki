@@ -9,13 +9,14 @@ small red arrow with label (indication of displacement). Same as [[dir]], except
 - `length` (optional, defaults to equivalent of 24 pixels), in standard grid units 
 
 
-![image](https://user-images.githubusercontent.com/105876203/175361041-d31c302b-43ff-419e-bfd2-7a94f6a2167c.png)
+<img width="187" alt="Bildschirmfoto 2022-07-05 um 19 19 28" src="https://user-images.githubusercontent.com/105876203/177382277-985e2ec3-c153-45b5-a059-923c603f8866.png">
 
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [1,1], [0,0] ],
   [ "disp", "name", [2,1], 45, 10, 2],
-  [ "point", "start point", [2,1] ]
+  [ "point", "start point", [2,1] ],
+  [ "angle1", "\\alpha", [2, 1], [3,1], 0.7, 45 ]
 ]
 ```
 
