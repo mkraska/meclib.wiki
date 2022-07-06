@@ -25,3 +25,13 @@ See [[Feedback for "fix12"]] for feedback functions in free body diagrams.
   [ "label", "pivot point", [2,2.3] ]
 ]
 ```
+
+![image](https://user-images.githubusercontent.com/105876203/177613744-e642937c-9aa7-4487-a040-7a076b21d6ab.png)
+
+```
+[
+  [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "fix12", "A", [-2, 2], 0, "hide" ],
+  [ "label", "pivot point", [-2.5,2.3] ]
+]
+```
