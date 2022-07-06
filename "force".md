@@ -20,8 +20,6 @@ In these cases, parallelity checks may fail due to supposed misalignment. A reme
 
 ![image](https://user-images.githubusercontent.com/12987918/174118283-80d13c93-431e-46b9-b3d6-70a13fedf050.png)
 
-try it yourself: https://jsfiddle.net/6pd82b5r/
-
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
