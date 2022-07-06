@@ -10,12 +10,18 @@ fixed bearing with label, horizontal base line for angle = 0
 
 See [[Feedback for "fix12"]] for feedback functions in free body diagrams.
 
-![image](https://user-images.githubusercontent.com/105876203/175362079-e093f104-6bc2-4206-b32f-fa89644e2f4f.png)
+![image](https://user-images.githubusercontent.com/105876203/177613309-9177ac40-8835-4fcd-a011-2f325d53bf7d.png)
 
 ```
 [
-  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "fix12", "name", [2, 2], 0 ],
-  [ "point", "pivot point", [2,2] ]
+  [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "fix12", "A", [-2, 2], 0 ],
+  [ "label", "pivot point", [-2.5,2.3] ],
+  
+  [ "fix12", "B", [0, 2], -45 ],
+  [ "label", "pivot point", [-0.5,2.3] ],
+  
+  [ "fix12", "C", [2, 2], -90 ],
+  [ "label", "pivot point", [2,2.3] ]
 ]
 ```
