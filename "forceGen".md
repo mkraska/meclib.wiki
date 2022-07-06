@@ -7,6 +7,8 @@
 
 see also: [["force"]]
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/173600959-89c2ba96-c319-491e-af47-111ffddd336a.png)
 
 ```
