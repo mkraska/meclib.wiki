@@ -8,6 +8,8 @@ polyline with optional dash style ( "--", ".", "-."..defaults to solid line) and
 - `dash` (optional, defaults to `"-"`) line style. possible values: `"-", "--", ".", "-."` (self explaining)
 - `th` (optional, default: 0.8) thickness in pixel
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/176012291-9a4b5e8c-8b4f-4c67-b03e-e2f9bea05eb9.png)
 
 
