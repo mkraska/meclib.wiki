@@ -9,6 +9,8 @@ In the active version, these control points can be dragged interactively. Draggi
 - `[x1, y1], [x2,y2], [x3,y3]` center point, tail point, label point
 - `state` (optional, default: `"locked"`), can be set to `"active"`, then the object can be moved around interactively.
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/173604071-933badb0-39fb-4a1c-bc30-7b995a508cdc.png)
 
 ```
