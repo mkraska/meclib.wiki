@@ -7,6 +7,8 @@ If the label placement is not good, suppress it using "" as name and use a [["la
 - `"name"` label text, typeset in MathJax math mode
 - `[x1, y1], [x2,y2], [x3,y3]` center point, radius point, label point, respectively.
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/176247043-a8659de0-c052-42bd-9250-55dfb1f06a47.png)
 
 ```
