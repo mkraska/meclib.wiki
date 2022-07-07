@@ -13,7 +13,7 @@ Represents ropes running between disks.
 
 ![image](https://user-images.githubusercontent.com/12987918/167027194-ecdb0105-64b9-4742-b55d-0dbd53a1dc86.png)
 
-![image](https://user-images.githubusercontent.com/105876203/176246594-fd764de8-f160-487a-8330-2cdf6f3f9968.png)
+![image](https://user-images.githubusercontent.com/105876203/177801994-67eb325c-08d1-44be-a014-073fa6f9e1f5.png)
 
 ```
 [
@@ -24,7 +24,8 @@ Represents ropes running between disks.
   [ "point", "1", [2,2] ],
   [ "point", "2", [3,4] ],
   [ "dir", "r1", [2,2], -45, 9, 0.5],
-  [ "dir", "r2", [3,4], 0, 9, 0.5]
+  [ "dir", "r2", [3,4], 0, 9, 0.5],
+  [ "label", "name", [2.7, 3] ]
 ]
 ```
 
