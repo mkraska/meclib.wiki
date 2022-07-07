@@ -6,6 +6,9 @@ Normal line with thin hatching at left side, specified by start and end point.
 - `[x1, y1], [x2,y2]` start and end point
 - `angle` angle in ° of the hatch lines from the base line (usually +45/-45). The range is limited to -90...90°.
 
+
+### Example
+
 ![image](https://user-images.githubusercontent.com/12987918/176925613-379b000e-8ad5-456a-828d-3d966fc48e07.png)
 
 ```
