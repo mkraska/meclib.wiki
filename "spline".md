@@ -28,6 +28,8 @@ See [[Values and Slope of Splines]] on how to generate feedback on splines.
 </details>
 ```
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/176694582-ae0c40ba-2be9-47e6-a474-7b26a051546e.png)
 
 ```
