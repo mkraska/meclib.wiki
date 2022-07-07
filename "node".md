@@ -7,6 +7,8 @@ Node (small white circle, typically indicates hinge point) with label.
 - `[x,y]` center point
 - `off` (optional, default: 10 pixel) offset of label text anchor from center point
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/173604939-51e5648b-c91e-4b08-9c7f-cde44013ab88.png)
 
 ```
