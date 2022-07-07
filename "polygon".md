@@ -9,6 +9,8 @@ Polygon with light gray fill, represents bodies of arbitrary shape
 
 ![image](https://user-images.githubusercontent.com/105876203/173606239-a6ded88d-ac0d-4a04-a8c7-2f61ff05c694.png)
 
+### Example
+
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
