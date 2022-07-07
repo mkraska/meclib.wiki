@@ -6,6 +6,9 @@ Symbol for compression spring with label.
 - `n` (optional, default: smart value for nice appearance) number of turns
 - `off` (optional, default: equivalent to 14 pixel) lateral offset of the label anchor point
 
+
+### Example
+
 ![image](https://user-images.githubusercontent.com/105876203/176249535-c710edfd-1237-47e2-a694-7ad3fdeda2b1.png)
 
 ```
