@@ -9,6 +9,8 @@ Line load.
 - `phi` angle of force direction from vertical to baseline, in °
 - `state` (optional, default: `"locked"`) `"locked"`, `"hide"` or `"show"`. If missing, object can't be switched interactively.
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/12987918/167251790-e9169553-6de5-4fbf-a978-247f2d946d26.png)
 
 ![image](https://user-images.githubusercontent.com/105876203/173606834-abea543b-8a7b-4780-a723-8f95f65b4e90.png)
