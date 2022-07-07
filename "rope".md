@@ -9,6 +9,8 @@ Represents ropes running between disks.
 - `[x2, y2]` center of second disk
 - `r2` radius of second disk (can be zero, then line ends at the center)
 
+### Example
+
 ![image](https://user-images.githubusercontent.com/12987918/167027194-ecdb0105-64b9-4742-b55d-0dbd53a1dc86.png)
 
 ![image](https://user-images.githubusercontent.com/105876203/176246594-fd764de8-f160-487a-8330-2cdf6f3f9968.png)
