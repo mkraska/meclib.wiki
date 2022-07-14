@@ -22,10 +22,10 @@ You can apply [[fb_vars]] to the individual components. Provide labels to specif
 
 ### Potential response tree for numeric answers
 
-    toList(m):= args(transpose(m))[1];
-
+   
 | Field | Value
 |--|-- 
+| Feedback variables |  `toList(m):= args(transpose(m))[1];`
 | Format | Compact
 | Answer test | NumRelative
 | SAns| `toList(S_<name>)`
