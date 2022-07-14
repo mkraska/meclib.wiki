@@ -46,7 +46,7 @@ fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then 
-    %_txt: sconcat(%_txt," Erwartete Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
+    %_txt: sconcat(%_txt," Fehlende Variable: \\(", stack_disp_comma_separate(listify(%_missing)), "\\) (<code>", stack_disp_comma_separate(listify(%_missing)), "</code>)."  ),
     /* if set of vars is ok, then check for the terms with vars from given list (%_vars). */ 
     if %_txt # %_label then return(sconcat(%_txt, "<br>")),
     %_L: sublist (%_vars, lambda ([x], diff(%_sans-%_tans, x)#0)),
@@ -102,7 +102,7 @@ fb_vars(%_sans,%_tans,%_vars) := block([%_tansvar,%_sansvar,%_extras, %_missing,
     /* Check for missing vars */
     %_missing: setdifference(%_tansvar, %_sansvar),
     if length(%_missing) > 0 then  (
-      %_txt: castext_concat(%_txt, castext(" Erwartete Variable: ") ),
+      %_txt: castext_concat(%_txt, castext(" Fehlende Variable: ") ),
       %_txt: castext_concat(%_txt, fb_strip_list(listify(%_missing)) ),
       %_txt: castext_concat(%_txt, castext("." ) ) ),
     if %_txt # castext("") then return(txt),
