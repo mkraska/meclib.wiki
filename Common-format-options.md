@@ -2,19 +2,23 @@
 
 Note that you can globally set the multiplication sign to "none" in the question options. This is how to do it locally:
 
-`{@ (make_multsgn("blank"), a*b) @}`
+    {@ (make_multsgn("blank"), a*b) @}
 
 <img src="https://render.githubusercontent.com/render/math?math=ab"> instead of <img src="https://render.githubusercontent.com/render/math?math=a\cdot b">
 
-`{@ (stack_disp_fractions("i"), 1/x) @}`
+    {@ (stack_disp_fractions("i"), 1/x) @} 
 
 <img src="https://render.githubusercontent.com/render/math?math=1/x"> instead of <img src="https://render.githubusercontent.com/render/math?math=\frac{1}{x}">
 
-`{@ (make_multsgn("blank"), stack_disp_fractions("i"), a*b/x) @}`
+    {@ (make_multsgn("blank"), stack_disp_fractions("i"), a*b/x) @}
 
 <img src="https://render.githubusercontent.com/render/math?math=ab/x"> instead of <img src="https://render.githubusercontent.com/render/math?math=\frac{a\cdot b}{x}">
 
 ### Display of values with units
+
+Declare units:
+ 
+    stack_unit_si_declare(true);
 
 If you just display the variable, then it can happen, that a numerical value of 1 is cancelled, i.e. you get <img src="https://render.githubusercontent.com/render/math?math=L=\mathrm{m}"> instead of <img src="https://render.githubusercontent.com/render/math?math=L=1\,\mathrm{m}">.
 
