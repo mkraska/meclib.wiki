@@ -19,7 +19,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
   - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
   - Specify properties of the input fields: 
      - `objects` type: string, no validation
-     - `names` type: algebraic, no validation, allow floats
+     - `names` type: algebraic, no validation, allow float
 
 - **Non-interactive mode**: Modifications, if possible, aren't stored
   - add the following lines to the question text:
@@ -56,3 +56,11 @@ In STACK 4.4, you can insert meclib using the inclusion block instead of bulk pa
 
 
 This link points to the newest version of meclib. However, for changes to take effect, the question with the inclusion block has to be edited and saved. Any dummy edit will do.
+
+### Multiple Images
+
+A question can have more than one Meclib image. Currently, inclusion of meclib is required in each individual [[jsxgraph]] region. 
+
+You have to define individual variables for the contents, similar to `init` in the question variables or in the feedback variables.
+
+Example: TM3 02 03 (general feedback with separate image)
