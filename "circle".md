@@ -11,15 +11,16 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
 - `radius` radius
 - `angle` angular position of the radial dimension glyph (arrow with label). If negative, the arrow is inside the circle, otherwise it is outside.
 
-![image](https://user-images.githubusercontent.com/105876203/176696900-bb5f3771-a2a2-4f53-b153-04e2e6144789.png)
+![image](https://user-images.githubusercontent.com/12987918/179188770-b820d121-918d-4502-99be-1bc245cc79c2.png)
 
 ```
 [
     [ "grid", "","", -5,6,-5,5, 50 ],
-    [ "circle", "r", [-2, 2], [-1,2] , 45],
-    [ "circle", "r", [2, 2], 1 , -45],
+    [ "circle", "r", [-2, 2], [-1.5, 1.5] , 45],
+    [ "circle", "r", [2, 2], 0.8 , -45],
     [ "point", "C", [2,2]],
-    [ "point", "C", [-2,2]]
+    [ "point", "C", [-2,2]],
+    [ "point", "P", [-1.5, 1.5], 15]
 ]
 ```
 
