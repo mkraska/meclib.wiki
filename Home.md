@@ -19,6 +19,7 @@ This wiki covers
     - [[Units Overview]]
     - [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
     - [[HTML Tricks]]
+    - [Online LaTeX editor](https://latexeditor.lagrida.com/)
 - Feedback generation with Maxima
     - [[Feedback Overview]]
 - MecLib Development
