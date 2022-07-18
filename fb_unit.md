@@ -40,10 +40,10 @@ fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mn
     else %_diff: [],
     if not emptyp(%_diff) then  /* feedback restricted to predefined levels */
         if abs(%_snum)<abs(%_tnum) then
-        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu klein")) else
-        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu gro&szlig;"))  
+        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu klein.")) else
+        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu gro&szlig;."))  
  else /* general feedback on deviation */
-    return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")))
+    return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%.")))
 [%_snum,%_tnum] );
 ```
 ### PRT
