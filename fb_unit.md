@@ -38,7 +38,6 @@ fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mn
     if length(%_levels)>0 then  /* get level */
         %_diff: sublist (%_levels[1], lambda ([x], x<=abs(%_snum-%_tnum)/abs(%_tnum)*1000/10)) 
     else %_diff: [],
-        display(%_diff),
     if not emptyp(%_diff) then  /* feedback restricted to predefined levels */
         if abs(%_snum)<abs(%_tnum) then
         return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu klein")) else
