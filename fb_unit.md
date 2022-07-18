@@ -6,13 +6,11 @@ This function performs the following checks with units:
 - % deviation, see also [[Feedback on Numeric Precision]]
 - if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 
-`fb_unit(sans, tans, tol)`
+`fb_unit(sans, tans, tol, levels )`
 - `sans` student's answer, 
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. Set it to zero to avoid the tests and just display the deviation.
-
-Examples for the tolerance: 
-
+- `levels` (optional) list of threshold values for the feedback on precision. If given as `[0.5, 1, 10, 100]` then the feedback for a deviation of 2,5% will say "deviation at least 1%". If it is less then the lowest value, then the relative deviation is given just as if the argument were not given at all. So it makes sense to use the tolerance for correct values as the lowest threshold value (usually 0.5% or 0.005).
 
 
 ### Question variables
