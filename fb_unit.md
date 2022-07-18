@@ -18,7 +18,7 @@ Examples for the tolerance:
 ### Question variables
 
 ```
-fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt],
+fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mnt, %_diff],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
   /* if tol=0 just indicate deviation */
@@ -35,8 +35,18 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt],
   /* Mantissa check */
   if abs(1-%_mnt) <%_tol and abs(%_oom)>0.1 then 
     return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
-  /* general hint on precision */
-  else return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
+  /* feedback on precision */
+  else ( 
+    if length(%_levels)>0 then  /* get level */
+        %_diff: sublist (%_levels[1], lambda ([x], x<=abs(%_snum-%_tnum)/abs(%_tnum)*1000/10)) 
+    else %_diff: [],
+        display(%_diff),
+    if not emptyp(%_diff) then  /* feedback restricted to predefined levels */
+        if abs(%_snum)<abs(%_tnum) then
+        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu klein")) else
+        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu groß"))  
+ else /* general feedback on deviation */
+    return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")))
 [%_snum,%_tnum] );
 ```
 ### PRT
