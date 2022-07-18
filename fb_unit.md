@@ -48,9 +48,13 @@ fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mn
 ```
 ### PRT
 
+
+
 Put this to the feedback text of the `false` branch of the first node.
 
     {@fb_unit(sans, tans, tol)@}
+
+    {@fb_unit(sans, tans, tol, [0.5, 1,5,20, 100])@}
 
 In the `true` branch of the first node, use this to suppress the tests and just display the deviation:
 
