@@ -1,3 +1,6 @@
+2022 07 18
+- Improvement of [[fb_unit]], discrete levels of precision feedback can be specified.
+
 2022 05 13
 - Add options for scale and decimal precision of the coordinate display of [["spline"]] objects
 - Improve the feedback function `fb_spline()`, see [[Values and Slope of Splines]]
