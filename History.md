@@ -1,5 +1,5 @@
-2022 07 18
-- Improvement of [[fb_unit]], discrete levels of precision feedback can be specified.
+2022 07 19
+- Improvement of the precision feedback in [[fb_unit]] and [[fb_number]]. The percent deviation is given with just one significant figure. "Deviation is at least xxx%".
 
 2022 05 13
 - Add options for scale and decimal precision of the coordinate display of [["spline"]] objects
