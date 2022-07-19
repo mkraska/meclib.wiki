@@ -12,6 +12,9 @@ This function performs the following checks with numbers:
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. If it is zero and `tans` is nonzero, then the relative deviation is shown (for use in the true branch of the PRT)
 
+![image](https://user-images.githubusercontent.com/12987918/179753315-c5c319c7-2715-4785-8df8-4be2d6e75b69.png)
+
+
 ### Question variables
 
 ```
