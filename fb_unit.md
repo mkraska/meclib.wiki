@@ -3,7 +3,7 @@
 This function performs the following checks with units:
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
-- % deviation, see also [[Feedback on Numeric Precision]]
+- % deviation, eventually in discrete steps. See also [[Feedback on Numeric Precision]]
 - if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 
 `fb_unit(sans, tans, tol, levels )`
