@@ -1,6 +1,6 @@
 ### Feedback function for units input.
 
-This function performs the following checks with units:
+This function performs the following checks with units (see [[fb_var]] and [[fb_number]] for other functions):
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
 - % deviation, with one significant digit.
