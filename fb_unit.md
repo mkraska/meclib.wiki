@@ -3,14 +3,13 @@
 This function performs the following checks with units:
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
-- % deviation, eventually in discrete steps. See also [[Feedback on Numeric Precision]]
+- % deviation, with one significant digit.
 - if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 
-`fb_unit(sans, tans, tol, levels )`
+`fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. Set it to zero to avoid the tests and just display the deviation.
-- `levels` (optional) list of threshold values for the feedback on precision. If given as `[0.5, 1, 10, 100]` then the feedback for a deviation of 2,5% will say "deviation at least 1%". If it is less then the lowest value, then the relative deviation is given just as if the argument were not given at all. So it makes sense to use the tolerance for correct values as the lowest threshold value (usually 0.5% or 0.005).
 
 
 ### Question variables
@@ -52,8 +51,6 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt, %_d],
 Put this to the feedback text of the `false` branch of the first node.
 
     {@fb_unit(sans, tans, tol)@}
-
-    {@fb_unit(sans, tans, tol, [0.5, 1,5,20, 100])@}
 
 In the `true` branch of the first node, use this to suppress the tests and just display the deviation:
 
