@@ -16,7 +16,7 @@ This function performs the following checks with units:
 ### Question variables
 
 ```
-fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mnt, %_diff],
+fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt, %_d],
   %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
   %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
   /* if tol=0 just indicate deviation */
@@ -33,17 +33,16 @@ fb_unit(%_sans, %_tans, %_tol, [%_levels]) := block([%_snum, %_tnum, %_oom, %_mn
   /* Mantissa check */
   if abs(1-%_mnt) <%_tol and abs(%_oom)>0.1 then 
     return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
-  /* feedback on precision */
-  else ( 
-    if length(%_levels)>0 then  /* get level */
-        %_diff: sublist (%_levels[1], lambda ([x], x<=abs(%_snum-%_tnum)/abs(%_tnum)*1000/10)) 
-    else %_diff: [],
-    if not emptyp(%_diff) then  /* feedback restricted to predefined levels */
-        if abs(%_snum)<abs(%_tnum) then
-        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu klein.")) else
-        return(sconcat(" Der Betrag ist um mindestens ", last(%_diff) , "% zu gro&szlig;."))  
- else /* general feedback on deviation */
-    return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%.")))
+  /* general hint on precision */
+  else(
+    %_d: float(abs((1-abs(%_snum)/abs(%_tnum)))*100),  /* % Abweichung */
+    %_oom:10^round(log(%_d)/log(10.)-0.5),
+    %_d: float(round(floor(%_d/%_oom)))*%_oom,
+    if %_d>=1 then %_d:round(%_d),
+    if abs(%_snum)<abs(%_tnum) then        
+        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu klein.")) else
+        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu gro&szlig;."))       
+  ), 
 [%_snum,%_tnum] );
 ```
 ### PRT
