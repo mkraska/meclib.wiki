@@ -4,7 +4,7 @@ This function performs the following checks with numbers:
 - If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large). If student's answer is also zero, then zero absolute deviation is indicated. 
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
-- % deviation, see also [[Feedback on Numeric Precision]]
+- % deviation with one significant digit (e.g. at least 0.01 or 0.3 or 30 deviation)
 
 
 `fb_number(sans, tans, tol)`
@@ -15,7 +15,7 @@ This function performs the following checks with numbers:
 ### Question variables
 
 ```
-fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt],
+fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt, %_d],
   /* if tol=0 just indicate deviation */
   if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
   /* special feedback if teacher's answer is zero */
@@ -33,7 +33,15 @@ fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt],
   if abs(1-%_mnt) <%_tol and abs(%_oom)>0.1 then 
     return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
   /* general hint on precision */
-  else return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
+  else(
+    %_d: float(abs((1-abs(%_snum)/abs(%_tnum)))*100),  /* % Abweichung */
+    %_oom:10^round(log(%_d)/log(10.)-0.5),
+    %_d: float(round(floor(%_d/%_oom)))*%_oom,
+    if %_d>=1 then %_d:round(%_d),
+    if abs(%_snum)<abs(%_tnum) then        
+        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu klein.")) else
+        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu gro&szlig;."))       
+  ), 
 [%_snum,%_tnum] );
 ```
 
