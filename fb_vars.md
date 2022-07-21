@@ -58,7 +58,7 @@ fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,
 
 ### Feedback Node
 
-    {@fb_vars(sans, tans, vars, label)@}`
+    {@fb_vars(sans, tans, vars, label)@}
 
 If you don't want a label:
 
