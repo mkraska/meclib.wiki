@@ -1,6 +1,6 @@
 ### Feedback function for numeric input.
 
-This function performs the following checks with numbers:
+This function performs the following checks with numbers (see [[fb_unit]] and [[fb_vars]] for other tests):
 - If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large). If student's answer is also zero, then zero absolute deviation is indicated. 
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
