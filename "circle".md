@@ -9,16 +9,22 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
 - `[xc, yc]` center point
 - `[xp,yp]` point on perimeter (alternative to specification of radius)
 - `radius` radius
-- `angle` angular position of the radial dimension glyph (arrow with label). If negative, the arrow is inside the circle, otherwise it is outside.
+- `angle` (optional, default: `0` ) angular position of the radial dimension glyph (arrow with label). If negative, the arrow is inside the circle, otherwise it is outside.
+- `state` (optionl, default: `"locked"`) state, can be set to 
+  - `"locked"` immutable by mouse actions
+  - `"show"` initally activated, can be deactivated by doubleclick
+  - `"hide"` initally deactivated, can be activated by doubleclick
 
-![image](https://user-images.githubusercontent.com/12987918/179188770-b820d121-918d-4502-99be-1bc245cc79c2.png)
+![image](https://user-images.githubusercontent.com/12987918/180446108-4db7108b-58b8-4deb-a8b9-2d66d88a0f91.png)
 
 ```
 [
     [ "grid", "","", -5,6,-5,5, 50 ],
-    [ "circle", "r", [-2, 2], [-1.5, 1.5] , 45],
-    [ "circle", "r", [2, 2], 0.8 , -45],
-    [ "point", "C", [2,2]],
+    [ "circle", "", [-2, 2], [-1.5, 1.5] , 45],
+    [ "circle", "r", [0, 2], 0.8 , -45, "hide" ],
+    [ "circle", "r_0", [2, 2], 0.4 ],
+    [ "circle", "", [4, 2], 0.4 ],
+    [ "point", "C", [0,2]],
     [ "point", "C", [-2,2]],
     [ "point", "P", [-1.5, 1.5], 15]
 ]
