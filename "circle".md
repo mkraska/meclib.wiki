@@ -1,7 +1,7 @@
-`[ "circle", "name", [xc, yc], [xp,yp] , angle]` 
+`[ "circle", "name", [xc, yc], [xp,yp] , angle, state ]` 
 
 
-`[ "circle", "name", [xc, yc], radius , angle] `
+`[ "circle", "name", [xc, yc], radius , angle, state ] `
 
 
 Circle with centerpoint, point on perimeter or radius, angle for dimension. The annotation for the radius is only drawn if name is not empty. If the angle is negative, the dimension is inside the circle, otherwise it is outside.
