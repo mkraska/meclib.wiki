@@ -1,3 +1,7 @@
+2022 07 22
+- Add state option `"silent"` to [["force"]], suppresses the infobox at the point
+- Make `phi` argument of [["q"]] optional (resolves #16)
+
 2022 07 19
 - Improvement of the precision feedback in [[fb_unit]] and [[fb_number]]. The percent deviation is given with just one significant figure. "Deviation is at least xxx%".
 
