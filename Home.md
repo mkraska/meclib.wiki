@@ -25,4 +25,5 @@ This wiki covers
 - MecLib Development
     - [[History]]
     - [[Test examples]]
+    - [[Updating Meclib]]
 
