@@ -1,3 +1,6 @@
+2022 07 31
+- Adjustment to JSXGraph 1.4.5 (there were problems with text input fields)
+
 2022 07 22
 - Add state option `"silent"` to [["force"]], suppresses the infobox at the point
 - Make `phi` argument of [["q"]] optional (resolves #16)
