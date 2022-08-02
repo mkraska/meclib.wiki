@@ -11,3 +11,25 @@
 
 **Hint:** If the default label placement doesn't fit your needs, then use a space as axis label (`" "`) and place the actual label using the [["label"]] object.
 
+### Examples
+
+Default scaling and decimal precision:
+
+![image](https://user-images.githubusercontent.com/12987918/182408921-1585da59-02ef-4321-8820-8d6fff913502.png)
+
+```
+[
+  [ "grid", "x","y", -2,3,-1,2, 40 ],
+  [ "fix12", "A", [1,1], 0]
+]
+```
+
+Scale factor 10 and zero fractional decimal digits
+
+![image](https://user-images.githubusercontent.com/12987918/182409366-8f15bb80-9558-4c93-920b-623fcf2f7088.png)
+```
+[
+  [ "grid", "x","y", -2,3,-1,2, 40, [10,10], [0,0] ],
+  [ "fix12", "A", [1,1], 0]
+]
+```
