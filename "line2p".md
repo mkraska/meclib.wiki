@@ -12,12 +12,13 @@ See also [["circle2p"]] for draggable line and [["grid"]] and [[Dynamic display 
 
 ### Example
 
-![image](https://user-images.githubusercontent.com/105876203/176013059-739f59d9-2eed-430d-be6f-7c10a7025cb6.png)
+
+![image](https://user-images.githubusercontent.com/12987918/182340289-985f6b24-4aa2-4ef6-ac85-77a281d20762.png)
 
 
 ```
 [
-  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
-  ["line2p", "label", [10,10], [20,10], 10 ]
+  [ "grid", "x","y", -2,3,-1,2, 50, [10,10], [0,0] ],
+  ["line2p", "label", [10,5], [20,10], 10 ]
 ]
 ```
