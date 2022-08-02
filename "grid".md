@@ -23,6 +23,14 @@ Default scaling and decimal precision:
   [ "fix12", "A", [1,1], 0]
 ]
 ```
+The same, with axes suppressed by empty label strings
+
+![image](https://user-images.githubusercontent.com/12987918/182411203-a6d4d235-e51c-4ef6-ba4c-5e00c0ffe701.png)
+
+[
+    [ "grid", "","", -2,3,-1,2, 40 ],
+    [ "fix12", "A", [1,1], 0]
+]
 
 Scale factor 10 and zero fractional decimal digits
 
