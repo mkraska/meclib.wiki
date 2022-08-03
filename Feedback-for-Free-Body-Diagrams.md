@@ -14,6 +14,8 @@ if a de-activated element has active forces or moments nearby, a list of indices
 
 ### Helper functions and feedback for specific objects
 
+These functions are included in [fb_fbd.mac]("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac").
+
 Include these functions in the question variables 
 
     stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
