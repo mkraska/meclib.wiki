@@ -3,14 +3,13 @@
 This function performs the following checks with units (see [[fb_vars]] and [[fb_number]] for other functions):
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
-- % deviation, with one significant digit.
+- % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
 - if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 
 `fb_unit(sans, tans, tol)`
 - `sans` student's answer, 
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. Set it to zero to avoid the tests and just display the deviation.
-
 
 ### Question variables
 
@@ -45,8 +44,6 @@ fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt, %_d],
 [%_snum,%_tnum] );
 ```
 ### PRT
-
-
 
 Put this to the feedback text of the `false` branch of the first node.
 
