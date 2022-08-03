@@ -56,6 +56,10 @@ fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,
   "" );
 ```
 
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+```
+
 ### Feedback Node
 
     {@fb_vars(sans, tans, vars, label)@}
@@ -82,6 +86,9 @@ Feedback for vector components in a matrix answer test. Labels are provided to s
 ## STACK 4.4
 
 Here, we have the `castext()` function and the `[[castext /]]` block.
+
+
+
 
 ```
 fb_strip_list(_list_of_things):= castext("[[define _first='true'/]][[foreach _thing='_list_of_things']][[if test='not _first']], [[else]][[define _first='false'/]][[/if]]{@_thing@}[[/foreach]]"); /* function proposed by Matti Harjula 2022 04 10 */
