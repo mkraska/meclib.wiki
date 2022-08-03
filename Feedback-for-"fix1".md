@@ -1,3 +1,19 @@
+### `fb_fix1(o, n, i, description)`
+
+- `o` list of objects
+- `n` names field
+- `i` index of `fix1` object
+- `description` string with Text to identify the object for the user
+
+ 
+### `fb_fix1_name(o, n, i)`
+
+- `o` list of objects
+- `n` names field
+- `i` index of `fix1` object
+
+[Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
+
 [["fix1"]] is a unidirectional support. It is to be replaced by a single reaction force.
 
 Checks done by the `fb_fix1()`:
@@ -36,18 +52,3 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 Algebraic test for `nOK = true` and feedback of `{@ntext@}` in the `false` branch (with penalty of 0.5).
 
 
-### `fb_fix1(o, n, i, description)`
-
-- `o` list of objects
-- `n` names field
-- `i` index of `fix1` object
-- `description` string with Text to identify the object for the user
-
- 
-### `fb_fix1_name(o, n, i)`
-
-- `o` list of objects
-- `n` names field
-- `i` index of `fix1` object
-
-[Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
