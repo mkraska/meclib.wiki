@@ -14,34 +14,7 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 ### Question variables
 
 ```
-fb_unit(%_sans, %_tans, %_tol) := block([%_snum, %_tnum, %_oom, %_mnt, %_d],
-  %_snum: stack_units_nums(stack_unit_si_to_si_base(%_sans)),
-  %_tnum: stack_units_nums(stack_unit_si_to_si_base(%_tans)),
-  /* if tol=0 just indicate deviation */
-  if %_tol=0 and %_tnum # 0 then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")),
-  /* special feedback if teacher's answer is zero */
-  if %_tnum+1.0=1.0  then return(" Der Wert ist betragsm&auml;&szlig;ig zu gro&szlig;."),
-  /* check of the sign */
-  if %_snum/%_tnum <0 then return(" Pr&uuml;fen Sie das Vorzeichen."),
-  /* go back if error is less than tolerance */
-  if abs((%_snum-%_tnum)/%_tnum) < %_tol then return(sconcat(" Abweichung: ", float( round((%_snum-%_tnum)/abs(%_tnum)*1000)/10) , "%")), 
-  /* OoM and mantissa error */
-  %_oom: log(abs(%_snum/%_tnum))/log(10),
-  %_mnt: 10^( %_oom - round(%_oom)),
-  /* Mantissa check */
-  if abs(1-%_mnt) <%_tol and abs(%_oom)>0.1 then 
-    return(" Die Mantisse stimmt, die Zehnerpotenz weicht aber um mindestens eine Gr&ouml;&szlig;enordnung ab. Pr&uuml;fen Sie Ihre Einheitenumrechnung. ") 
-  /* general hint on precision */
-  else(
-    %_d: float(abs((1-abs(%_snum)/abs(%_tnum)))*100),  /* % Abweichung */
-    %_oom:10^round(log(%_d)/log(10.)-0.5),
-    %_d: float(round(floor(%_d/%_oom)))*%_oom,
-    if %_d>=1 then %_d:round(%_d),
-    if abs(%_snum)<abs(%_tnum) then        
-        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu klein.")) else
-        return(sconcat(" Der Betrag ist um mindestens ", %_d , "% zu gro&szlig;."))       
-  ), 
-[%_snum,%_tnum] );
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 ```
 ### PRT
 
