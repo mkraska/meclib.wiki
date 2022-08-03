@@ -12,6 +12,8 @@
 - `n` names field
 - `i` index of `fix1` object
 
+These functions provide [[Feedback for Free Body Diagrams]].
+
 [Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
 
 [["fix1"]] is a unidirectional support. It is to be replaced by a single reaction force.
