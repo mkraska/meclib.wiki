@@ -1,4 +1,5 @@
-This feedback function can be used with any unidirectional support ([["bar"]], [["dashpot"]], [["springt"]], [["springc"]], [["fix1"]], [["rope"]]).
+This function handles any unidirectional support ([["bar"]], [["dashpot"]], [["springt"]], [["springc"]], [["fix1"]], [["rope"]]) in [[Feedback for Free Body Diagrams]].
+
 These supports are to be replaced by a single [["force"]].
 
 Checks done by the `fb_unidir()`:
@@ -44,24 +45,4 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 
 **Requires: [[parallelp()]]**
 
-```
-fb_unidir(o, n, i, description):=block(
-    [txt, R], txt: sconcat("<br>",description),
-    /* Is object i an unidirectional support? */
-    if not member(o[i][1], ["bar", "dashpot", "springt", "springc", "fix1", "rope"]) 
-    then return ([sconcat(txt, "object ", string(i), "(",o[i][1],") is not an unidirectional support."), false]),
-    /* Is object i de-activated */ 
-    if ( last(o[i]) # "hide") then return ([sconcat(txt, " ist nicht deaktiviert."), false]),
-    /* Any reactions found at i? */
-    if not listp(n[i]) or n[i]=[] then return([sconcat(txt, "Keine Reaktion gefunden."), false]),
-    /* Exactly 1 reaction found? */
-    if (length(n[i]) > 1) then return( [sconcat(txt, "Mehr als eine Reaktion gefunden."), false]),
-    /* Is the reaction a force? */
-    if ( o[n[i][1]][1] # "force" ) then return ([sconcat(txt, "Die Reaktion muss eine Kraft sein."),false]),
-    R: o[n[i][1]], 
-    /* Is the force normal to the support? */
-    if not parallelp(R, o[i]) then return ([sconcat(txt, "Die Reaktion \\(", R[2], "\\) hat nicht die richtige Richtung."),false]),
-    /* everything should be ok here */
-    return([sconcat(txt, "Reaktion \\(", R[2], "\\) gefunden."),true])
-);
-```
+[Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
