@@ -31,10 +31,7 @@ Copy this text to the question variables:
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
-
-    // insert meclib.js here
     [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
-
     [[/jsxgraph]]
 
 
