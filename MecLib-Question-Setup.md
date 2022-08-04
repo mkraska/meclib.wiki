@@ -1,5 +1,14 @@
 MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
+###Question variables
+
+Include feedback functions as required
+
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
+```
+
 - **Interactive mode**: modifications by the user are stored in the STACK input field `objects` and data for support of assessment is stored in input field `names`
   - add the following lines to the question text:
     ```
