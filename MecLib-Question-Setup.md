@@ -13,6 +13,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     // End of STACK header
 
     // insert meclib.js here
+    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
 
     [[/jsxgraph]]
     ```
@@ -33,6 +34,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
     // End of STACK header
 
     // insert meclib.js here
+    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
 
     [[/jsxgraph]]
     ```
