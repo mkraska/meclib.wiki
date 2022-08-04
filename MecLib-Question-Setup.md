@@ -59,6 +59,8 @@ Specify properties of the input fields:
 
 ### Potential Feedback Trees
 
+    {@fb_vars(sans, tans, vars, label)@}
+
 see [[Feedback Overview]]
 
 
