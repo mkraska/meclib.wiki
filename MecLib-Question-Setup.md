@@ -1,17 +1,28 @@
 MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
-###Question variables
+### Question variables
 
 Include feedback functions as required
 
 ```
+initdata: [
+  [ "grid", "x","y", -5,5,-4,5, 50 ],
+   ...
+];
+init: stackjson_stringify(initdata);
+
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 ```
 
-- **Interactive mode**: modifications by the user are stored in the STACK input field `objects` and data for support of assessment is stored in input field `names`
-  - add the following lines to the question text:
-    ```
+### Question text (interactive mode)
+
+There are two hidden input fields. 
+- `objects` stores the full state of the graphics widget. 
+- `names` contains special information for feedback functions.
+
+Copy this text to the question variables:
+
     <p hidden>[[input:objects]] [[validation:objects]]</p>
     <p hidden>[[input:names]] [[validation:names]] </p>
     [[jsxgraph width='500px' height='400px' input-ref-objects="stateRef" input-ref-names="fbd_names" ]]
@@ -25,15 +36,14 @@ stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_f
     [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
 
     [[/jsxgraph]]
-    ```
-  - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
-  - Specify properties of the input fields: 
-     - `objects` type: string, no validation
-     - `names` type: algebraic, no validation, allow float
 
-- **Non-interactive mode**: Modifications, if possible, aren't stored
-  - add the following lines to the question text:
-    ```
+
+### Question text, Non-interactive mode
+
+Modifications, if possible, aren't stored. 
+
+Add the following lines to the question text:
+   
     [[jsxgraph width='250px' height='250px' ]] 
     var mode  = "STACK";
     var stateRef;
@@ -41,32 +51,19 @@ stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_f
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
-
-    // insert meclib.js here
     [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
-
     [[/jsxgraph]]
-    ```
-  - insert [meclib.js](https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js) at the indicated location
 
+### Input fields (for interactive mode)
 
-In both versions, the graphics is populated by providing a list of lists in the question variables.
+Specify properties of the input fields: 
+- `objects` type: string, no validation
+- `names` type: algebraic, no validation, allow float
 
-    initdata: [
-      [ "grid", "x","y", -5,5,-4,5, 50 ],
-      ...
-    ];
-    init: stackjson_stringify(initdata);
+### Potential Feedback Trees
 
-### Inclusion by Link
+see 
 
-In STACK 4.4, you can insert meclib using the inclusion block instead of bulk pasting from clipboard:
-
-
-    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
-
-
-This link points to the newest version of meclib. However, for changes to take effect, the question with the inclusion block has to be edited and saved. Any dummy edit will do.
 
 ### Multiple Images
 
