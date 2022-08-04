@@ -8,31 +8,13 @@
 
 The test consists of checking the value and the slope at the boundaries with tolerance of 0.02 in grid coordinates.
 
+
+
 ### Question Variables
 
+    https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_spline.mac
 
-Generic function for feedback on splines. The comparison is made usng  decimal places.
 
-
-```
-fb_spline(%_sans,%_tans,%_x1,%_x2, %_f):=block( [simp,%_s1,%_s2, %_ftol, %_dtol, %_OK, %_txt], 
-  simp:true, 
-  %_OK: true,
-  %_ftol: 0.02,
-  %_dtol: 0.02,
-  %_s1: string(%_x1),
-  %_s2: string(%_x2),
-  %_txt: sconcat( " zwischen \\(",  %_s1, "\\) und \\(",  %_s2, "\\)"),
-  if abs(at(%_sans,x=%_x1/%_f) - at(%_tans,x=%_x1/%_f)) > %_ftol then 
-        ( %_OK: false, %_txt: sconcat(%_txt, "<br>Der Wert bei \\(", %_s1, "\\) stimmt nicht.")), 
-  if abs(at(%_sans,x=%_x2/%_f) - at(%_tans,x=%_x2/%_f)) > %_ftol then 
-        ( %_OK: false, %_txt: sconcat(%_txt, "<br>Der Wert bei \\(", %_s2, "\\) stimmt nicht.")),
-  if abs(at(diff(%_sans,x),x=%_x1/%_f) - at(diff(%_tans,x),x=%_x1/%_f)) > %_dtol then 
-        ( %_OK: false, %_txt: sconcat(%_txt, "<br>Der Anstieg bei \\(", %_s1, "\\) stimmt nicht.")), 
-  if abs(at(diff(%_sans,x),x=%_x2/%_f) - at(diff(%_tans,x),x=%_x2/%_f)) > %_dtol then 
-        ( %_OK: false, %_txt: sconcat(%_txt, "<br>Der Anstieg bei \\(", %_s2, "\\) stimmt nicht.")), 
-  [%_txt,%_OK]);
-```
 
 
 ### Feedback Variables
