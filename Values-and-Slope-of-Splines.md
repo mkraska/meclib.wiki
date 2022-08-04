@@ -12,7 +12,7 @@ The test consists of checking the value and the slope at the boundaries with tol
 
 ### Question Variables
 
-    https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_spline.mac
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_spline.mac");
 
 
 
