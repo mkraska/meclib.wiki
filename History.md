@@ -1,5 +1,5 @@
 2022 08 02
-- [[fb_vars()]] upgraded to STACK 4.4
+- [[fb_vars]] upgraded to STACK 4.4
 
 2022 08 02
 - Move source of feedback functions for free body diagrams from the wiki to the [source file](https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac)
