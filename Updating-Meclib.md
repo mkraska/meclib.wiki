@@ -1,6 +1,6 @@
 1. Test your code in all three tryout (links in the wiki side bar)
   - JSXGraph 1.2.1 (STACK 4.3)
-  - JSXGraph 1.4.3 (STACK 4.4)
+  - JSXGraph 1.4.4 (STACK 4.4)
   - JSXGraph nightly build 
 2. Update the links in the meclib header
 3. Copy the generic part to meclib.js
