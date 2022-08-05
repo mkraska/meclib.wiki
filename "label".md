@@ -8,7 +8,7 @@ label, text anchor is center left, typeset in text mode. To use MathJax math mod
 
 ### Example
 
-![image](https://user-images.githubusercontent.com/105876203/173601499-2513b1d4-75bd-481d-9331-ee9d0b64046b.png)
+![image](https://user-images.githubusercontent.com/12987918/183141670-a353aa3b-737f-4aaf-b375-d0060f84262a.png)
 
 ```
 [
