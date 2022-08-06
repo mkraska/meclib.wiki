@@ -9,3 +9,4 @@
 - Umlauts (äöüß) sometimes must be replaced by HTML codes: `&auml; &ouml; &uuml; &szlig;`
 - Text with embedded CAS expressions like `{@@}` might requires either equations bracketed by `\\\(  \\\)` or being explicitly set to HTML (using paragraph tags. Sometimes even the whole widget must be set to HTML
 - Special characters like ° sometimes must be written as HTML code `&deg;`
+- Label placement in meclib images can be poor. Eventually [["label"]] objects must be used.
