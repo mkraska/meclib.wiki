@@ -2,6 +2,7 @@
 
 - Dynamic linking of external content in question variables (useful for feedback variables) and in question text (useful for inserting meclib areas)
 - `castext()` function for proper TeX formatting in dynamic strings (e.g. feedback)
+- Conditional text blocks
 
 ### Migration problems
 
