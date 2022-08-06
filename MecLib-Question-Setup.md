@@ -11,7 +11,10 @@ initdata: [
 ];
 init: stackjson_stringify(initdata);
 
+/* use this for feedback on symbolic and numeric values with and without units */
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+
+/* use this for feedback on interactive free body diagrams */
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 ```
 
