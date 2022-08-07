@@ -10,6 +10,8 @@ The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `
 
 See also [["circle2p"]] for draggable line and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
 
+[[Dynamic intersection of two "line2p" obbjects]]
+
 ### Example
 
 
@@ -22,3 +24,4 @@ See also [["circle2p"]] for draggable line and [["grid"]] and [[Dynamic display 
   ["line2p", "label", [10,5], [20,10], 10 ]
 ]
 ```
+
