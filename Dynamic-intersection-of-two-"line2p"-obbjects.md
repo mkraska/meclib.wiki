@@ -2,6 +2,7 @@ How to make a [["crosshair"]] snap to the intersection point of two [["line2p"]]
 
 ![image](https://user-images.githubusercontent.com/12987918/183285669-2ca2aef9-8ce6-4814-8ede-1eaa86c9266b.png)
 
+[This example on jsfiddle](https://jsfiddle.net/1k95f2qd/9/)
 
 This is the object specification:
 ```
