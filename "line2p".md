@@ -8,7 +8,12 @@ The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `
 - `[x1,y1]`, `[x2,y2]` initial locations of the control points (in scaled units)
 - `f` scale factor for grid units (obsolete since 2022 04 25, because scaling for dynamic display is made by default).
 
-See also [["circle2p"]] for draggable line and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
+Objects:
+- `p1, p2` (point) control points of the line
+- `g` (line) line
+
+
+See also [["circle2p"]] for draggable circle and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
 
 [[Dynamic intersection of two "line2p" obbjects]]
 
