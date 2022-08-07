@@ -10,6 +10,9 @@ Interactive crosshair for indicating or reading off co-ordinate values. The cros
 - `[fx, fy]` (optionalm, default: `[1, 1]`) x and y values of a single grid unit (scaling factors)
 - `[dpx, dpy]` (optional, default: `[1, 1]`) decimal precision of the co-ordinate display
 
+Objects:
+ - `p` (point) control point of the crosshair
+
 Usage examples:
 - picking coordinate values from function graphs
 - indicating locations of centroids
