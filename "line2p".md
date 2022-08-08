@@ -1,4 +1,4 @@
-`[ "line2P", "label", [x1,y1], [x2,y2], f ]`
+`[ "line2P", "label", [x1,y1], [x2,y2], "nlabel" ]`
 
 line with two draggable points, meant for [[Mohr's circle]] construction. 
 
@@ -6,11 +6,12 @@ The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `
 
 - `label` label for the line
 - `[x1,y1]`, `[x2,y2]` initial locations of the control points (in scaled units)
-- `f` scale factor for grid units (obsolete since 2022 04 25, because scaling for dynamic display is made by default).
+- `nlabel` (optional, default: none) label for an optional perpendicular line through the first point. This argument earlier was a scaling factor, which is obsolete. The infobox uses the settings of the [["grid"]] object.
 
 Objects:
 - `p1, p2` (point) control points of the line
 - `g` (line) line
+- `n` (line) optional normal line
 
 
 See also [["circle2p"]] for draggable circle and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
