@@ -1,3 +1,6 @@
+2022 08 08
+- [["line2p"]] got an optional perpendicular line (thus enabling of setting the normal to a line)
+
 2022 08 02
 - [[fb_vars]] upgraded to STACK 4.4
 
