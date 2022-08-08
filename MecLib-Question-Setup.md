@@ -57,7 +57,7 @@ Add the following lines to the question text:
 ### Input fields (for interactive mode)
 
 Specify properties of the input fields: 
-- `objects` type: string, no validation
+- `objects` type: string (Zeichenkette), no validation
 - `names` type: algebraic, no validation, allow float
 
 ### Potential Feedback Trees
