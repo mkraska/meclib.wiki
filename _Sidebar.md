@@ -6,7 +6,7 @@ In order to try code snippets in jsfiddle,
 3. Replace the code in the HTML section (contents of `<p hidden id="init">`) with the content of the clipboard
 
 - [jsfiddle with JSXGraph nightly build](https://jsfiddle.net/udovbgmz/3/)
-- [jsfiddle with JSXGraph 1.4.4](https://jsfiddle.net/t2yr6Lh0/3/)
+- [jsfiddle with JSXGraph 1.4.4](https://jsfiddle.net/d5te1o7b/1/)
 - [jsfiddle with JSXGraph 1.2.1](https://jsfiddle.net/ezcbm9vw/13/)
 
 
