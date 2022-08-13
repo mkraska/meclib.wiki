@@ -17,7 +17,7 @@ Return value: only relevant for interactive input
 | [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | 0                 |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
-| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             | | 
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | 
 | [["dim"]]       |               | label string      | | 
 | [["dir"]]       |               | label string      | | 
 | [["disp"]]      |               | label string      | | 
