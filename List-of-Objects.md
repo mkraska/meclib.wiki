@@ -22,23 +22,23 @@ Return value: only relevant for interactive input
 | [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| 
 | [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) | 
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |![image](https://user-images.githubusercontent.com/12987918/184478810-e249bae2-61f2-4268-96fe-98455b9602d0.png) | 
-| [["force"]]     | Move, delete       | expression        | | 
-| [["forceGen"]]  | Generate    | 0                 |  | 
-| [["grid"]]      |               | 0                 | | 
-| [["label"]]     |               | 0                 | | 
-| [["line"]]      |               | 0                 | | 
-| [["line2p"]]    | Move    | [x1,y1],[x2,y2]   | | 
-| [["mass"]]      |               | 0                 | | 
-| [["moment"]]    | Move, delete      | expression        | | 
-| [["momentGen"]] | Generate    | 0                 |  | 
-| [["node"]]      |               | label string      | | 
-| [["point"]]     |               | label string      | | 
-| [["polygon"]]   | Switch    | state             | | 
-| [["q"]]         | Switch    | "show" or list of load indices if hidden | | 
-| [["rope"]]      | Switch    | "show" or list of load indices if hidden             | | 
-| [["rot"]]       |               | label string      | | 
-| [["spline"]]    | Move       | expression f(x)   | | 
-| [["springc"]]   | Switch   | "show" or list of load indices if hidden             | | 
-| [["springt"]]   | Switch    | "show" or list of load indices if hidden              | | 
-| [["wall"]]      | Switch    | "show" or list of load indices if hidden              | | 
+| [["force"]]     | Move, delete       | expression        | ![image](https://user-images.githubusercontent.com/12987918/184482822-8139b352-3207-4999-be49-b1860394cde6.png)| 
+| [["forceGen"]]  | Generate    | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184483106-7a38cdf1-da00-4527-ab46-9abae8e6621e.png) | 
+| [["grid"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184484604-ae23aa61-1b55-4c75-950a-52ac1df2ac61.png)| 
+| [["label"]]     |               | 0                 |![image](https://user-images.githubusercontent.com/12987918/184483805-53e4b17a-d9cc-4d59-9a24-769c58d88f24.png) | 
+| [["line"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184484830-24d2d649-1456-4bc9-a579-b45ffe58e11f.png)| 
+| [["line2p"]]    | Move    | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184486604-f0e169ea-857e-4a1f-af76-72e15422a46a.png)| 
+| [["mass"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184485837-06fb94ae-53b0-4bf5-9ff5-59df3b1a4779.png)| 
+| [["moment"]]    | Move, delete      | expression        |![image](https://user-images.githubusercontent.com/12987918/184486058-69642cb5-1932-4f19-8e03-7760f68a34cb.png) | 
+| [["momentGen"]] | Generate    | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184486199-97055608-66ba-466c-be1b-4cd79b02c09e.png) | 
+| [["node"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184486862-5d891815-65da-47a2-a13c-2781dbd64c96.png) | 
+| [["point"]]     |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184487112-4ba09e69-8657-4069-864f-c410c749d046.png) | 
+| [["polygon"]]   | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184487355-07cb4e34-09d8-4500-8ddc-08f79341fff2.png) | 
+| [["q"]]         | Switch    | "show" or list of load indices if hidden |![image](https://user-images.githubusercontent.com/12987918/184487578-7fa26d4f-f82d-4424-a2ae-6ee07cd9dce6.png) | 
+| [["rope"]]      | Switch    | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184487805-1acabdf2-5cdd-4045-80d5-b834ecfa3c3d.png) | 
+| [["rot"]]       |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184488025-3cc5bad6-05ae-478e-87b7-5a769229bc4a.png)| 
+| [["spline"]]    | Move       | expression f(x)   | ![image](https://user-images.githubusercontent.com/12987918/184488283-a361a297-35b9-4923-a33f-e258feded6b0.png)| 
+| [["springc"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184488450-84547a5e-6449-430c-a213-14b1026e93fb.png) |
+ | [["springt"]]   | Switch    | "show" or list of load indices if hidden              | ![image](https://user-images.githubusercontent.com/12987918/184488681-e67fce42-c2f1-4b30-8a31-621b3353c9dd.png)| 
+| [["wall"]]      | Switch    | "show" or list of load indices if hidden              |![image](https://user-images.githubusercontent.com/12987918/184488914-08e82ffa-d4f4-4718-8a14-ea27f60e4d91.png) | 
 
