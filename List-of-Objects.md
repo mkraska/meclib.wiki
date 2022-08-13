@@ -13,7 +13,7 @@ Return value: only relevant for interactive input
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |
 | [["axes"]]       |          |                 |  | 
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | 
-| [["beam"]]      | Switch    | state             | | 
+| [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
 | [["circle"]]    | Switch    | state             | | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   | | 
 | [["crosshair"]] | Move       | 0                 | | 
