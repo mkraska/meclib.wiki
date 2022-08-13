@@ -8,37 +8,37 @@ Interactivity legend:
 Return value: only relevant for interactive input
 
 
-| Object          | Interactivity | Return value in `names` |
-|--------         |--------       |---------          |
-| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |
-| [["axes"]]       |          |                 |
-| [["bar"]]       | Switch    | "show" or list of load indices if hidden         |
-| [["beam"]]      | Switch    | state             |
-| [["circle"]]    | Switch    | state             |
-| [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |
-| [["crosshair"]] | Move       | 0                 |
-| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |
-| [["dim"]]       |               | label string      |
-| [["dir"]]       |               | label string      |
-| [["disp"]]      |               | label string      |
-| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |
-| [["force"]]     | Move, delete       | expression        |
-| [["forceGen"]]  | Generate    | 0                 | 
-| [["grid"]]      |               | 0                 |
-| [["label"]]     |               | 0                 |
-| [["line"]]      |               | 0                 |
-| [["line2p"]]    | Move    | [x1,y1],[x2,y2]   |
-| [["mass"]]      |               | 0                 |
-| [["moment"]]    | Move, delete      | expression        |
-| [["momentGen"]] | Generate    | 0                 | 
-| [["node"]]      |               | label string      |
-| [["point"]]     |               | label string      |
-| [["polygon"]]   | Switch    | state             |
-| [["q"]]         | Switch    | "show" or list of load indices if hidden |
-| [["rope"]]      | Switch    | "show" or list of load indices if hidden             |
-| [["rot"]]       |               | label string      |
-| [["spline"]]    | Move       | expression f(x)   |
-| [["springc"]]   | Switch   | "show" or list of load indices if hidden             |
-| [["springt"]]   | Switch    | "show" or list of load indices if hidden              |
-| [["wall"]]      | Switch    | "show" or list of load indices if hidden              |
+| Object          | Interactivity | Return value in `names` | Example |
+|--------         |--------       |---------          |--- |
+| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |
+| [["axes"]]       |          |                 |  | 
+| [["bar"]]       | Switch    | "show" or list of load indices if hidden         | | 
+| [["beam"]]      | Switch    | state             | | 
+| [["circle"]]    | Switch    | state             | | 
+| [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   | | 
+| [["crosshair"]] | Move       | 0                 | | 
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             | | 
+| [["dim"]]       |               | label string      | | 
+| [["dir"]]       |               | label string      | | 
+| [["disp"]]      |               | label string      | | 
+| [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  | | 
+| [["force"]]     | Move, delete       | expression        | | 
+| [["forceGen"]]  | Generate    | 0                 |  | 
+| [["grid"]]      |               | 0                 | | 
+| [["label"]]     |               | 0                 | | 
+| [["line"]]      |               | 0                 | | 
+| [["line2p"]]    | Move    | [x1,y1],[x2,y2]   | | 
+| [["mass"]]      |               | 0                 | | 
+| [["moment"]]    | Move, delete      | expression        | | 
+| [["momentGen"]] | Generate    | 0                 |  | 
+| [["node"]]      |               | label string      | | 
+| [["point"]]     |               | label string      | | 
+| [["polygon"]]   | Switch    | state             | | 
+| [["q"]]         | Switch    | "show" or list of load indices if hidden | | 
+| [["rope"]]      | Switch    | "show" or list of load indices if hidden             | | 
+| [["rot"]]       |               | label string      | | 
+| [["spline"]]    | Move       | expression f(x)   | | 
+| [["springc"]]   | Switch   | "show" or list of load indices if hidden             | | 
+| [["springt"]]   | Switch    | "show" or list of load indices if hidden              | | 
+| [["wall"]]      | Switch    | "show" or list of load indices if hidden              | | 
 
