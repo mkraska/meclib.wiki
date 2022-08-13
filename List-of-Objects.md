@@ -14,7 +14,7 @@ Return value: only relevant for interactive input
 | [["axes"]]       |          |                 |  | 
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | 
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
-| [["circle"]]    | Switch    | state             | | 
+| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   | | 
 | [["crosshair"]] | Move       | 0                 | | 
 | [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             | | 
