@@ -2,7 +2,7 @@ MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
 ### Question variables
 
-Include feedback functions as required
+Template for Meclib objects. See [[Examples]] and the individual object pages for examples.
 
 ```
 initdata: [
@@ -10,13 +10,16 @@ initdata: [
    ...
 ];
 init: stackjson_stringify(initdata);
-
-/* use this for feedback on symbolic and numeric values with and without units */
-stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
-
-/* use this for feedback on interactive free body diagrams */
-stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 ```
+
+Feedback on symbolic and numeric values with and without units
+
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+
+
+Feedback on interactive free body diagrams
+
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 
 ### Question text (interactive mode)
 
