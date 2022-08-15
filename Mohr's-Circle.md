@@ -3,6 +3,8 @@
 The student can move the circle and the line for the 1-axis using the red points. This is done using the special purpose objects [["circle2p"]] and [["line2p"]]. They return their point co-ordinates in the `names` input field.
 
 ```
+i_circle: 2;
+i_line: 3;
 f:50;
 initdata: [ 
   [ "grid", " ", " ", -6,6, -3, 3, 40, [f,f] ],
@@ -22,8 +24,8 @@ tans: stackjson_stringify(float(tansdata));
 In order to check the points P and P' and the slope of the line, you might use the following in the feedback variables. Note that this relies on object position in the list.
 
 ```
-S_P: names[2][1];
-S_PP: names[2][2];
-[dx,dy]: names[3][2]-names[3][1];
+S_P: names[i_circle][1];
+S_PP: names[i_circle][2];
+[dx,dy]: names[i_line][2]-names[i_line][1];
 ```
 One could extract the co-ordinates from `objects` as well by object name, but in with that few objects it can be kept simple.
