@@ -1,3 +1,6 @@
+2022 08 15
+- Adjustment of [["circle2p"]] to newer JSXGraph (modified signature of intersection object)
+
 2022 08 09
 - [["line2p"]] got an optional perpendicular line (thus enabling of setting the normal to a line)
 
