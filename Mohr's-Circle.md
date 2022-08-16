@@ -2,6 +2,10 @@
 
 The student can move the circle and the line for the 1-axis using the red points. This is done using the special purpose objects [["circle2p"]] and [["line2p"]]. They return their point co-ordinates in the `names` input field.
 
+### Question variabls
+
+In `tansdata` you would usually use the actual coordinates of the solution.
+
 ```
 i_circle: 2;
 i_line: 3;
@@ -21,6 +25,13 @@ tansdata: [
 tans: stackjson_stringify(float(tansdata));
 
 ```
+
+### Question text
+
+Here you use the setup for an interactive meclib widget with the input fields `objects` and `names`.
+
+### Feedback variables
+
 In order to check the points P and P' and the slope of the line, you might use the following in the feedback variables. Note that this relies on object position in the list.
 
 ```
