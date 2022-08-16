@@ -1,4 +1,12 @@
-The recommended editor for STACK questions with Meclib is Marklar.
+### Meclib included as a link
+
+The standard editor should work (to be tested)
+
+### Meclib verbatim in the Question Text
+
+Before STACK 4.4, Meclib had to be copied verbatim to the question text field. It was essential then, to use an editor which would not mess with the JS source code.
+
+The recommended editor for STACK 4.3 questions with Meclib is Marklar.
 * doesn't mess with your source code of JS
 * use Markdown or HTML format for text entry fields
 
