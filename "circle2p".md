@@ -10,7 +10,7 @@ The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `
 
 See also [["line2p"]] for draggable line and [["grid"]] and [[Dynamic display of coordinates]] for grid scaling.
 
-![image](https://user-images.githubusercontent.com/105876203/176689728-0651cc03-e158-4b31-8765-062568e5054e.png)
+![image](https://user-images.githubusercontent.com/12987918/184826090-000a3bac-fc75-4552-bf44-f487ac2bef45.png)
 
 ```
 [
