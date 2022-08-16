@@ -1,6 +1,6 @@
 ### Meclib included as a link
 
-The standard editor should work (to be tested)
+This is possible since STACK 4.4. The standard Moodle editor should work (to be tested).
 
 ### Meclib verbatim in the Question Text
 
