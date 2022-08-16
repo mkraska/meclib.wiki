@@ -1,6 +1,6 @@
 `[ "circle2p", "label1","label2", [x1,y1],[x2,y2], f ]`
 
-circle with two draggable perimeter points, meant for [[Mohr's circle]] construction.
+circle with two draggable perimeter points, meant for [[Mohr's circle]] construction. The intersections between x-axis and circle have an infobox (coordinate display) and are exposed as snap targets for the control points of [["line2p"]]. The precision of coordinate display is controlled by the [["grid"]] object.
 
 The object returns a list of scaled co-ordinates `[ [x1,y1], [x2,y2] ]` to the `names` input field.
 
@@ -14,9 +14,7 @@ See also [["line2p"]] for draggable line and [["grid"]] and [[Dynamic display of
 
 ```
 [
-    [ "grid", "","", -5,6,-5,5, 50 ],
-    [ "circle2p", "label1","label2", [-1,0],[1,0] ],
-    ["label", "1", [-1.3,0]],
-    ["label", "2", [1.2,-0.2]]
+    [ "grid", "x","y", -2,3,-2,2, 40,  [5, 5],  [2,2] ],
+    [ "circle2p", "P1","P2", [-5,-5],[5,5] ,10]
 ]
 ```
