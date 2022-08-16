@@ -11,6 +11,14 @@ initdata: [
 ];
 init: stackjson_stringify(initdata);
 ```
+You also can provide a similar structure as model answer:
+```
+tansdata: [
+  [ "grid", "x","y", -5,5,-4,5, 50 ],
+   ...
+];
+tans: stackjson_stringify(initdata);
+```
 
 Feedback on symbolic and numeric values with and without units
 
@@ -60,8 +68,19 @@ Add the following lines to the question text:
 ### Input fields (for interactive mode)
 
 Specify properties of the input fields: 
-- `objects` type: string (Zeichenkette), no validation
-- `names` type: algebraic, no validation, allow float
+- `objects` 
+  - Input type: String (Zeichenkette), 
+  - Model answer: `tans` 
+  - Forbid float: no
+  - Students must verify: no
+  - Show validation: no
+
+- `names` 
+  - Input type: algebraic, 
+  - Model answer: []
+  - Forbid float: no
+  - Students must verify: no
+  - Show validation: no
 
 ### Potential Feedback Trees
 
