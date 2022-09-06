@@ -1,5 +1,3 @@
-
-This wiki covers
 - Use of MecLib
      + [[MecLib Question Setup]]
      + [[List of Objects]]
