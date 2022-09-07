@@ -3,6 +3,7 @@
 - Dynamic linking of external content in question variables (useful for feedback variables) and in question text (useful for inserting meclib areas)
 - `castext()` function for proper TeX formatting in dynamic strings (e.g. feedback)
 - Conditional text blocks
+- Upgrade to JSXGraph 1.4.4 (was 1.2.1 in STACK 4.3)
 
 ### Migration problems
 
