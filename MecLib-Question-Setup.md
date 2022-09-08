@@ -1,5 +1,13 @@
 MecLib is all about using STACK questions in Moodle for engineering mechanics.
 
+A STACK question consists of the following sections:
+
+- Question variables (Maxima code)
+- Question text (CAS text, i.e. text with embedded injections of Maxima values)
+- Input (definition of input fields)
+- PRT (potential response tree, where the feedback is computed)
+- optional: General feedback (CAS text, usually a worked solution)
+
 ### Question variables
 
 Template for Meclib objects. See [[Examples]] and the individual object pages for examples.
