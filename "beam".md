@@ -14,11 +14,11 @@ Rectangle with black border and light gray filling. The rectangle essentially is
 ```
 initdata: [
   [ "grid", "","", -1,6,-2,2, 50 ],
-  [ "beam", "white", "gray", [x1,0], [x2, 0], r1 ],
-  [ "beam", "white", "gray", [x2,0], [x3, 0], r2 ],
-  [ "beam", "white", "gray", [x3,0], [x4, 0], r3 ],
-  [ "beam", "white", "gray", [x4,0], [x5, 0], r2 ],
-  [ "beam", "white", "gray", [x5,0], [x6, 0], r1 ]
+  [ "beam", "white", "gray", [0,0], [0.5, 0], 0.2 ],
+  [ "beam", "white", "gray", [0.5,0], [1.5, 0], 0.4 ],
+  [ "beam", "white", "gray", [1.5,0], [2, 0], 1 ],
+  [ "beam", "white", "gray", [2,0], [4.5, 0], 0.4 ],
+  [ "beam", "white", "gray", [4.5,0], [5, 0], 0.2]
 ];
 ```
 
