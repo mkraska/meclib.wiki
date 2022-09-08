@@ -27,7 +27,15 @@ See also [["circle2p"]] for draggable circle and [["grid"]] and [[Dynamic displa
 ```
 [
   [ "grid", "x","y", -2,3,-1,2, 50, [10,10], [0,0] ],
-  ["line2p", "label", [10,5], [20,10], 10 ]
+  ["line2p", "label", [10,5], [20,10] ]
 ]
 ```
 
+![image](https://user-images.githubusercontent.com/12987918/189066321-8ed36442-576f-41f1-93bc-4a780c6e643f.png)
+
+```
+[
+  [ "grid", "x","y", -2,3,-1,2, 50, [10,10], [0,0] ],
+  ["line2p", "g", [10,5], [20,10], "n" ]
+]
+```
