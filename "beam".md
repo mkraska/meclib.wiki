@@ -15,14 +15,14 @@ Beam with gradient fill
 ![image](https://user-images.githubusercontent.com/12987918/189065019-ae25e362-dac3-4df4-b8b6-e0a142098c47.png)
 
 ```
-initdata: [
+[
   [ "grid", "","", -1,6,-2,2, 50 ],
   [ "beam", "white", "gray", [0,0], [0.5, 0], 0.2 ],
   [ "beam", "white", "gray", [0.5,0], [1.5, 0], 0.4 ],
   [ "beam", "white", "gray", [1.5,0], [2, 0], 1 ],
   [ "beam", "white", "gray", [2,0], [4.5, 0], 0.4 ],
   [ "beam", "white", "gray", [4.5,0], [5, 0], 0.2]
-];
+]
 ```
 
 Compound beam, overlapping beam, hidden beam
