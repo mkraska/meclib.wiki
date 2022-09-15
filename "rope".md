@@ -29,4 +29,8 @@ Represents ropes running between disks.
 ]
 ```
 
+### Objects
+
+- `l` (segment) line
+
 
