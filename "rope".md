@@ -32,5 +32,8 @@ Represents ropes running between disks.
 ### Objects
 
 - `l` (segment) line
+  - `l.point1` (point) start point 
+  - `l.point2` (point) end point 
+  - `l.L()` (number) length 
 
 
