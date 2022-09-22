@@ -41,7 +41,7 @@ Checks done by the `fb_fix1_name()`:
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_fix1(obj, names, i_fix1, "Loslager A");
+[text, isOK]: fb_fix1(obj, names, i_fix1, "Loslager A: ");
 [ntext, nOK]: fb_fix1_name(obj, names, i_fix1);
 ```
 
