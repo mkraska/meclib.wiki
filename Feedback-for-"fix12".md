@@ -7,7 +7,7 @@
 - `i` index of [["fix12"]] object
 - `description` string with Text to identify the object for the user
 
-### `[txt, isOK]: fb_fix12_names(o, n, i)`
+### `[txt, isOK]: fb_fix12_name(o, n, i)`
 
 - `txt` feedback text
 - `isOK` test result
@@ -58,7 +58,7 @@ Example:
 ```
 obj: stackjson_parse(objects);
 [text, isOK]: fb_fix12(obj, names, i_A, "Lagerung bei A: ");
-[ntext, nOK]: fb_fix12_names(obj, names, i_A);
+[ntext, nOK]: fb_fix12_name(obj, names, i_A);
 ```
 
 **PRT node 1** test for correct direction
