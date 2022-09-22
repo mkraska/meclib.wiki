@@ -1,3 +1,6 @@
+2022 09 22
+- Consistent naming and signature of feedback functions for free body diagrams to `fb_xxx_name(obj, names, index)`
+
 2022 08 15
 - Adjustment of [["circle2p"]] to newer JSXGraph (modified signature of intersection object)
 
