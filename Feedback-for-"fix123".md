@@ -10,14 +10,13 @@
 
 
 
-### [txt, isOK]: `fb_fix123_names(o, n, i, description)`
+### [txt, isOK]: `fb_fix123_name(o, n, i)`
 
 - `txt` feedback text
 - `isOK` correctness flag
 - `o` list of objects
 - `n` names field
 - `i` index of [["fix123"]] object
-- `description` string with Text to identify the object for the user 
 
 Requires: [[fb_force_hvxy]], function for detailled feedback on force names.
 
@@ -59,7 +58,7 @@ Example question: FBD Tutorial Einspannung (I) at [abacus.aalto.fi/develop/4.4be
 ```
 obj: stackjson_parse(objects);
 [text, isOK]: fb_fix123(obj, names, i_fix123, "Einspannung bei B: ");
-[ntext, nOK]: fb_fix123_names(obj, names, i_fix123, "");
+[ntext, nOK]: fb_fix123_name(obj, names, i_fix123);
 ```
 
 **PRT node 1** test for correct direction
