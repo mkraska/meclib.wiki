@@ -27,7 +27,7 @@ See [[Feedback for "fix1"]] for more specific feedback, in particular name check
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_unidir(obj, names, i_A, "Lagerung bei A");
+[text, isOK]: fb_unidir(obj, names, i_A, "Lagerung bei A: ");
 
 ```
 **PRT node 1** test for correct direction
