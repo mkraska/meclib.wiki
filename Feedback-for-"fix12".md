@@ -7,14 +7,13 @@
 - `i` index of [["fix12"]] object
 - `description` string with Text to identify the object for the user
 
-### `[txt, isOK]: fb_fix12_names(o, n, i, description)`
+### `[txt, isOK]: fb_fix12_names(o, n, i)`
 
 - `txt` feedback text
 - `isOK` test result
 - `o` list of objects
 - `n` names field
 - `i` index of [["fix12"]] object
-- `description` string with Text to identify the object for the user
 
 
 These functions provide [[Feedback for Free Body Diagrams]].
@@ -58,8 +57,8 @@ Example:
 
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_fix12(obj, names, i_A, "Lagerung bei A");
-[ntext, nOK]: fb_fix12_names(obj, names, i_A, "");
+[text, isOK]: fb_fix12(obj, names, i_A, "Lagerung bei A: ");
+[ntext, nOK]: fb_fix12_names(obj, names, i_A);
 ```
 
 **PRT node 1** test for correct direction
