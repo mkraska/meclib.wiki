@@ -30,3 +30,6 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
 ]
 ```
 
+### Objects
+
+- `c.center` the center point of the circle 
