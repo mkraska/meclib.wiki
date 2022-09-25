@@ -24,6 +24,7 @@ See [[Values and Slope of Splines]] on how to generate feedback on splines.
 <li>Doppelklick auf blaue Kurve: Ein/Ausschalten der Steuerpunkte</li>
 <li>Kreisring ziehen: Funktionswert ändern</li>
 <li>Vollkreis ziehen: Tangente einstellen</li>
+<li>Vertikale Tangente: Keine Steigung vorgeben</li>
 </il>
 </details>
 ```
