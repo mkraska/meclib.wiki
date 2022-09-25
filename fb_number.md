@@ -14,8 +14,29 @@ This function performs the following checks with numbers (see [[fb_unit]] and [[
 
 ![image](https://user-images.githubusercontent.com/12987918/179753315-c5c319c7-2715-4785-8df8-4be2d6e75b69.png)
 
-
 ### Question variables
+
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+```
+### PRT
+
+Put this to the feedback text of the `false` branch of the first node.
+
+    {@fb_number(sans, tans, tol)@}
+
+In the `true` branch of the first node, use this to suppress the tests and just display the deviation:
+
+    {@fb_number(sans, tans, 0)@}
+
+You can use the function for [[Matrix Feedback]] to the individual components. Provide labels to specify to which component the feedback applies.
+
+    <br>\(x\): {@fb_number(S_A[1,1], A[1,1], 0.005)@}
+    <br>\(y\): {@fb_number(S_A[2,1], A[2,1], 0.005)@}
+    <br>\(z\): {@fb_number(S_A[3,1], A[3,1], 0.005)@}
+
+
+### Question variables (Legacy STACK 4.3)
 
 ```
 fb_number(%_snum, %_tnum, %_tol) := block([%_oom, %_mnt, %_d],
@@ -61,8 +82,3 @@ In the `true` branch of the first answer test set the tolerance to zero, otherwi
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
 
-You can use the function for [[Matrix Feedback]] to the individual components. Provide labels to specify to which component the feedback applies.
-
-    <br>\(x\): {@fb_number(S_A[1,1], A[1,1], 0.005)@}
-    <br>\(y\): {@fb_number(S_A[2,1], A[2,1], 0.005)@}
-    <br>\(z\): {@fb_number(S_A[3,1], A[3,1], 0.005)@}
