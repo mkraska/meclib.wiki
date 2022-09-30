@@ -7,7 +7,7 @@ Interactivity legend:
 
 Return value: only relevant for interactive input
 
-The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples/_edit#overview-of-objects)
+The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
 | Object          | Interactivity | Return value in `names` | Example |
