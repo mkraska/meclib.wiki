@@ -8,7 +8,7 @@ In order to ensure reasonable results, the test should only be applied to expres
 
 - `sans` symbolic expression to be checked for the dimension
 - `vars` list of expected variables in the expression
-- `dims` list of dimensions for the expression. Use any variable names, which don't interfere with the actual variables in the expression
+- `dims` list of dimensions for the variables. Use any variable names, which don't interfere with the actual variables in the expression
 
 Returns the dimension of `sans`.
 
