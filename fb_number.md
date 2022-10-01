@@ -7,7 +7,8 @@ This function performs the following checks with numbers (see [[fb_unit]] and [[
 - % deviation with one significant digit (e.g. at least 0.01 or 0.3 or 30 deviation)
 
 
-`fb_number(sans, tans, tol)`
+`fb_number(sans, tans, tol)` returns the text to be displayed as feedback
+`fb_numberOK(sans, tans, tol)` returns the test result (true or false).
 - `sans` student's answer, 
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. If it is zero and `tans` is nonzero, then the relative deviation is shown (for use in the true branch of the PRT)
