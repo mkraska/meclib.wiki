@@ -1,5 +1,9 @@
 ### Check of dimensions for physical quantities
 
+This performs a dimensional check of a result. The user has to provide a list of variables and a list of the corresponding dimensions. The test is based on a proposal by Leo Butler ([forum discussion](https://moodle.org/mod/forum/discuss.php?d=406908#p1673135), [Github issue](https://github.com/maths/moodle-qtype_stack/issues/665)).
+
+In order to ensure reasonable results, the test should only be applied to expressions with the correct set of variables (use [[fb_vars]] first).
+
 `fb_dim(sans, vars, dims)`
 
 - `sans` symbolic expression to be checked for the dimension
