@@ -1,3 +1,6 @@
+2022 10 01 
+- Introduction of boolean versions of the feedback functions for values (`fb_numberOK()`, `fb_varsOK()`, `fb_unitOK()`), see e.g. [[fb_vars]]
+
 2022 09 22
 - Consistent naming and signature of feedback functions for free body diagrams to `fb_xxx_name(obj, names, index)`
 
