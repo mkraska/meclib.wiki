@@ -11,6 +11,8 @@ If `tans` doesn't contain any variable, then no feedback is given (a random resu
 - `vars` (optional) list with vars, for which a check of coefficient is made. If not needed but you want a label, set it to `[]`
 - `label` (optional) Text to preceed the feedback text. Only used if there is actual feedback text (you won't get just the label with nothing to follow).
 
+Returns a `castext()` expression in case anything is to say, otherwise returns an empty string `""`
+
 ![image](https://user-images.githubusercontent.com/12987918/165973610-e0f20dfd-3a37-4333-a60e-4766378e13b7.png)
 
 Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/662).
@@ -46,7 +48,7 @@ Feedback for vector components in a matrix answer test. Labels are provided to s
 
 ## STACK 4.3 (Legacy)
 
-**Issue:** This does not work for special names like `alpha`, they aren't converted properly to TeX. Solved in 4.4, see below.
+**Issue:** This does not work for special names like `alpha`, they aren't converted properly to TeX. Solved in 4.4.
  
 
 ### Question Variables
