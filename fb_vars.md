@@ -1,10 +1,12 @@
 ### Feedback for symbolic input
 
-`fb_vars(sans, tans, vars, label)`
-
 Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check (or just use two arguments).
 
 If `tans` doesn't contain any variable, then no feedback is given (a random result might be zero occasionally).
+
+`fb_vars(sans, tans, vars, label)` Returns the text to be displayed for feedback.
+
+`fb_varsOK(sans, tans, vars, label)` Returns the test result (true/false). Note that this also returns true if the test is not done because `tans` is zero.
 
 - `sans` student's answer (usually the same as in the PRT node)
 - `tans` teacher's answer (usually the same as in the PRT node)
