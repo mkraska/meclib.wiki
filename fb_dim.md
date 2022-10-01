@@ -8,8 +8,10 @@
 
 Returns the dimension of `sans`.
 
+To use the function, insert the following command in the question variables:
 
-If the result
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+
 
 ### Example
 
