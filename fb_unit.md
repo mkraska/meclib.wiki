@@ -6,7 +6,10 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 - % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
 - if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 
-`fb_unit(sans, tans, tol)`
+`fb_unit(sans, tans, tol)` Returns the text to be displayed for feedback.
+
+`fb_unitOK(sans, tans, tol)` Returns the test result (true or false).
+
 - `sans` student's answer, 
 - `tans` teacher's answer,
 - `tol` relative tolerance for the mantissa. Set it to zero to avoid the tests and just display the deviation.
