@@ -1,3 +1,6 @@
+2022 10 02
+- Add check for units mismatch to [[fb_unit]]. The default feedback of the answer test can be switched off.
+
 2022 10 01 
 - Introduction of boolean versions of the feedback functions for values (`fb_numberOK()`, `fb_varsOK()`, `fb_unitOK()`), see e.g. [[fb_vars]]
 - Implementation of [[fb_dim]], dimensional check of expressions with physical quantities.
