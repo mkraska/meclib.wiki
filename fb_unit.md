@@ -2,9 +2,10 @@
 
 This function performs the following checks with units (see [[fb_vars]] and [[fb_number]] for other functions):
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
-- is the sign correct? [[Check of Sign]]
+- Is the sign correct? [[Check of Sign]]
 - % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
-- if teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
+- If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
+- If only student's answer is zero, no comment is made, because the % deviation value would be meaningless.
 
 `fb_unit(sans, tans, tol)` Returns the text to be displayed for feedback.
 
