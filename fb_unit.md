@@ -6,6 +6,7 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 - % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
 - If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large).
 - If only student's answer is zero, no comment is made, because the % deviation value would be meaningless.
+- If the units don't match, the base unit of the student's answer is displayed and a complaint is made
 
 `fb_unit(sans, tans, tol)` Returns the text to be displayed for feedback.
 
@@ -21,6 +22,8 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 ```
 ### PRT
+
+Use a UnitRelative answer test with suppressed feedback (unit mismatch is handled by the feedback function).
 
 Put this to the feedback text of the `false` branch of the first node.
 
