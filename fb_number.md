@@ -2,6 +2,7 @@
 
 This function performs the following checks with numbers (see [[fb_unit]] and [[fb_vars]] for other tests):
 - If teacher's answer is zero and student's answer is not, a complaint is issued (absolute value too large). If student's answer is also zero, then zero absolute deviation is indicated. 
+- If only student's answer is zero, no comment is made, because the % deviation value would be meaningless.
 - Is the value off by exactly an integer power of 10? This indicates correct mantissa and problems with unit conversion. [[Mantissa Check]]
 - is the sign correct? [[Check of Sign]]
 - % deviation with one significant digit (e.g. at least 0.01 or 0.3 or 30 deviation)
