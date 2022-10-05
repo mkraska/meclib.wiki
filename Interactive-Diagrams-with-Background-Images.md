@@ -1,3 +1,5 @@
+Note: try to implement this with `foreignobject`
+
 Diagramme als Hintergrundbilder sind für Ablese- und Eintragungsübungen geeignet, wenn die Erstellung der Diagramme in JSXGraph zu aufwändig wäre.
 
 Angenommen, man hat irgendein Diagramm als PNG-Datei. Dann braucht man folgende Angaben:
