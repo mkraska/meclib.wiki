@@ -10,7 +10,7 @@ A STACK question consists of the following sections:
 
 ### Question variables
 
-Template for Meclib objects. See [[Examples]] and the individual object pages for examples.
+Template for Meclib objects. See [[Test Examples]] and the individual object pages for examples.
 
 ```
 initdata: [
