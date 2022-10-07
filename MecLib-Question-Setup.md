@@ -101,7 +101,7 @@ see [[Feedback Overview]]
 
 ### Multiple Images
 
-A question can have more than one Meclib image. Currently, inclusion of meclib is required in each individual [[jsxgraph]] region. 
+A question can have more than one Meclib image. Currently, inclusion of meclib is required in each individual `[[jsxgraph]]` region. 
 
 You have to define individual variables for the contents, similar to `init` in the question variables or in the feedback variables.
 
