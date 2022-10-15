@@ -23,7 +23,8 @@ stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_v
 ```
 ### PRT
 
-Use a UnitRelative answer test with suppressed feedback (unit mismatch is handled by the feedback function).
+- Set `simp` to `false`. This enables input like `0*kg` to keep the unit factor for feedback.
+- Use a UnitRelative answer test with suppressed feedback (unit mismatch is handled by the feedback function).
 
 Put this to the feedback text of the `false` branch of the first node.
 
