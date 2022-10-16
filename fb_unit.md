@@ -39,4 +39,10 @@ In the `true` branch of the first node, use this to suppress the tests and just 
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
 
+### QA
+
+see test question [fb_unit unit test](https://github.com/mkraska/meclib/blob/main/demo_questions/fb_unit%20unit%20test.xml)
+
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/12987918/196044562-4944ca70-c51d-45f7-8526-874a2349a985.png">
+
 
