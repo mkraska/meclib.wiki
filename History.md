@@ -1,3 +1,7 @@
+2022 10 16 
+- Refactoring of [[fb_unit]] More reliable handling of zero values.
+- Test question for [[fb_unit]].
+
 2022 10 02
 - Add check for units mismatch to [[fb_unit]]. The default feedback of the answer test can be switched off.
 
