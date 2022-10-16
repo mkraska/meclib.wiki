@@ -43,6 +43,6 @@ You could pre-calculate the value in the feedback variables, but that doesn not 
 
 see test question [fb_unit unit test](https://github.com/mkraska/meclib/blob/main/demo_questions/fb_unit%20unit%20test.xml)
 
-<img width="260" alt="image" src="https://user-images.githubusercontent.com/12987918/196044562-4944ca70-c51d-45f7-8526-874a2349a985.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/12987918/196044562-4944ca70-c51d-45f7-8526-874a2349a985.png">
 
 
