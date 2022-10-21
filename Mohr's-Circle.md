@@ -43,7 +43,7 @@ One could extract the co-ordinates from `objects` as well by object name, but in
 
 ### Randomization issues
 
-If scaling of the axes is needed dependent on the tensor components, then several issues arise:
+(Example TM2 05 02 b) If scaling of the axes is needed dependent on the tensor components, then several issues arise:
 
 - Make sure the circle fits in the given axes, without giving away too many information.
 - Account for the limited input precision (limited by grid snap to 0.1 gridspacing).
