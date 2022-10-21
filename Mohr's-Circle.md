@@ -40,3 +40,31 @@ S_PP: names[i_circle][2];
 [dx,dy]: names[i_line][2]-names[i_line][1];
 ```
 One could extract the co-ordinates from `objects` as well by object name, but in with that few objects it can be kept simple.
+
+### Randomization issues
+
+If scaling of the axes is needed dependent on the tensor components, then several issues arise:
+
+- Make sure the circle fits in the given axes, without giving away too many information.
+- Account for the limited input precision (limited by grid snap to 0.1 gridspacing).
+- Reasonable decimal precision of the infobox (coordinate display at the control points).
+
+In the following example `pprec` is the point precision, to be used for feedback on the control points of the circle.
+`serr` is an estimate of the expected precision of slope input of the 1-axis line.
+
+```
+f:1;
+if i1<10 then f: 0.5;
+if i1< 5 then f: 0.2;
+pprec: 0.1*f;  /* absolute precision of the point coordinates */
+serr: float(pprec/(iy-i2)+pprec/iyz);  /* estimate of relative precision of slope */
+
+initdata: [ 
+  [ "grid", " ", " ", -2,20, -10, 10, 20, [f,f], [2,2] ],
+  [ "circle2p", "P","P'", [f,f],[2*f,2*f], f ],
+  [ "line2p", "1-Achse", [3*f,2*f],[4*f,f], f ],
+  [ "label", "\\(I_{\\rm ax}/a^3t\\)", [16,1] ],
+  [ "label", "\\(I_{\\rm dev}/a^3t\\)", [1,9] ]
+];
+init: stackjson_stringify(float(initdata));
+```
