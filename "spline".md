@@ -10,7 +10,7 @@ The object returns the function of the graph as algebraic expression (polynom of
   - `linestyle` currently ignored, might specify color and dashing and width
   - `[fx,fy]` scaling factors
   - `[dpx,dpy]` decimal precision 
-- `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in blue. "pure" plots only the curve and switches off highlighting.
+- `status` is `"active"`, `"inactive"`, `"locked"` or `"pure"`. The spline can be switched between active and inactive state by doubleclick except if it is locked or pure, then it is black. Otherwise the curve is plotted in blue. "pure" plots only the curve, switches off highlighting and gridsnap.
 
 ### Feedback
 
