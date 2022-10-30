@@ -1,4 +1,5 @@
-- [Public Demo Moodle Course](https://extmoodle.th-brandenburg.de/course/view.php?id=138)
+- Public Demo Moodle Course
+     - [[Demo Moodle Course]] at Brandenburg University of Applied Sciences
 - Use of MecLib
      + [[MecLib Question Setup]]
      + [[List of Objects]]
