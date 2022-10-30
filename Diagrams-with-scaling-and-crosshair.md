@@ -21,7 +21,7 @@ The [["spline"]] objects are defined in terms of unscaled grid units. The style 
     ];
     init: stackjson_stringify(float(initdata));
 
-[diagram-demo.xml](https://github.com/mkraska/meclib/blob/main/iMecLib/diagram-demo.xml)
+Example: **TM2 04 04** at [[Demo Moodle Course]]
 
 ## Curves made with [["line"]]
 
