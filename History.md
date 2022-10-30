@@ -1,3 +1,6 @@
+2022 10 30 
+- [["spline"]] with option `pure` has no grid snap of the control points. This ensures that the control points are set as specified.
+
 2022 10 16 
 - Refactoring of [[fb_unit]] More reliable handling of zero values.
 - Test question for [[fb_unit]].
