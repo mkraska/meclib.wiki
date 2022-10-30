@@ -7,7 +7,7 @@ Interactive crosshair for indicating or reading off co-ordinate values. The cros
 
 - `[x0,y0]` initial location in standard grid units
 - `[xref, yref]` (optional, default: `[0, 0]`) origin of the co-ordinate display (infobox)
-- `[fx, fy]` (optionalm, default: `[1, 1]`) x and y values of a single grid unit (scaling factors)
+- `[fx, fy]` (optional, default: `[1, 1]`) x and y values of a single grid unit (scaling factors)
 - `[dpx, dpy]` (optional, default: `[1, 1]`) decimal precision of the co-ordinate display
 
 Objects:
