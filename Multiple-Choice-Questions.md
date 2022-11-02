@@ -1,4 +1,4 @@
-This page shows the steps to create an MC input. Based on the [official STACK documentation on MC input](https://docs.stack-assessment.org/en/Authoring/Multiple_choice_questions/).
+This page shows the steps to create an MC input. Based on the [official STACK documentation on MC input](https://docs.stack-assessment.org/en/Authoring/Multiple_choice_questions/). Nothing below is specific to Meclib. Yet it might be helpful.
 
 The procedure described here works for inputs with a single correct choice.
 
