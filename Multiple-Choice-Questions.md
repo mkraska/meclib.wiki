@@ -46,7 +46,7 @@ There are three options for MC input:
 
 ### General feedback
 
-   The correct solution is {@XX_mcq[XX][3]@}.
+    The correct solution is{@XX_mcq[XX][3]@}.
 
 `XX` is the value of the correct solution and is used to extract the correct option list. The third entry of that list is the text to display.
 
