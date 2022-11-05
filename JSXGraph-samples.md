@@ -1,4 +1,4 @@
-### Arrwo types
+### Arrow types
 
 The image shows the available arrow types (1-6 left to right)
 
