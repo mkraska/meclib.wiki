@@ -1,3 +1,6 @@
+2022 11 05
+- Version info string modified. Now JSXGraph version and Meclib version are displayed.
+
 2022 10 30 
 - [["spline"]] with option `pure` has no grid snap of the control points. This ensures that the control points are set as specified.
 
