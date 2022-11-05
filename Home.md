@@ -29,4 +29,5 @@
     - [[History]]
     - [[Test examples]]
     - [[Updating Meclib]]
+    - [[JSXGraph samples]]
 
