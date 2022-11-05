@@ -29,5 +29,5 @@
     - [[History]]
     - [[Test examples]]
     - [[Updating Meclib]]
-    - [[JSXGraph samples]]
+    - [[JSXGraph samples]] Arrow types
 
