@@ -1,10 +1,11 @@
-`[ "wall", "name", [x1, y1], [x2,y2] , angle]` 
+`[ "wall", "name", [x1, y1], [x2,y2] , angle, state]` 
 
 
 Normal line with thin hatching at left side, specified by start and end point. 
 - `"name"` not used
 - `[x1, y1], [x2,y2]` start and end point
 - `angle` angle in ° of the hatch lines from the base line (usually +45/-45). The range is limited to -90...90°.
+- `state` (optional, default value `"locked"`) 
 
 
 ### Example
