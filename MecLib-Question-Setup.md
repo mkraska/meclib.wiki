@@ -79,7 +79,6 @@ Specify properties of the input fields:
 - `objects` 
   - Input type: String (Zeichenkette), 
   - Model answer: `tans` 
-  - Forbid float: no
   - Students must verify: no
   - Show validation: no
 
