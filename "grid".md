@@ -35,8 +35,7 @@ The same, with axes suppressed by empty label strings
 
 Inverted axes (by specifying min > max)
 
-![image](https://user-images.githubusercontent.com/12987918/203580443-929e5e3c-cfe0-4a6b-a99b-97c08382c76c.png)
-
+![image](https://user-images.githubusercontent.com/12987918/203585350-cd450dcb-c0db-428d-a727-754fb17e2fd6.png)
 ```
 [
   [ "grid", "x","y", 3,-2, 2,-1, 40 ],
