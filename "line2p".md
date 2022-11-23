@@ -18,6 +18,14 @@ See also [["circle2p"]] for draggable circle and [["grid"]] and [[Dynamic displa
 
 [[Dynamic intersection of two "line2p" obbjects]]
 
+### Demo Questions
+
+[[Demo Moodle Course]]
+
+- TM2 03 T02 Interactive construction of Mohr's circle
+- TM2 10 01 Interactive input of the zero stress line in a non-symmetric bending problem
+- TM3 06 T06 Interactive construction of the center of rotation in a mechanism
+
 ### Example
 
 
