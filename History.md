@@ -1,3 +1,6 @@
+2022 11 23
+- [["grid"]] Support for inverted axes directions
+
 2022 11 05
 - Version info string modified. Now JSXGraph version and Meclib version are displayed.
 
