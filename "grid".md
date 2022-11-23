@@ -32,6 +32,18 @@ The same, with axes suppressed by empty label strings
     [ "fix12", "A", [1,1], 0]
 ]
 ```
+
+Inverted axes (by specifying min > max)
+
+![image](https://user-images.githubusercontent.com/12987918/203580443-929e5e3c-cfe0-4a6b-a99b-97c08382c76c.png)
+
+```
+[
+  [ "grid", "x","y", 3,-2, 2,-1, 40 ],
+  [ "fix12", "A", [1.5,1.5], 0]
+]
+```
+
 Scale factor 10 and zero fractional decimal digits
 
 ![image](https://user-images.githubusercontent.com/12987918/182409366-8f15bb80-9558-4c93-920b-623fcf2f7088.png)
