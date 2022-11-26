@@ -1,3 +1,6 @@
+2022 11 25
+- [["crosshair"]] writes scaled coordinates to `names`.
+
 2022 11 23
 - [["grid"]] Support for inverted axes directions
 - Avoid empty names in `names` input field by converting empty names to `NONAME`.
