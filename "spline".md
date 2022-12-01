@@ -18,16 +18,10 @@ See [[Values and Slope of Splines]] on how to generate feedback on splines.
 
 ### Usage hint (copy to the question text)
 
-```
-<details><summary><strong>Hinweise zur Bedienung</strong></summary>
-<il>
-<li>Doppelklick auf blaue Kurve: Ein/Ausschalten der Steuerpunkte</li>
-<li>Kreisring ziehen: Funktionswert ändern</li>
-<li>Vollkreis ziehen: Tangente einstellen</li>
-<li>Vertikale Tangente: Keine Steigung vorgeben</li>
-</il>
-</details>
-```
+https://raw.githubusercontent.com/mkraska/meclib/main/Snippets/Spline.html
+
+
+
 
 ### Example
 
