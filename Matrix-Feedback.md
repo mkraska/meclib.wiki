@@ -30,6 +30,7 @@ You can apply [[fb_vars]] to the individual components. Provide labels to specif
 | Answer test | NumRelative
 | SAns| `toList(S_<name>)`
 | TAns | `toList(<name>)`
+| Quiet | `Yes` (optional, if you provide feedback to the components on your own as shown below)
 
 You can apply [[fb_number]] to the individual components. Provide labels to specify to which component the feedback applies.
 
