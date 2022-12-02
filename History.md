@@ -1,3 +1,7 @@
+2022 12 02
+- Improvements of zero value input handling in [[fb_unit]]
+- Streamlining of the test question for [[fb_unit]] (QA 01 in the [[Demo Moodle Course]])
+
 2022 11 25
 - [["crosshair"]] writes scaled coordinates to `names`.
 
