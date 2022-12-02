@@ -33,6 +33,14 @@ You can apply [[fb_vars]] to the individual components. Provide labels to specif
 
 You can apply [[fb_number]] to the individual components. Provide labels to specify to which component the feedback applies.
 
+Column vector A
+
     <br>\(x\): {@fb_number(S_A[1,1], A[1,1], 0.005)@}
     <br>\(y\): {@fb_number(S_A[2,1], A[2,1], 0.005)@}
     <br>\(z\): {@fb_number(S_A[3,1], A[3,1], 0.005)@}
+
+Row vector F
+
+    <br>\(N\): {@fb_number(S_F[1,1], F[1,1], 0.005)@}
+    <br>\(Q_y\): {@fb_number(S_F[1,2], F[1,2], 0.005)@}
+    <br>\(Q_z\): {@fb_number(S_F[1,3], F[1,3], 0.005)@}
