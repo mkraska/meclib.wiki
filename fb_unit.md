@@ -9,6 +9,8 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 - If student's answer is zero and teacher's answer is not: Absolute value of the response is too small.
 - Otherwise display % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
 
+You can try the function interactively in our [[Demo Moodle Course]] (see question `Test of fb_unit()`).
+
 
 `fb_unit(sans, tans, tol)` Returns the text to be displayed for feedback.
 
@@ -39,10 +41,5 @@ In the `true` branch of the first node, use this to suppress the tests and just 
 
 You could pre-calculate the value in the feedback variables, but that doesn not reliably avoid empty checks (with no feedback)
 
-### QA
-
-see test question [fb_unit unit test](https://github.com/mkraska/meclib/blob/main/demo_questions/fb_unit%20unit%20test.xml)
-
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/12987918/196044562-4944ca70-c51d-45f7-8526-874a2349a985.png">
 
 
