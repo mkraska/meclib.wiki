@@ -1,3 +1,6 @@
+2022 12 11
+- Improvements of unitless value handling in [[fb_unit]]
+
 2022 12 09 
 - Add diagnostic message to init() function (for unknown object specifications)
 
