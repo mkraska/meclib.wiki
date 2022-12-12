@@ -8,6 +8,15 @@
 
 This can be used to check if all supports or distributed loads are de-activated.
 
+The following snippet from the Feedback variables sets OK to true if the objects with numbers `i_bar1, i_bar2, i_bar3` are activated and the objects `i_A` and `i_B` are not.
+
+    OK: is(
+      names[i_bar1]="show" and 
+      names[i_bar2]="show" and
+      names[i_bar3]="show" and 
+      names[i_A]   #"show" and
+      names[i_B]   #"show");
+
 ### Attached Forces and Moments
 
 if a de-activated element has active forces or moments nearby, a list of indices is returned in the `names` list
