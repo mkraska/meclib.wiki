@@ -43,10 +43,11 @@ There are two hidden input fields.
 - `objects` stores the full state of the graphics widget. 
 - `names` contains special information for feedback functions.
 
-Copy this text to the question variables:
+Copy this text to the question variables (remove the div if you don't want a float right image):
 
     <p hidden>[[input:objects]] [[validation:objects]]</p>
     <p hidden>[[input:names]] [[validation:names]] </p>
+    <div style="float:right">
     [[jsxgraph width='500px' height='400px' input-ref-objects="stateRef" input-ref-names="fbd_names" ]]
     var mode  = "STACK";
     const initstring = {#init#};
@@ -54,7 +55,7 @@ Copy this text to the question variables:
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
     [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
-    [[/jsxgraph]]
+    [[/jsxgraph]]</div>
 
 
 ### Question text, Non-interactive mode
@@ -63,6 +64,7 @@ Modifications, if possible, aren't stored.
 
 Add the following lines to the question text:
    
+    <div style="float:right">
     [[jsxgraph width='250px' height='250px' ]] 
     var mode  = "STACK";
     var stateRef;
@@ -71,7 +73,7 @@ Add the following lines to the question text:
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
     [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
-    [[/jsxgraph]]
+    [[/jsxgraph]]</div>
 
 ### Input fields (for interactive mode)
 
