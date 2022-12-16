@@ -1,3 +1,6 @@
+2022 12 16
+- Create function [[fb_bar_name]] and corresponding unit test (QA 02 in the [[Demo Moodle Course]])
+
 2022 12 11
 - Improvements of unitless value handling in [[fb_unit]]
 
