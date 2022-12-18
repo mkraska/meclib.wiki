@@ -17,6 +17,16 @@ The following snippet from the Feedback variables sets OK to true if the objects
       names[i_A]   #"show" and
       names[i_B]   #"show");
 
+Use AlgEquiv question test with OK as sans and true as tans.
+
+In the true branch, say
+
+    &nbsp;Die Systemgrenzen stimmen.
+
+In the false branch, say
+
+    &nbsp;Die Systemgrenzen stimmen nicht. Alle zum System gehörenden Teile bleiben aktiviert, die angrenzende Umgebung wird deaktiviert.
+
 ### Attached Forces and Moments
 
 if a de-activated element has active forces or moments nearby, a list of indices is returned in the `names` list
