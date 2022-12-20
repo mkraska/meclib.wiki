@@ -15,6 +15,7 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 - [[Mantissa Check]] Is the result off by an order of magnitude? 
 - [[Check of Sign]] Is the sign correct? This is less trivial than it seems.
 - [[Zero values with units]] How to handle unit inputs where the result could possibly be zero?
+- [[Exclude unwanted units]] E.g. Hz for angular velocities or J for moments
 
 ### Feedback for symbolic input
 
