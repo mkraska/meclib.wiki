@@ -15,6 +15,8 @@ Tools:
   - `[mJ, J, kJ, MJ, GJ]`
 - For moments: check that the answer consists of value, force unit and length unit.
     - `args(10*N*m)` simplifies to `[10, N, m]`
+- However, it is not as trivial as it seems:
+    - `args(10*N/m)` simplifies to `[10*N, m]`
 
 Possible feedback:
 
