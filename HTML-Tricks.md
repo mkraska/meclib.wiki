@@ -1,4 +1,4 @@
-### Collapsible regions (for furter instructions)
+### Collapsible regions (e.g. for optional instructions)
 
 ```
 <details><summary><strong>Bedienungshinweise</strong></summary>
