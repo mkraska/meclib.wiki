@@ -1,11 +1,14 @@
-`[ "polygon", "name", [x1, y1], [x2,y2],... , state] `
+`[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state] `
 
 
 
-Polygon with light gray fill, represents bodies of arbitrary shape
+Polygon with light gray fill, represents bodies of arbitrary shape.### 
 - `"name"` not used
-- `[x1, y1], [x2,y2],... `  any number of vertices
+- `[[x11, y11], [x12,y12],...] `  any number of vertices to create the main polygon
+- `[[x21, y21], [x22,y22],...] `  any number of vertices to create a polygon that is subtracted from the main polygon (optional) 
 - `state` (optional)
+
+**Note:** To cut out a portion of the main polygon along its border, the polygon that is being cut out must intersect the border of the main polygon.
 
 ### Examples
 
@@ -14,15 +17,25 @@ Polygon with light gray fill, represents bodies of arbitrary shape
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "polygon", "name", [1, 2], [2,3], [3,2],[2.5,1],[1.5,1] ]
+  [ "polygon", "name", [[1, 2], [2,3], [3,2],[2.5,1],[1.5,1]] ]
 ]
 ```
 
-![image](https://user-images.githubusercontent.com/12987918/183239821-170da459-3db0-4a4d-9f02-03bac744b2c0.png)
+<img width="201" alt="Bildschirmfoto 2023-01-05 um 12 07 09" src="https://user-images.githubusercontent.com/105876203/210766164-5a1a45e0-47dc-47c9-a356-3951d99ed963.png">
 
 ```
 [
-  [ "grid", "","", -1,4,-1,4, 40 ],
-  [ "polygon", "name", [0,0 ], [3,0], [3,3],[2,2],[2,1], [1,1], [1,2], [2,2], [3,3], [0,3] ],
+  [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "polygon", "name", [[-2,-2],[0,2],[2,-2]], [[-0.5,0], [0.5,0], [0.5,-1.5],[-0.5, -1.5]]]
 ]
 ```
+
+<img width="254" alt="Bildschirmfoto 2023-01-05 um 12 22 08" src="https://user-images.githubusercontent.com/105876203/210768807-138811a3-2952-4317-895d-3ecc71ff8d90.png">
+
+```
+[
+  [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "polygon", "name", [[0, 2], [2,4], [4,2],[4,0],[0,0]], [[1,-1], [1, 2], [3,2], [3,-1]]]
+]
+```
+
