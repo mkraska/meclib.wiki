@@ -1,8 +1,9 @@
+`[ "polygon", "name", [x1, y1], [x2,y2],..., state] ` <br>
 `[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state] `
 
 
 
-Polygon with light gray fill, represents bodies of arbitrary shape.### 
+Polygon with light gray fill, represents bodies of arbitrary shape.
 - `"name"` not used
 - `[[x11, y11], [x12,y12],...] `  any number of vertices to create the main polygon
 - `[[x21, y21], [x22,y22],...] `  any number of vertices to create a polygon that is subtracted from the main polygon (optional) 
@@ -10,7 +11,7 @@ Polygon with light gray fill, represents bodies of arbitrary shape.###
 
 **Note:** To cut out a portion of the main polygon along its border, the polygon that is being cut out must intersect the border of the main polygon.
 
-### Examples
+## Examples 
 
 ![image](https://user-images.githubusercontent.com/105876203/173606239-a6ded88d-ac0d-4a04-a8c7-2f61ff05c694.png)
 
@@ -39,3 +40,18 @@ Polygon with light gray fill, represents bodies of arbitrary shape.###
 ]
 ```
 
+### Rounded Polygon
+
+Utilizing Maxima within the STACK environment, a rounded segment can be seamlessly integrated into the polygon by generating a list and appending it to the existing polygon structure.
+
+![image](https://user-images.githubusercontent.com/105876203/212092587-dcb8aa83-1331-4c87-af28-06ab2ed7d1e0.png)
+
+```
+HK: makelist([-1,0]+[2*cos(phi), 2*sin(phi)], phi, (3*pi)/2, pi/2, -pi/20);
+
+initdata: [
+  [ "grid", "","", -5,5,-4,5, 50 ],
+  [ "polygon", "name", append([[-1, 2], [4,2], [4,-2],[-1,-2]], HK), [[-1,1],[-1,-1],[2,-1],[2,1]]]
+];
+init: stackjson_stringify(initdata);
+```
