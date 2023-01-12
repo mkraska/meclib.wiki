@@ -51,7 +51,7 @@ HK: makelist([-1,0]+[2*cos(phi), 2*sin(phi)], phi, (3*pi)/2, pi/2, -pi/20);
 
 initdata: [
   [ "grid", "","", -5,5,-4,5, 50 ],
-  [ "polygon", "name", append([[-1, 2], [4,2], [4,-2],[-1,-2]], HK), [[-1,1],[-1,-1],[2,-1],[2,1]]]
+  [ "polygon", "name", append([[-1, 2], [4,2], [4,-2],[-1,-2]], HK), [[-1,1],[-1,-1],[2,-1],[2,1]] ]
 ];
 init: stackjson_stringify(initdata);
 ```
