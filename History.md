@@ -1,3 +1,6 @@
+2023 01 13
+- Deactivate `snaptopoint` for inactive forces to prevent unintended misplacement.
+
 2022 12 16
 - Create function [[fb_bar_name]] and corresponding unit test (QA 02 in the [[Demo Moodle Course]])
 - Improve function `toTEX()` in meclib. Better display of multi-character indices.
