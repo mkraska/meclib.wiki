@@ -30,6 +30,7 @@
     - [[Test examples]]
     - [[Updating Meclib]]
     - [[JSXGraph samples]] Arrow types
+    - [[Unit checks]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
 
