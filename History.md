@@ -1,3 +1,6 @@
+2023 01 16
+- Fix [[fb_unit]] feedback for correct results
+
 2023 01 13
 - Deactivate `snaptopoint` for inactive forces to prevent unintended misplacement.
 
