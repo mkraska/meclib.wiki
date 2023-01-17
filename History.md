@@ -1,3 +1,6 @@
+2023 01 17
+- Fix [[fb_q]] formatting of feedback for resultant value
+
 2023 01 16
 - Fix [[fb_unit]] feedback for correct results
 
