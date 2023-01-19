@@ -1,5 +1,22 @@
-`[ "polygon", "name", [x1, y1], [x2,y2],..., state] ` <br>
-`[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state] `
+### Polygon without hole
+`[ "polygon", "name", [x1, y1], [x2,y2],..., state ] ` <br>
+
+Polygon with light gray fill, represents bodies of arbitrary shape.
+- `"name"` not used
+- `[x1, y1], [x2,y2],... `  any number of vertices to create the polygon
+- `state` (optional) 
+
+![image](https://user-images.githubusercontent.com/105876203/173606239-a6ded88d-ac0d-4a04-a8c7-2f61ff05c694.png)
+
+```
+[
+  [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
+  [ "polygon", "name", [1, 2], [2,3], [3,2],[2.5,1],[1.5,1] ]
+]
+```
+
+### Polygon with hole
+`[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state ] `
 
 
 
@@ -27,7 +44,7 @@ Polygon with light gray fill, represents bodies of arbitrary shape.
 ```
 [
   [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "polygon", "name", [[-2,-2],[0,2],[2,-2]], [[-0.5,0], [0.5,0], [0.5,-1.5],[-0.5, -1.5]]]
+  [ "polygon", "name", [[-2,-2],[0,2],[2,-2]], [[-0.5,0], [0.5,0], [0.5,-1.5],[-0.5, -1.5]] ]
 ]
 ```
 
@@ -36,7 +53,7 @@ Polygon with light gray fill, represents bodies of arbitrary shape.
 ```
 [
   [ "grid", "","", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "polygon", "name", [[0, 2], [2,4], [4,2],[4,0],[0,0]], [[1,-1], [1, 2], [3,2], [3,-1]]]
+  [ "polygon", "name", [[0, 2], [2,4], [4,2],[4,0],[0,0]], [[1,-1], [1, 2], [3,2], [3,-1]] ]
 ]
 ```
 
