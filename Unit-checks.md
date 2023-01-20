@@ -4,13 +4,12 @@ It is desirable to have unit checks for the meclib objects and the feedback func
 
 ### STACK questions as unit tests
 
-There are two examples for such questions:
+Some feedback functions have unit tests. These are STACK questions with name QAxx, found in the [repository](https://github.com/mkraska/meclib/tree/main/demo_questions).
 
-- QA01: unit test for [[fb_unit]]
-- QA02: unit test for [[fb_bar_name]]
+Some of them can be found in the [[Demo Moodle Course]].  
 
-These unit tests compare the calculated feedback texts with reference texts. This can be done using the AlgEquiv answer test in response trees.
+They compare the calculated feedback texts with reference texts. This can be done using the AlgEquiv answer test in response trees.
 
 To compare castext() expressions, STACK 4.4.2 is required. 
 
-The two unit tests can be found in the [[Demo Moodle Course]].  
+
