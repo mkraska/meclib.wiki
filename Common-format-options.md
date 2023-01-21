@@ -30,4 +30,13 @@ If you want to change the unit locally in the display, then use
 
 `{@'L=stackunits(stack_unit_si_to_si_base(r1/cm), cm)@}` (results in <img src="https://render.githubusercontent.com/render/math?math=L=100\,\mathrm{cm}">).
 
+### Lists without brackets
+
+In ordinary question text. This creates a string, which can be displayed using `\({@...@}\)`.
+
+    stack_disp_comma_separate([a,b,c_12])
+
+In castext-expressions use a helper function from [fb_value.mac](https://github.com/mkraska/meclib/blob/main/Maxima/fb_value.mac). This creates a castext()-expression, which can be displayed using `{@...@}`
+
+    fb_strip_list(listify([a,b,c_12])
 
