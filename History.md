@@ -1,5 +1,8 @@
+2023 01 21
+- Complete conversion of [[Feedback for line loads]] to use of `castext()`. Closes #27.
+
 2023 01 17
-- Fix [[fb_q]] formatting of feedback for resultant value
+- Fix [[Feedback for line loads]] formatting of feedback for resultant value
 
 2023 01 16
 - Fix [[fb_unit]] feedback for correct results
