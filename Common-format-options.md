@@ -32,7 +32,7 @@ If you want to change the unit locally in the display, then use
 
 ### Lists without brackets
 
-In ordinary question text. This creates a string, which can be displayed using `\({@...@}\)`.
+In ordinary question text. This creates a string, which can be displayed using `\({@...@}\)`. (results in <img src="https://render.githubusercontent.com/render/math?math=a,b,c_12">).
 
     stack_disp_comma_separate([a,b,c_12])
 
