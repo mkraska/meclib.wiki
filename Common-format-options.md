@@ -40,3 +40,18 @@ In castext-expressions use a helper function from [fb_value.mac](https://github.
 
     fb_strip_list(listify([a,b,c_12])
 
+```
+ct_c_s_md(_L):= if length(_L) = 0 then "" else if length(_L) = 1 then castext("{@_L[1]@}",md) else (
+ lreduce(castext_concat, rest(join(makelist(castext("{@_Li@}",md),_Li,_L), makelist(", ",length(_L))),-1))
+);
+ct_c_s(_L):= if length(_L) = 0 then "" else if length(_L) = 1 then castext("{@_L[1]@}") else (
+ lreduce(castext_concat, rest(join(makelist(castext("{@_Li@}"),_Li,_L), makelist(", ",length(_L))),-1))
+);
+```
+```
+{@ct_c_s_md([a,b,c_12])@}
+
+<p>{@ct_c_s([a,b,c_12])@}</p>
+```
+
+Both versions produce $a,b,c_{12}$ in a Markdown castext region.
