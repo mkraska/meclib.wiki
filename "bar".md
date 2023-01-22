@@ -18,3 +18,7 @@ bar, thick black line with hinge points (nodes) at the ends. The label is placed
 ]
 ```
 
+### Feedback functions
+
+- [[fb_unidir]]
+- [[fb_bar]]
