@@ -45,7 +45,7 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 - `isOK` flag for test result
 - `o` list of objects
 - `n` names field
-- `i` index of `fix1` object
+- `i` index of unidirectional object
 - `description` string with Text to identify the object for the user
 
 **Requires: [[parallelp()]]**
