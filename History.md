@@ -1,3 +1,7 @@
+2023 01 23
+- Implementation and unit test (QA 05) for [[fb_bar]]
+- Fix unit test (QA 04a) for [[Feedback for line loads]]
+
 2023 01 21
 - Complete conversion of [[Feedback for line loads]] to use of `castext()`. Closes #27.
 
