@@ -1,3 +1,6 @@
+2023 02 07
+- Add tests T03a and T03b to unit test QA 01 for [[fb_unit]]. They adress cases with zero tolerance.
+
 2023 01 23
 - Implementation and unit test (QA 05) for [[fb_bar]]
 - Fix unit test (QA 04a) for [[Feedback for line loads]]
