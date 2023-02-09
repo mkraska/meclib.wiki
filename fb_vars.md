@@ -104,8 +104,8 @@ If you want to check the coefficients of all variables:
 
 Feedback for vector components in a matrix answer test. Labels are provided to specify to which component the feedback applies.
 
-    {@fb_vars(S_RF[1,1], RF[1,1], [],      "\\(x\\):")@}
-    {@fb_vars(S_RF[2,1], RF[2,1], [],      "\\(y\\):")@}
+    {@fb_vars(S_RF[1,1], RF[1,1], [],      "\\(x\\):")@}<br>
+    {@fb_vars(S_RF[2,1], RF[2,1], [],      "\\(y\\):")@}<br>
     {@fb_vars(S_RF[3,1], RF[3,1], [q,F_1], "\\(z\\):")@}
 
 
