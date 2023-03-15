@@ -2,11 +2,11 @@ Here we collect procedures for creating feedback in STACK questions (with or wit
 
 ### Feedback for numeric input
 
-- [[fb_number]] generic feedback for numeric input
-- [[Value Less or Greater than Expected]] 
+- [[fb_number]] generic feedback for numeric input. Function is obsolete, use [[fb_unit]].
+- [[Value Less or Greater than Expected]]. Function is obsolete, use [[fb_unit]].
 - [[Feedback on Numeric Precision]]
 
-### Feedback for numeric input with units
+### Feedback for numeric input with and without units
 
 - [[fb_unit]] generic feedback function for unit input
 - Correct base units? (is done with UnitRelative and Co)
