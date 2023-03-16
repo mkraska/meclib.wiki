@@ -31,12 +31,12 @@ There are three options for MC input:
 - Checkbox (list). This must be used if more than one option is correct. Note that this wiki page assumes that only one option is correct.<br><img width="306" alt="image" src="https://user-images.githubusercontent.com/12987918/199463774-df4494a0-afea-4a84-86d3-b2f043e73e69.png">
 
 
-| Option         | value     |
-| :---           | :---      |
-| Input type     | `drop down list` |
-| Model solution | `XX_tans` |
-| Student must validate | `No` |
-| Show validation | `No` |
+| Option                | value     |
+| :---                  | :---            |
+| Input type            | `drop down list` |
+| Model solution        | `XX_tans`       |
+| Student must validate | `No`            |
+| Show validation       | `No`            |
 
 ### Potential response tree `XX`
 
