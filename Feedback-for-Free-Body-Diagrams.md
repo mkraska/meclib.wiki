@@ -20,6 +20,24 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[Feedback for line loads]] 
 
 
+### Duplicate Names
+
+Sometimes you want to check if reactions have duplicate names. The following snippet can do that:
+
+- first, the set `sym` is pre-allocated with the indices of pre-existing names in the diagram.
+- then, the indices from the proximity check are merged.
+- then, a list of names `lon` is created from the list of indices.
+- if some of the names occures more than once in the list, the feedback is set to a corresponding message. Only one case of duplicates is reported (the last one).
+
+```
+sym: {8};
+sym: union(sym,setify(names[i_S1]),setify(names[i_S2]), setify(names[i_S3]));
+lon: map(lambda([i], names[i]), listify(sym));
+txt: "Alle Reaktionsnamen sind unterschiedlich."; OK: true
+for nam in lon do
+  if length(sublist(lon, lambda([x],x=nam)))>1 then (txt:castext("Der Name \\({@nam@}\\) tritt mehrfach auf."), OK:false);
+```
+
 ### Activation/Deactivation 
 
 `names[n]="show"` is true if element with index n is activated and false if not.
