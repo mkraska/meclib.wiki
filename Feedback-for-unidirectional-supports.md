@@ -13,7 +13,8 @@ Checks done by the `fb_unidir()`:
 
 Special name checking functions:
 
-- [[fb_bar_name]]
+- [[fb_bar_name]] checks if the name matches the number of the bar.
+- [[fb_name]] checks if the name is in a given set of names.
 
 Example question: FBD Tutorial Parallelführung (I) at [abacus.aalto.fi/develop/4.4beta](https://abacus.aalto.fi/develop/4.4beta)
 
