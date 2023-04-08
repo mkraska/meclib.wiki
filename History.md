@@ -1,3 +1,6 @@
+2023 04 08 
+- Change the test concept for [[fb_unit]]. Test is split into an interactive one (quiz mode adaptive) and a non-interactive one (quiz mode direct). This was enforced by the non-interactive test suite failing by timeout in adaptive quiz mode, which is better for interactive tests.
+
 2023 02 07
 - Add tests T03a and T03b to unit test QA 01 for [[fb_unit]]. They adress cases with zero tolerance.
 
