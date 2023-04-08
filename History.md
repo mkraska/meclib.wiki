@@ -1,5 +1,7 @@
 2023 04 08 
 - Change the test concept for [[fb_unit]]. Test is split into an interactive one (quiz mode adaptive) and a non-interactive one (quiz mode direct). This was enforced by the non-interactive test suite failing by timeout in adaptive quiz mode, which is better for interactive tests.
+- Add interactive test question for [[fb_vars]].
+- Add unit test question for [[Feedback for unidirectional supports]].
 
 2023 04 07 
 - Add [[fb_name]] to `fb_fbd.mac`
