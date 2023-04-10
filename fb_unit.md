@@ -9,7 +9,7 @@ This function performs the following checks with units (see [[fb_vars]] and [[fb
 - If student's answer is zero and teacher's answer is not: Absolute value of the response is too small.
 - Otherwise display % deviation with one significant digit (e.g. at least 0.01% or 0.3% or 30% deviation)
 
-You can try the function interactively in our [[Demo Moodle Course]] (see question `Test of fb_unit()`).
+You can try the function interactively in our [[Demo Moodle Course]] (see quiz [fb_unit() interactive tryout](https://extmoodle.th-brandenburg.de/mod/quiz/view.php?id=6065)).
 
 
 `fb_unit(sans, tans, tol)` Returns the text to be displayed for feedback.
