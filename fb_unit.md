@@ -22,8 +22,13 @@ You can try the function interactively in our [[Demo Moodle Course]] (see quiz [
 
 ### Question variables
 
+German version:
 ```
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+```
+English version:
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
 ```
 ### PRT
 
