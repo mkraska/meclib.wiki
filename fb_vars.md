@@ -23,7 +23,14 @@ Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/
 
 ### Question variables
 
-    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+German version:
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+```
+English version:
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
+```
 
 ### Feedback tree
 
@@ -80,10 +87,6 @@ fb_vars(%_sans,%_tans, [%_opt] ) := block([%_vars, %_label, %_tansvar,%_sansvar,
     if length(%_L)=1 then return(sconcat(%_label," Pr&uuml;fen Sie den Term mit \\(", %_L[1], "\\).<br>")),
     return(sconcat(%_label," Pr&uuml;fen Sie die Terme mit \\(",stack_disp_comma_separate(%_L ), "\\).<br>")),
   "" );
-```
-
-```
-stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 ```
 
 ### Feedback Node
