@@ -28,12 +28,18 @@ tansdata: [
 tans: stackjson_stringify(initdata);
 ```
 
-Feedback on symbolic and numeric values with and without units
+#### Feedback on symbolic and numeric values with and without units
 
-    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+German version:
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
+```
+English version:
+```
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
+```
 
-
-Feedback on interactive free body diagrams
+#### Feedback on interactive free body diagrams
 
     stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 
