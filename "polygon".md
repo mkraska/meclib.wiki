@@ -15,7 +15,7 @@ Polygon with light gray fill, represents bodies of arbitrary shape.
 ]
 ```
 
-### Polygon with hole
+### Polygon with hole (not implemented yet)
 `[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state ] `
 
 
