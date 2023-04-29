@@ -16,17 +16,17 @@ Polygon with light gray fill, represents bodies of arbitrary shape.
 ```
 
 ### Polygon with hole
-`[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], state ] `
-
-
+`[ "polygon", "name", [[x11, y11], [x12,y12],...],[[x21,y21],[x22,y22],...], ..., state ] `
 
 Polygon with light gray fill, represents bodies of arbitrary shape.
 - `"name"` not used
 - `[[x11, y11], [x12,y12],...] `  any number of vertices to create the main polygon
-- `[[x21, y21], [x22,y22],...] `  any number of vertices to create a polygon that is subtracted from the main polygon (optional) 
+- `[[x21, y21], [x22,y22],...] `  any number of vertices to create a polygon that is subtracted from the main polygon (optional),  
 - `state` (optional)
 
-**Note:** To cut out a portion of the main polygon along its border, the polygon that is being cut out must intersect the border of the main polygon.
+The orientation (clockwise or counterclockwise) of the inner polygons must opposite to the outer polygon. In fact, all contours are concatenated and the connecting lines are suppressed.
+
+Multiple contours of the same orientation create a set of disjoint filled polygons.
 
 ## Examples 
 
