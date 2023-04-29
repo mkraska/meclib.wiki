@@ -1,5 +1,6 @@
 2023 04 29
 - Extend [["polygon"]], can have multiple holes now.
+- Color of [["line"]] objects can be specified via "name" argument 
 
 2023 04 16
 - Add English version of [[fb_vars]] and [[fb_unit]]
