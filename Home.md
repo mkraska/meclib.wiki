@@ -31,6 +31,7 @@
     - [[Updating Meclib]]
     - [[JSXGraph samples]] Arrow types
     - [[Unit checks]]
+    - [[Layers of objects]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
 
