@@ -6,12 +6,11 @@ Polygon with light gray fill, represents bodies of arbitrary shape.
 - `[x1, y1], [x2,y2],... `  any number of vertices to create the polygon
 - `state` (optional) 
 
-![image](https://user-images.githubusercontent.com/105876203/173606239-a6ded88d-ac0d-4a04-a8c7-2f61ff05c694.png)
-
+![image](https://user-images.githubusercontent.com/12987918/235371961-2da135d1-118d-4b2a-a5ce-b4dee2c94861.png)
 ```
 [
   [ "grid", "x","y", -5,5,-4,5, 50, [10,10], [0,0] ],
-  [ "polygon", "name", [1, 2], [2,3], [3,2],[2.5,1],[1.5,1] ]
+  [ "polygon", "name", [-1, 2], [0,3], [1,2],[0.5,1],[-0.5,1] ]
 ]
 ```
 
@@ -28,7 +27,7 @@ The orientation (clockwise or counterclockwise) of the inner polygons must oppos
 
 Multiple contours of the same orientation create a set of disjoint filled polygons.
 
-## Examples 
+#### Examples 
 
 ![image](https://user-images.githubusercontent.com/105876203/173606239-a6ded88d-ac0d-4a04-a8c7-2f61ff05c694.png)
 
