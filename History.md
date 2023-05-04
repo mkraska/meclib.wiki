@@ -1,3 +1,7 @@
+2023 05 04
+- Adjust container sizing logics in [["grid"]] to upcoming new STACK version
+- Add "Change" event in the update() function for notification of changed input in new STACK version
+
 2023 04 30
 - Change layer of [["grid"]] to 8. This puts axes and grid to the foreground. Grid should be in the background. See issue [#37](../issues/37)
 
