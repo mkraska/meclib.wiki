@@ -1,3 +1,6 @@
+2023 05 08 
+- Fix issue #38 in [[fb_unit]] 
+
 2023 05 04
 - Adjust container sizing logics in [["grid"]] to upcoming new STACK version
 - Add "Change" event in the update() function for notification of changed input in new STACK version
