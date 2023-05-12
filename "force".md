@@ -13,6 +13,7 @@ Doubleclick on the arrow deletes an active force vector.
 - `state` (optional, default: `"locked"`) can be set to 
    - `"active"`, then the force can be moved around interactively, or
    - `"silent"`, then the infobox with the coordinates is suppressed.
+   - `"dotted"`, then the arrow is drawn with a dashed line (for alternative representations of existing loads like resultant forces or components)
 
 Active force objects snap to the grid (10 steps per grid unit) or to target objects (in order to make alignment easy). Yet, occasionally there are glitches in that a force object visually snaps to the object but returns co-ordinates based on grid snap. 
 
@@ -20,13 +21,13 @@ In these cases, parallelity checks may fail due to supposed misalignment. A reme
 
 ### Example
 
-![image](https://user-images.githubusercontent.com/12987918/180431790-0c5d1aa3-9ffd-4f8b-8d32-2c9347acce81.png)
-
+![image](https://github.com/mkraska/meclib/assets/12987918/a098830d-dd78-47d6-86e9-4a02f261cde1)
 ```
 [
  [ "grid", "x","y", -4,6,-4,5, 50, [10,10], [0,0] ],
  [ "force", "F_1", [2, 1], [4,1], -20],
  [ "force", "F_3", [2, 2], [4,3], 10, "silent"],
- [ "force", "F_2", [2, 2], [3,2], 10, "active" ]
+ [ "force", "F_2", [2, 2], [3,2], 10, "active" ],
+ [ "force", "F_4", [2, 2], [2,3], 10, "dotted" ]
 ]
 ```
