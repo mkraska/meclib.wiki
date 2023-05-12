@@ -1,3 +1,6 @@
+2023 05 12
+- Add option `"dotted"` to [["force"]]
+
 2023 05 08 
 - Fix issue #38 in [[fb_unit]] 
 
