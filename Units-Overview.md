@@ -20,6 +20,9 @@ sigma: F/A;
   - place input field:
 
     `<p>\( \sigma= \) [[input:S_sigma]] [[validation:S_sigma]] [[feedback:sigma]]</p>`
+  - Hide multiplication sign:
+
+    `<p>{@(make_multsgn("blank"),'F=F)@}</p>`
 
 ### Input 
 
