@@ -16,7 +16,7 @@ sigma: F/A;
 
   - display of given values: 
 
-    `\( {@'F=F@} \)`
+    `{@'F=F@}`
   - place input field:
 
     `<p>\( \sigma= \) [[input:S_sigma]] [[validation:S_sigma]] [[feedback:sigma]]</p>`
@@ -40,11 +40,14 @@ Changes of pre-sets:
 
 | Field               | Value |
 |--                   | --    |
+| Auto-simplify       | No    |
 | Feedback style      | Compact |
 | Answer test         | UnitsRelative |
 | SAns                | `S_sigma`    |
 | TAns                | `sigma` |
 | Test options        | `0.005` (requires 3 significant digits) |
+| Quiet               | Yes   |
+| False feedback      | `{@fb_unit(S_sigma, sigma, 0.005)@}` |
 
 ## Unitless Question Design but Input with Units
 
