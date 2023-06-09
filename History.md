@@ -1,3 +1,6 @@
+2023 06 09
+- Fix issue #33 in [["grid"]] (formatting of axes tick labels in JSXGraph 1.5) 
+
 2023 05 12
 - Add option `"dotted"` to [["force"]]
 
