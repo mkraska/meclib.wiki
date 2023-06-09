@@ -6,7 +6,7 @@
 - `xmin, xmax, ymin, ymax` co-ordinate values of the left, right, lower, upper edge of the window respectively. If max < min, then axis direction is reversed. This, however, is unstable (problems with gridsnap). Use negative scaling factors instead.
 - `pix` distance between grid lines in pixels
 - `[fx, fy]` (optional, defaults to `[1, 1]`) scaling factors for the tick values of the axes (if displayed at all) and of the dynamic coordinate display of points. 
-- `[dpx, dpy]` (optional, defaults to `[1, 1]`) decimal precision of the dynamic coordinate display of points. Added in 2022 04 25.
+- `[dpx, dpy]` (optional, defaults to `[1, 1]`) decimal precision of the dynamic coordinate display of points (Added in 2022 04 25). As the grid snap is 0.1 grid unit, the grid tick values are displayed with one digit less than `dpx` or `dpy`.
 
 
 **Hint:** If the default label placement doesn't fit your needs, then use a space as axis label (`" "`) and place the actual label using the [["label"]] object.
