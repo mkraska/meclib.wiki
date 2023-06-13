@@ -33,6 +33,7 @@
     - [[JSXGraph samples]] Arrow types
     - [[Unit checks]]
     - [[Layers of objects]]
+    - [[Moving objects by scripts]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
 
