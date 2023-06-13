@@ -16,7 +16,8 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[Feedback for "fix12"]]
 - [[Feedback for "fix123"]]
 - [[Feedback for "fix13"]]
-- [[Feedback for unidirectional supports]] 
+- [[Feedback for unidirectional supports]], [[fb_bar]], [[fb_bar_name]]
+ 
 - [[Feedback for line loads]] 
 
 
