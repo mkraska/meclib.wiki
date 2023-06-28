@@ -1,3 +1,6 @@
+2023 06 28
+- Add object [["frame"]]
+
 2023 06 09
 - Fix issue #33 in [["grid"]] (formatting of axes tick labels in JSXGraph 1.5) 
 
