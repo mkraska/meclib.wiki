@@ -7,7 +7,7 @@ Interactivity legend:
 
 Return value: only relevant for interactive input
 
-Call function for object to move as the following example: barMove(parameters) or circleMove(parameters)
+Call function for object to move based on the following example: barMove(parameters) or circleMove(parameters)
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
