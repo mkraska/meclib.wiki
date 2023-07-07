@@ -11,7 +11,9 @@ Call function for object to move based on the following example: barMove(paramet
 
 In the function parameters, all shapes have common parameters which are jsi and tms. jsi refers to JSON index of the referenced object in the HTML section. For example, if the "circle" object is at array position number 2, jsi value is 2. tms refers to the time taken in milliseconds for the objects to move from initial point to end point.
 
-Note that not all objects are meant to be animated, as it depends on the purpose of their functionalities.
+Note: 
+- Not all objects are meant to be animated, as it depends on the purpose of their functionalities.
+- Certain objects must have their function parameters disableTargetPush set to be true, to enable animation of objects.
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
