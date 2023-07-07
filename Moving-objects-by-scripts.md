@@ -12,7 +12,7 @@ Call function for object to move based on the following example: barMove(paramet
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
-| Object          | Interactivity | Return value in `names` | Example | moveTo |
+| Object          | Interactivity | Return value in `names` | Example | moveTo | Function |
 |--------         |--------       |---------          |--- | --- |
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |
 | [["axes"]]       |          |                 |  | 
