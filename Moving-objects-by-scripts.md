@@ -9,6 +9,8 @@ Return value: only relevant for interactive input
 
 Call function for object to move based on the following example: barMove(parameters) or circleMove(parameters)
 
+In the function parameters, all shapes have common parameters which are jsi and tms. jsi refers to JSON index of the referenced object in the HTML section. For example, if the "circle" object is at array position number 2, jsi value is 2. tms refers to the time taken in milliseconds for the objects to move from initial point to end point.
+
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
