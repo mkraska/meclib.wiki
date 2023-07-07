@@ -11,6 +11,8 @@ Call function for object to move based on the following example: barMove(paramet
 
 In the function parameters, all shapes have common parameters which are jsi and tms. jsi refers to JSON index of the referenced object in the HTML section. For example, if the "circle" object is at array position number 2, jsi value is 2. tms refers to the time taken in milliseconds for the objects to move from initial point to end point.
 
+Note that not all objects are meant to be animated, as it depends on the purpose of their functionalities.
+
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
@@ -23,15 +25,15 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | | circleMove(jsi, midpx, midpy, arrowp1x, arrowp2x, arrowp2y, labelpx, labelpy, tx, ty, tms) |
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
-| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | 
-| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)| 
-| [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| 
-| [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) | 
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) |  | dahspotMove(jsi, xdist, ydist, tms) |
+| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)| | dimMove(jsi, new1x, new1y, new2x, new2y, tms) |
+| [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)|  | dirMove(jsi, new1x, new1y, new2x, new2y, tms) |
+| [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) |  | dispMove(jsi, new1x, new1y, new2x, new2y, tms) |
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |![image](https://user-images.githubusercontent.com/12987918/184478810-e249bae2-61f2-4268-96fe-98455b9602d0.png) | 
 | [["force"]]     | Move, delete       | expression        | ![image](https://user-images.githubusercontent.com/12987918/184482822-8139b352-3207-4999-be49-b1860394cde6.png)| 
 | [["forceGen"]]  | Generate    | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184483106-7a38cdf1-da00-4527-ab46-9abae8e6621e.png) | 
 | [["grid"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184484604-ae23aa61-1b55-4c75-950a-52ac1df2ac61.png)| 
-| [["label"]]     |               | 0                 |![image](https://user-images.githubusercontent.com/12987918/184483805-53e4b17a-d9cc-4d59-9a24-769c58d88f24.png) | 
+| [["label"]]     |               | 0                 |![image](https://user-images.githubusercontent.com/12987918/184483805-53e4b17a-d9cc-4d59-9a24-769c58d88f24.png) |  | labelMove(jsi, new1x, new1y, tms) |
 | [["line"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184484830-24d2d649-1456-4bc9-a579-b45ffe58e11f.png)| 
 | [["line2p"]]    | Move    | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184486604-f0e169ea-857e-4a1f-af76-72e15422a46a.png)| 
 | [["mass"]]      |               | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184485837-06fb94ae-53b0-4bf5-9ff5-59df3b1a4779.png)| 
