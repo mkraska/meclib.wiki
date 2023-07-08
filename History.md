@@ -1,5 +1,5 @@
 2023 07 08
-- Auto-correction of input in [["momentgen"]] and [["forcegen"]] to avoid complaints by STACK about forbidden names (with more then one character before the first underscore).
+- Auto-correction of input in [["momentGen"]] and [["forceGen"]] to avoid complaints by STACK about forbidden names (with more then one character before the first underscore).
 
 2023 06 28
 - Add object [["frame"]]
