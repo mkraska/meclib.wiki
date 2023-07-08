@@ -7,6 +7,9 @@
 
 see also: [["force"]]
 
+The input field automatically corrects non-valid names (in terms of STACK). Example: `MAx` -> `M_Ax`. 
+
+
 ### Example
 
 ![image](https://user-images.githubusercontent.com/105876203/173600959-89c2ba96-c319-491e-af47-111ffddd336a.png)
