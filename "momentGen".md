@@ -7,6 +7,8 @@ Interactive moment generator. It consists of an input field for the label and a 
 - `"name"` initial value for the label input field.
 - `[x,y]` anchor point of the input field (left, vertically centered)
 
+The input field automatically corrects non-valid names (in terms of STACK). Example: `Fax` -> `F_ax`. 
+
 ### Example
 
 ![image](https://user-images.githubusercontent.com/105876203/173604559-2bed31c4-a8a3-4dda-8e0f-e9a460c7dc75.png)
