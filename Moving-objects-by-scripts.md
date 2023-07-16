@@ -11,6 +11,9 @@ JSON data is for objects that can be animated now have extra inputs
 
 Note: 
 - Not all objects are meant to be animated, as it depends on the purpose of their functionalities.
+- xdist refers to the x-coordinate distance the objects move
+- ydist refers to the y-coordinate distance the objects move
+- tms refers to the time in milliseconds the objects are animated
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
