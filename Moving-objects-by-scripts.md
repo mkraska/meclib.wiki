@@ -24,7 +24,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | [ "bar", "labelname", [x1, y1], [x2, y2], xdist, ydist, tms, state] |
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
-| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | 1. [ "circle", "name", [xc, yc], [xp,yp] , angle, xdist, ydist, tms, state]
+| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | 1. [ "circle", "name", [xc, yc], [xp,yp] , angle, xdist, ydist, tms, state] <br/>
 2. [ "circle", "name", [xc, yc], radius , angle, xdist, ydist, tms, state]   | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
