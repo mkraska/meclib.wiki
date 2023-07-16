@@ -20,9 +20,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 
 | Object          | Interactivity | Return value in `names` | Example | New object intialisation |
 |--------         |--------       |---------          |--- | --- | 
-| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) | 1. [ "angle", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms]
-2. [ "angle", ".", [xc, yc], [xs,ys], radius, (-)90, xdist, ydist, tms ]
-3. [ "angle2", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms ] |
+| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) | 1. [ "angle", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms] 2. [ "angle", ".", [xc, yc], [xs,ys], radius, (-)90, xdist, ydist, tms ] 3. [ "angle2", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms ] |
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | [ "bar", "labelname", [x1, y1], [x2, y2], xdist, ydist, tms, state] |
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
