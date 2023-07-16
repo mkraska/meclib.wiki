@@ -18,17 +18,20 @@ Note:
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
-| Object          | Interactivity | Return value in `names` | Example | moveTo |
+| Object          | Interactivity | Return value in `names` | Example | New object intialisation |
 |--------         |--------       |---------          |--- | --- | 
-| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |
+| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) | 1. [ "angle", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms]
+2. [ "angle", ".", [xc, yc], [xs,ys], radius, (-)90, xdist, ydist, tms ]
+3. [ "angle2", "name", [xc, yc], [xs,ys], radius, angle, xdist, ydist, tms ] |
 | [["axes"]]       |          |                 |  
-| [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | `p1`, `p2` |
+| [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | [ "bar", "labelname", [x1, y1], [x2, y2], xdist, ydist, tms, state] |
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
-| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | `midp`, `arrowp1`, `arrowp2`, `labelp`   | 
+| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | 1. [ "circle", "name", [xc, yc], [xp,yp] , angle, xdist, ydist, tms, state]
+2. [ "circle", "name", [xc, yc], radius , angle, xdist, ydist, tms, state]   | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
-| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | `pm2`, `plr1`, `pur1`, `pu1`,`pm1`, `pl1`, `pul1`, `pll1`, `dashpotl` | 
-| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)| `orip1`, `orip2`, `dimp1`, `dimp2`, `labelp` | 
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | [ "dashpot", "name", [x1,y1], [x2,y2], r, offset, xdist, ydist, tms, state] | 
+| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)| ["dim", "name", [x1,y1], [x2,y2], off, xdist, ydist, tms] | 
 | [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| `p1`, `p2` | 
 | [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) | `p1`, `p2`  | 
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |![image](https://user-images.githubusercontent.com/12987918/184478810-e249bae2-61f2-4268-96fe-98455b9602d0.png) | 
