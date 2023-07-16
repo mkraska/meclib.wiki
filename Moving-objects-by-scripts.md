@@ -7,7 +7,7 @@ Interactivity legend:
 
 Return value: only relevant for interactive input
 
-JSON data is for objects that can be animated now have extra inputs
+JSON data for objects that can be animated now have extra inputs
 
 Note: 
 - Not all objects are meant to be animated, as it depends on the purpose of their functionalities.
