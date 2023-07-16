@@ -7,19 +7,16 @@ Interactivity legend:
 
 Return value: only relevant for interactive input
 
-Call function for object to move based on the following example: barMove(parameters) or circleMove(parameters)
-
-In the function parameters, all shapes have common parameters which are jsi and tms. jsi refers to JSON index of the referenced object in the HTML section. For example, if the "circle" object is at array position number 2, jsi value is 2. tms refers to the time taken in milliseconds for the objects to move from initial point to end point.
+JSON data is for objects that can be animated now have extra inputs
 
 Note: 
 - Not all objects are meant to be animated, as it depends on the purpose of their functionalities.
-- Certain objects must have their function parameters disableTargetPush set to be true, to enable animation of objects.
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
 | Object          | Interactivity | Return value in `names` | Example | moveTo |
-|--------         |--------       |---------          |--- | --- | ----- |
+|--------         |--------       |---------          |--- | --- | 
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | `p1`, `p2` |
