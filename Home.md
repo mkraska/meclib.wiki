@@ -34,6 +34,7 @@
     - [[Unit checks]]
     - [[Layers of objects]]
     - [[Moving objects by scripts]]
+    - [[Multilingual questions]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
 
