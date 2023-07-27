@@ -18,7 +18,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | |
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
-| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | `p1` | 
+| [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | `p1` (circle midpoint) | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
 | [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) |  | 
@@ -38,7 +38,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["momentGen"]] | Generate    | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184486199-97055608-66ba-466c-be1b-4cd79b02c09e.png) | 
 | [["node"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184486862-5d891815-65da-47a2-a13c-2781dbd64c96.png) | `p1`|  
 | [["point"]]     |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184487112-4ba09e69-8657-4069-864f-c410c749d046.png) | `p1` | 
-| [["polygon"]]   | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184487355-07cb4e34-09d8-4500-8ddc-08f79341fff2.png) | `p1` |
+| [["polygon"]]   | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184487355-07cb4e34-09d8-4500-8ddc-08f79341fff2.png) | `p1` (polygon midpoint) |
 | [["q"]]         | Switch    | "show" or list of load indices if hidden |![image](https://user-images.githubusercontent.com/12987918/184487578-7fa26d4f-f82d-4424-a2ae-6ee07cd9dce6.png) | 
 | [["rope"]]      | Switch    | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184487805-1acabdf2-5cdd-4045-80d5-b834ecfa3c3d.png) |  | 
 | [["rot"]]       |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184488025-3cc5bad6-05ae-478e-87b7-5a769229bc4a.png)| |
