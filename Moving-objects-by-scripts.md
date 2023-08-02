@@ -1,3 +1,6 @@
+The objective is to add scripts to Meclib widgets, which allow the control of the sketch by interactively dragging control points. 
+Here is a [jsfiddle example](https://jsfiddle.net/an09f7L4/1/)
+
 Interactivity legend:
 
 - "Switch": object can be activated or deactivated by double-click.
