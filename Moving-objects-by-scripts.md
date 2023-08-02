@@ -45,21 +45,51 @@ Interactivity legend:
 
 Return value: only relevant for interactive input
 
-Not all objects are meant to be animated, as it depends on the purpose of their functionalities.
+Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
+
+Restrictions:
+- [["beam"]]: works only for single part beams. Multipart beams would be controlled by a list of points `p[0]`, `p[1]`, ...
+
+Work in progress:
+- dashpot (p1,p2)
+- dim (p1,p2)
+- dir (p1,p2)
+- disp (p1,p2)
+- fixXX (refactoring)
+- line (x, y vectors)?
+- polygon (p.vertex[i])?
+- rope (p1,p2) center points
+- springc (p1, p2)
+- springt (p1, p2)
+
+Objects with generic control
+- bar (p1, p2)
+- circle (pc)
+- force (p1, p2)
+- label (p1)
+- mass (p1)
+- moment (p1, p2, p3)
+- node (p1)
+- point (p1)
+- rot (p1, p2, p3)
+
+
+
+
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
 
 | Object          | Interactivity | Return value in `names` | Example | moveTo( ) points |
 |--------         |--------       |---------          |--- | --- | 
-| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) | |
+| [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |  `p1` (center),  `p2`, `p3`|
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | `p1`,  `p2`  |
 | [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
 | [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | `p1` (circle midpoint) | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
-| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) |  | 
+| [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | `p1`,  `p2`   | 
 | [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)|  | 
 | [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| | 
 | [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) |   | 
