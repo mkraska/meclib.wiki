@@ -1,6 +1,41 @@
 The objective is to add scripts to Meclib widgets, which allow the control of the sketch by interactively dragging control points. 
 Here is a [jsfiddle example](https://jsfiddle.net/an09f7L4/1/)
 
+The general procedure is as follows
+- create Meclib objects
+  ```
+  [
+    [ "grid", "", "", 0, 6, 0, 5, 40],
+    [ "fix12", "A", [1, 1], 0],
+    [ "fix12", "B", [5, 1], 0],
+    [ "bar", "", [1,1], [3,3]],
+    [ "bar", "", [5,1], [3,3]],
+    [ "force", "F", [3,3], [3,4 ]]
+  ]
+  ```
+- Create shortcuts for objects you want to control
+  ```
+  var B = objects[2]; 
+  var A = objects[1];
+  var AC = objects[3];
+  var CB = objects[4];
+  var F = objects[5];
+  ```
+- Create interactive control points. Here we copy the positions from the meclib objects, `XY()` is an internal meclib function
+  ```
+  var pA = board.create("point", XY(A.p1), {fixed:false});
+  var pB = board.create("point", XY(B.p1), {fixed:false});
+  var pC = board.create("point", XY(AC.p2), {fixed:false});
+  var pF = board.create("point", XY(F.p2), {fixed:false});
+  ```
+- Create callbacks for the control points
+  ```
+  pA.on('drag', function(e) { A.p1.moveTo(XY(pA)); AC.p1.moveTo(XY(pA)); });
+  pB.on('drag', function(e) { B.p1.moveTo(XY(pB)); CB.p1.moveTo(XY(pB)); });
+  pC.on('drag', function(e) { AC.p2.moveTo(XY(pC)); CB.p2.moveTo(XY(pC)); F.p1.moveTo(XY(pC));});
+  pF.on('drag', function(e) { F.p2.moveTo(XY(pF)); });
+  ```
+
 Interactivity legend:
 
 - "Switch": object can be activated or deactivated by double-click.
