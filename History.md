@@ -1,3 +1,6 @@
+2023 08 03
+- Switch off automatic point names (relevant for script-generated points)
+
 2023 07 08
 - Auto-correction of input in [["momentGen"]] and [["forceGen"]] to avoid complaints by STACK about forbidden names (with more then one character before the first underscore).
 
