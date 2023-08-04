@@ -51,11 +51,11 @@ Restrictions:
 - [["beam"]]: works only for single part beams. Multipart beams would be controlled by a list of points `p[0]`, `p[1]`, ...
 
 Work in progress:
-- dashpot (p1,p2)
+- dashpot (p1,p2) (done)
 - dim (p1,p2)
-- dir (p1,p2)
-- disp (p1,p2)
-- fixXX (refactoring)
+- dir (p1,p2) (done)
+- disp (p1,p2) (done)
+- fixXX (refactoring) (done)
 - line (x, y vectors)?
 - polygon (p.vertex[i])?
 - rope (p1,p2) center points
@@ -91,8 +91,8 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
 | [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | `p1`,  `p2`   | 
 | [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)|  | 
-| [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| | 
-| [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) |   | 
+| [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| `p1`, `p2` | 
+| [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) | `p1`, `p2` | 
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |![image](https://user-images.githubusercontent.com/12987918/184478810-e249bae2-61f2-4268-96fe-98455b9602d0.png) | `p1` |
 | [["force"]]     | Move, delete       | expression        | ![image](https://user-images.githubusercontent.com/12987918/184482822-8139b352-3207-4999-be49-b1860394cde6.png)| `p1`,  `p2`  |
 | [["forceGen"]]  | Generate    | 0                 | ![image](https://user-images.githubusercontent.com/12987918/184483106-7a38cdf1-da00-4527-ab46-9abae8e6621e.png) | 
@@ -111,7 +111,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["rope"]]      | Switch    | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184487805-1acabdf2-5cdd-4045-80d5-b834ecfa3c3d.png) |  | 
 | [["rot"]]       |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184488025-3cc5bad6-05ae-478e-87b7-5a769229bc4a.png)| |
 | [["spline"]]    | Move       | expression f(x)   | ![image](https://user-images.githubusercontent.com/12987918/184488283-a361a297-35b9-4923-a33f-e258feded6b0.png)| 
-| [["springc"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184488450-84547a5e-6449-430c-a213-14b1026e93fb.png) | `p2` |
- | [["springt"]]   | Switch    | "show" or list of load indices if hidden              | ![image](https://user-images.githubusercontent.com/12987918/184488681-e67fce42-c2f1-4b30-8a31-621b3353c9dd.png)| `p2` |
+| [["springc"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184488450-84547a5e-6449-430c-a213-14b1026e93fb.png) | `p1`, `p2` |
+ | [["springt"]]   | Switch    | "show" or list of load indices if hidden              | ![image](https://user-images.githubusercontent.com/12987918/184488681-e67fce42-c2f1-4b30-8a31-621b3353c9dd.png)| `p1`, `p2` |
 | [["wall"]]      | Switch    | "show" or list of load indices if hidden              |![image](https://user-images.githubusercontent.com/12987918/184488914-08e82ffa-d4f4-4718-8a14-ea27f60e4d91.png) |  |
 
