@@ -51,16 +51,18 @@ Restrictions:
 - [["beam"]]: works only for single part beams. Multipart beams would be controlled by a list of points `p[0]`, `p[1]`, ...
 
 Work in progress:
-- dashpot (p1,p2) (done)
 - dim (p1,p2)
-- dir (p1,p2) (done)
-- disp (p1,p2) (done)
-- fixXX (refactoring) (done)
 - line (x, y vectors)?
-- polygon (p.vertex[i])?
 - rope (p1,p2) center points
 - springc (p1, p2)
 - springt (p1, p2)
+
+Completed work in progress:
+- dashpot (p1,p2)
+- dir (p1,p2)
+- disp (p1,p2)
+- fixXX (refactoring)
+- polygon (p.vertex[i])?
 
 Objects with generic control
 - bar (p1, p2)
