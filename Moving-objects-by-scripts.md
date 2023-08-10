@@ -47,9 +47,6 @@ Return value: only relevant for interactive input
 
 Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
 
-Restrictions:
-- [["beam"]]: works only for single part beams. Multipart beams would be controlled by a list of points `p[0]`, `p[1]`, ...
-
 Work in progress:
 - dim (p1,p2)
 - line (x, y vectors)?
@@ -58,6 +55,7 @@ Work in progress:
 - springt (p1, p2)
 
 Completed work in progress:
+- beam (p1, p2, ...)
 - dashpot (p1,p2)
 - dir (p1,p2)
 - disp (p1,p2)
@@ -87,7 +85,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["angle"]], [["angle1"]], [["angle2"]]  | | label string |![image](https://user-images.githubusercontent.com/12987918/184476430-38b6119e-d1e0-4cf7-aa9e-4e9952f03d5e.png) |  `p1` (center),  `p2`, `p3`|
 | [["axes"]]       |          |                 |  
 | [["bar"]]       | Switch    | "show" or list of load indices if hidden         | ![image](https://user-images.githubusercontent.com/12987918/184477059-63951867-2359-4849-903b-c8492788192b.png) | `p1`,  `p2`  |
-| [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  | 
+| [["beam"]]      | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477264-719e9b01-6749-4123-8176-53abd09c7d45.png)  |  `p1`, `p2`, ... |
 | [["circle"]]    | Switch    | state             |![image](https://user-images.githubusercontent.com/12987918/184477427-32475f6f-e3d5-4269-8623-87b070564de5.png) | `p1` (circle midpoint) | 
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
