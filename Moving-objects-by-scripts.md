@@ -36,14 +36,7 @@ The general procedure is as follows
   pF.on('drag', function(e) { F.p2.moveTo(XY(pF)); });
   ```
 
-Interactivity legend:
 
-- "Switch": object can be activated or deactivated by double-click.
-- "Move": object or it's control points can be dragged around with the mouse.
-- "Delete": object can be deleted by double-click (if active)
-- "Generate": object can generate [["force"]] or [["moment"]] objects by dragging sample objects with the mouse.
-
-Return value: only relevant for interactive input
 
 Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
 
@@ -75,7 +68,14 @@ Objects with generic control
 
 
 
+Interactivity legend:
 
+- "Switch": object can be activated or deactivated by double-click.
+- "Move": object or it's control points can be dragged around with the mouse.
+- "Delete": object can be deleted by double-click (if active)
+- "Generate": object can generate [["force"]] or [["moment"]] objects by dragging sample objects with the mouse.
+
+Return value: only relevant for interactive input
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
