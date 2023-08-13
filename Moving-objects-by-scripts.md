@@ -41,7 +41,6 @@ The general procedure is as follows
 Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
 
 Work in progress:
-- dim (p1,p2)
 - line (x, y vectors)?
 - rope (p1,p2) center points
 - springc (p1, p2)
@@ -50,6 +49,7 @@ Work in progress:
 Completed work in progress:
 - beam (p1, p2, ...)
 - dashpot (p1,p2)
+- dim (p1,p2)
 - dir (p1,p2)
 - disp (p1,p2)
 - fixXX (refactoring)
@@ -90,7 +90,7 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["circle2p"]]  | Move       | [x1,y1],[x2,y2]   |![image](https://user-images.githubusercontent.com/12987918/184477583-c8858ebd-bc3c-44d9-8ed2-97d631fe7cb7.png) | 
 | [["crosshair"]] | Move       | [x,y] (scaled)    |![image](https://user-images.githubusercontent.com/12987918/184477926-638fc2ef-2a15-480e-8d02-5dc51fdc1636.png) | 
 | [["dashpot"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184478102-4e29d6e1-dca1-49f7-800a-dfae3e1e7620.png) | `p1`,  `p2`   | 
-| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)|  | 
+| [["dim"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478346-ca3dec38-464c-4ca2-b7d3-3cf05d0d8119.png)| `p1`, `p2` | 
 | [["dir"]]       |               | label string      | ![image](https://user-images.githubusercontent.com/12987918/184478541-0e50c01b-0076-4da1-9cf5-82ae09b37070.png)| `p1`, `p2` | 
 | [["disp"]]      |               | label string      |![image](https://user-images.githubusercontent.com/12987918/184478582-00d7303b-92bf-44d6-946a-a8a4cac4789f.png) | `p1`, `p2` | 
 | [["fix1"]], [["fix12"]], [["fix123"]], [["fix13"]] | Switch | "show" or list of load indices if hidden  |![image](https://user-images.githubusercontent.com/12987918/184478810-e249bae2-61f2-4268-96fe-98455b9602d0.png) | `p1` |
