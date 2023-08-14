@@ -40,22 +40,25 @@ The general procedure is as follows
 
 Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
 
+(Link to interactive test)
+
 Work in progress:
-- line (x, y vectors)?
+- line (x, y vectors)
 - rope (p1,p2) center points
 - springc (p1, p2)
 - springt (p1, p2)
-
-Completed work in progress:
 - beam (p1, p2, ...)
-- dashpot (p1,p2)
 - dim (p1,p2)
+
+
+Completed work in progress: (Link to interactive test)
+- dashpot (p1,p2)
 - dir (p1,p2)
 - disp (p1,p2)
 - fixXX (refactoring)
-- polygon (p.vertex[i])?
+- polygon (pX, pArr[X])
 
-Objects with generic control
+Objects with generic control 
 - bar (p1, p2)
 - circle (pc)
 - force (p1, p2)
