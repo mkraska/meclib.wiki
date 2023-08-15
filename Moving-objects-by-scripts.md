@@ -48,12 +48,11 @@ Work in progress:
 - springc (p1, p2)
 - springt (p1, p2)
 - beam (p1, p2, ...)
-- dim (p1,p2)
-
 
 Completed work in progress: (Link to interactive test)
 - dashpot (p1,p2)
 - dir (p1,p2)
+- dim (p1,p2)
 - disp (p1,p2)
 - fixXX (refactoring)
 - polygon (pX, pArr[X])
