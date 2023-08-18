@@ -44,7 +44,6 @@ Not all objects are meant to be animated, as it depends on the purpose of their 
 
 Work in progress:
 - line (x, y vectors)
-- rope (p1,p2) center points
 - springc (p1, p2)
 - springt (p1, p2)
 - beam (p1, p2, ...)
@@ -56,6 +55,7 @@ Completed work in progress: (Link to interactive test)
 - disp (p1,p2)
 - fixXX (refactoring)
 - polygon (pX, pArr[X])
+- rope (p1,p2) center points
 
 Objects with generic control 
 - bar (p1, p2)
