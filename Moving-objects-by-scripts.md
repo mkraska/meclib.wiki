@@ -43,10 +43,7 @@ Not all objects are meant to be animated, as it depends on the purpose of their 
 (Link to interactive test)
 
 Work in progress:
-- line (x, y vectors)
-- springc (p1, p2)
-- springt (p1, p2)
-- beam (p1, p2, ...)
+- beam (p1, p2, ...) (requires feedback from JSXGraph team)
 
 Completed work in progress: (Link to interactive test)
 - dashpot (p1,p2)
@@ -54,8 +51,16 @@ Completed work in progress: (Link to interactive test)
 - dim (p1,p2)
 - disp (p1,p2)
 - fixXX (refactoring)
+- line (x, y vectors) 
+  - solution on how to redefine x- and y- vectors at end of the script:
+    var L = objects[2]  // refers to line object in html
+    L.p.dataX = [ insert new x-vectors here ];
+    L.p.dataY = [ insert new y-vectors here ];
+    board.update();  // MUST HAVE otherwise line object will not change
 - polygon (pX, pArr[X])
 - rope (p1,p2) center points
+- springc (p1, p2)
+- springt (p1, p2)
 
 Objects with generic control 
 - bar (p1, p2)
