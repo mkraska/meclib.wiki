@@ -55,7 +55,7 @@ Completed work in progress: (Link to interactive test)
   - solution on how to redefine x- and y- vectors at end of the script:
 ```
     var L = objects[2]  // refers to line object in html
-    L.p.dataX = [ insert new x-vectors here ];
+    L.p.dataX = [ insert new x-vectors here ];  // this.p is the curve object used to create line
     L.p.dataY = [ insert new y-vectors here ];
     board.update();  // MUST HAVE otherwise line object will not change
 ```
