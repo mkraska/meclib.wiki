@@ -2,7 +2,7 @@ The objective is to add scripts to Meclib widgets, which allow the control of th
 Here is a [jsfiddle example](https://jsfiddle.net/an09f7L4/1/)
 
 The general procedure is as follows
-- create Meclib objects
+- Create Meclib objects
   ```
   [
     [ "grid", "", "", 0, 6, 0, 5, 40],
