@@ -45,7 +45,7 @@ Not all objects are meant to be animated, as it depends on the purpose of their 
 Work in progress:
 - beam (p1, p2, ...) (requires feedback from JSXGraph team)
 
-Completed work in progress: https://jsfiddle.net/aaronamran/9usko38c/59/
+Completed work in progress: (https://jsfiddle.net/aaronamran/9usko38c/59/)
 - dashpot (p1,p2)
 - dir (p1,p2)
 - dim (p1,p2)
