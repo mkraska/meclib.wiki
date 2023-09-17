@@ -8,6 +8,8 @@
 
 The test consists of checking the value and the slope at the boundaries with tolerance of 0.02 in grid coordinates.
 
+Note that standard grid snap is 0.1 times the grid spacing. So it might be necessary to round teacher's answer accordingly.
+
 
 
 ### Question Variables
