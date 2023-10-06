@@ -1,3 +1,6 @@
+2023 10 06 
+- Enforce grid distance of one axis unit (sometimes sub-gridlines were drawn)
+
 2023 08 03
 - Switch off automatic point names (relevant for script-generated points)
 
