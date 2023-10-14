@@ -35,8 +35,36 @@ The general procedure is as follows
   pC.on('drag', function(e) { AC.p2.moveTo(XY(pC)); CB.p2.moveTo(XY(pC)); F.p1.moveTo(XY(pC));});
   pF.on('drag', function(e) { F.p2.moveTo(XY(pF)); });
   ```
+### Button-started animation
 
+Create a button and issue `moveTo()` commands with duration. Make a sequence of moves by delaying the start of sets of moves using `setTimeout()`.
 
+```
+var c1 = objects[1], c2 = objects[2], c3 = objects[3];
+var p1 = objects[5], p2 = objects[6], p3 = objects[7];
+
+var b1 = board.create('button', [0, -1, 'Start', function() {
+  // initial position
+  c1.c.center.moveTo([0,0]);
+  p1.p1.moveTo([0,0],0);
+  c2.c.center.moveTo([2,0]); 
+  p2.p1.moveTo([2,0],0);
+  c3.c.center.moveTo([3,0]); 
+  p3.p1.moveTo([3,0],0);
+  // mass 1
+  c1.c.center.moveTo([1.2,0],1200);
+  p1.p1.moveTo([1.2,0],1200);
+  // mass 2
+  setTimeout(function() {
+    c2.c.center.moveTo([2.2,0],200);
+    p2.p1.moveTo([2.2,0],200);
+  }, 1200);
+  // mass 3
+  setTimeout(function() {
+    c3.c.center.moveTo([4.5,0],1500);
+    p3.p1.moveTo([4.5,0],1500);
+  }, 1400); 
+```
 
 Not all objects are meant to be animated, as it depends on the purpose of their functionalities. 
 
