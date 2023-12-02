@@ -9,6 +9,7 @@
      + [[Interactive Free Body Diagrams]]
      + [[Mohr's Circle]] 
      + [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
+     + [[Moving objects by scripts]]
 - Question authoring
     - [[Links to STACK/Maxima doc]]
     - [[Editor and Browser Settings]]
@@ -33,7 +34,6 @@
     - [[JSXGraph samples]] Arrow types
     - [[Unit checks]]
     - [[Layers of objects]]
-    - [[Moving objects by scripts]]
     - [[Multilingual questions]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
