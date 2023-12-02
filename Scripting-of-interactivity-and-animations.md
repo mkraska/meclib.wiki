@@ -18,5 +18,12 @@ Basic Elements of Meclib scripting
   st.p2.setAttribute({fixed:false, visible:true, name:""})
   ```
   
+### Create animation sequences
+
+- `moveTo()` linear movements to a given position during a given time. Can be given a callback which is executed when the animation is finished. https://jsxgraph.org/docs/symbols/JXG.CoordsElement.html#moveTo
+- `setTimeOut()` delays the execution of commands wrapped in this function
+- `moveAlong()` moves along the points in a list during a given time
+ 
+
 
 
