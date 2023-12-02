@@ -11,5 +11,12 @@ Basic Elements of Meclib scripting
 ### Create control points
 
 - Create new points at the location of some object points and move the objects by callback of the control point
-- Convert an object point to a control point (fixed:false, controlpointstyle), To be tested.
+- Convert an object point to a control point
+  ```
+  var st = objects[20];
+  st.p1.setAttribute({fixed:false, visible:true})
+  st.p2.setAttribute({fixed:false, visible:true})
+  ```
+  
+
 
