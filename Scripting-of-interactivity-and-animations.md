@@ -14,8 +14,8 @@ Basic Elements of Meclib scripting
 - Convert an object point to a control point
   ```
   var st = objects[20];
-  st.p1.setAttribute({fixed:false, visible:true})
-  st.p2.setAttribute({fixed:false, visible:true})
+  st.p1.setAttribute({fixed:false, visible:true, name:""})
+  st.p2.setAttribute({fixed:false, visible:true, name:""})
   ```
   
 
