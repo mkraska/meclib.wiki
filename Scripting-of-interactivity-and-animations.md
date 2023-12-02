@@ -26,7 +26,7 @@ Basic Elements of Meclib scripting
 
 ### Make a point glide on objects
 
-- makeGlider() assign a slide object to a point https://jsxgraph.uni-bayreuth.de/docs/symbols/JXG.CoordsElement.html#makeGlider 
+- `makeGlider()` assign a slide object to a point https://jsxgraph.uni-bayreuth.de/docs/symbols/JXG.CoordsElement.html#makeGlider 
  
 
 
