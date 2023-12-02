@@ -1,4 +1,4 @@
-Subtopic of Moving [[objects by scripts]]
+Subtopic of [[Moving objects by scripts]]
 
 Basic Elements of Meclib scripting
 
