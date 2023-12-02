@@ -1,5 +1,9 @@
-The objective is to add scripts to Meclib widgets, which allow the control of the sketch by interactively dragging control points. 
+An enhanced version of Meclib has been created where most objects are movable by JS. They can be dragged around with the mouse or animated using scripts.
 Here is a [jsfiddle example](https://jsfiddle.net/an09f7L4/1/)
+
+[Demo of movable objects](https://jsfiddle.net/aaronamran/91Lcqkzf/62/)
+
+[[Scripting of interactivity and animations]]
 
 The general procedure is as follows
 - Create Meclib objects
