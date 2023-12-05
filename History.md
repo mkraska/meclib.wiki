@@ -1,3 +1,6 @@
+2023 12 05 
+- Implement #32 (avoid zero length of force vectors)
+
 2023 12 02 
 - Takeover of https://github.com/aaronamran/meclib_fork/blob/main/meclibchanges.js as imeclib.js. In this version most objects can be moved by JS scripts. See [[Moving objects by scripts]]
 
