@@ -4,7 +4,7 @@
 
 
 
-force vector (blue arrow with blue label). In the active version, the vector has two control point for interactive modification. The tail point can be dragged to translate the arrow, the head point can be used to change direction and length. 
+force vector (blue arrow with blue label). In the active version, the vector has two control point for interactive modification. Dragging the tailpoint or the whole arrow translates the object, dragging the head point changes direction and length. 
 
 Doubleclick on the arrow deletes an active force vector. 
 - `"name"` label, typeset in MathJax math mode (stars `*` are replaced by small spaces `\;`). For input to STACK, spaces are converted to stars.
