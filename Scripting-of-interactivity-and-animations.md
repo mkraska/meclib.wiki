@@ -22,7 +22,7 @@ Basic Elements of Meclib scripting
 
 - `moveTo()` linear movements to a given position during a given time. Can be given a callback which is executed when the animation is finished. https://jsxgraph.org/docs/symbols/JXG.CoordsElement.html#moveTo
 - `setTimeOut()` delays the execution of commands wrapped in this function
-- `moveAlong()` moves along the points in a list during a given time. [Example](https://jsfiddle.net/1x3j0g7L/3/) <br>
+- `moveAlong()` moves along the points in a list during a given time. [Example](https://jsfiddle.net/mh5wtrvj/1/) <br>
    
   ![image](https://github.com/mkraska/meclib/assets/12987918/cab74835-3535-4a9d-9aed-006741f57f2c)
 
