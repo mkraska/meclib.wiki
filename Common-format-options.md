@@ -20,15 +20,15 @@ Declare units:
  
     stack_unit_si_declare(true);
 
-If you just display the variable, then it can happen, that a numerical value of 1 is cancelled, i.e. you get <img src="https://render.githubusercontent.com/render/math?math=L=\mathrm{m}"> instead of <img src="https://render.githubusercontent.com/render/math?math=L=1\,\mathrm{m}">.
+If you just display the variable, then it can happen, that a numerical value of 1 is cancelled, i.e. you get $\mathrm{m}$ instead of $L=1\,\mathrm{m}$.
 
 If `L` is defined as `L: 1*m`, then display the value using
 
-`{@'L=stackunits(L/m, m)@}` (results in <img src="https://render.githubusercontent.com/render/math?math=L=1\,\mathrm{m}">).
+`{@'L=stackunits(L/m, m)@}` (results in $L=1\,\mathrm{m}"$.
 
 If you want to change the unit locally in the display, then use
 
-`{@'L=stackunits(stack_unit_si_to_si_base(r1/cm), cm)@}` (results in <img src="https://render.githubusercontent.com/render/math?math=L=100\,\mathrm{cm}">).
+`{@'L=stackunits(stack_unit_si_to_si_base(r1/cm), cm)@}` (results in $L=100\,\mathrm{cm}"$.
 
 ### Lists without brackets
 
