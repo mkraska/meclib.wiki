@@ -24,11 +24,11 @@ If you just display the variable, then it can happen, that a numerical value of 
 
 If `L` is defined as `L: 1*m`, then display the value using
 
-`{@'L=stackunits(L/m, m)@}` (results in $L=1\,\mathrm{m}$).
+`{@'L=stackunits(L/m, m)@}` (results in $L=1\\,\mathrm{m}$).
 
 If you want to change the unit locally in the display, then use
 
-`{@'L=stackunits(stack_unit_si_to_si_base(r1/cm), cm)@}` (results in $L=100\,\mathrm{cm}$).
+`{@'L=stackunits(stack_unit_si_to_si_base(r1/cm), cm)@}` (results in $L=100\\,\mathrm{cm}$).
 
 ### Lists without brackets
 
