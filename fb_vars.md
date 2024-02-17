@@ -2,7 +2,7 @@
 
 Checks for missing and spurious vars by comparing the lists of variables in `tans` and `sans`. If they match, then compares the terms with the variables in `vars`. Provide an empty list if you don't want this check (or just use two arguments).
 
-If `tans` doesn't contain any variable, then no feedback is given (a random result might be zero occasionally).
+If `tans` is zero, then no feedback is given.
 
 `fb_vars(sans, tans, vars, label)` Returns the text to be displayed for feedback.
 
