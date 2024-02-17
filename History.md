@@ -1,3 +1,7 @@
+2024 02 17
+- Modify behaviour of [[fb_vars]] (nonzero numeric `tans` values now aren't ignored).
+- Add unit test for [[fb_vars]].
+
 2023 12 05 
 - Implement #32 (avoid zero length of force vectors)
 
