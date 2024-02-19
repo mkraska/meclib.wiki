@@ -1,4 +1,4 @@
-### [OK, text]: fb_name(n, i, lon)
+### [text, OK]: fb_name(n, i, lon)
 
 - `OK` boolean variable indicating pass of the test
 - `text` feedback text in case that the test is not passed.
