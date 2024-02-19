@@ -1,3 +1,6 @@
+2024 02 19
+- Fix #46, update of input fields by [["force"]] object
+
 2024 02 17
 - Modify behaviour of [[fb_vars]] (nonzero numeric `tans` values now aren't ignored).
 - Add unit test for [[fb_vars]].
