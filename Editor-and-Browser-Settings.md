@@ -10,6 +10,8 @@ The recommended editor for STACK 4.3 questions with Meclib is Marklar.
 * doesn't mess with your source code of JS
 * use Markdown or HTML format for text entry fields
 
+It seems safe to use Atto, but in many cases (e.g. Feedback text in PRTs) you have to switch to HTML source view and remove any spurious tags created by Atto.
+
 **Switch off the spell checking** of your browser. Otherwise pasting 1500 lines of JS code to a text field will slow down editing.
 
 In Chrome:
