@@ -1,3 +1,6 @@
+2024 02 21
+- Enforce snaptogrid of [["force"]] objects when dragging the vector
+
 2024 02 19
 - Fix #46, update of input fields by [["force"]] object
 
