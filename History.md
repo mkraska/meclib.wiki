@@ -1,3 +1,6 @@
+2024 02 23
+- Fix label offset for [["rope"]]
+
 2024 02 21
 - Enforce snaptogrid of [["force"]] objects when dragging the vector
 
