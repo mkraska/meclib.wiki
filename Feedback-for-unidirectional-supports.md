@@ -52,3 +52,17 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 **Requires: [[parallelp()]]**
 
 [Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
+
+### Check angle between support and reaction
+
+This can be used to check if the reaction is parallel or antiparallel to the support (rope or bar)
+
+```
+fb_angle(%_o, %_n, %_i):= block([%_o1,%_o2],
+  %_o1: %_o[ %_i ],
+  %_o2: %_o[ %_n[%_i][1] ],
+  return(angle(%_o1,%_o2))
+);
+```
+
+
