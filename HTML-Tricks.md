@@ -34,7 +34,6 @@
 <li> Reaktionskräfte: Anfangs- oder Endpunkt müssen auf dem Lagerpunkt liegen
 <li> Reaktionsmomente: Mittelpunkt muss auf dem Lager liegen
 </ul>
-
 </details>
 [[/lang]]
 [[lang code="other"]]
@@ -52,7 +51,6 @@
 <li>Force reactions: Either of the two control points must be on the support point
 <li>Moment reactions: Center point must coincide with the support point.
 </ul>
-
 </details>
 
 [[/lang]]
