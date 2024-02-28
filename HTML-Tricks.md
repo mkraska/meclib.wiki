@@ -16,7 +16,7 @@
 </details>
 ```
 
-#### Full HTML version
+#### Full HTML version (bilingual)
 
 ```
 [[lang code="de"]]
