@@ -38,10 +38,6 @@
 </details>
 [[/lang]]
 [[lang code="other"]]
-**Demo for interactive Free Body Diagrams**
-
-Create a free body diagram of the given structure. Replace the supports by appropriate reactions.
-
 <details><summary><strong>Hints for interactive input</strong></summary>
 <ul>
 <li>Activate/de-activate objects: double click 
