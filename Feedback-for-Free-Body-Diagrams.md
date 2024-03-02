@@ -55,24 +55,22 @@ fb_duplicates(%_names, %_res, %_user):=block(
 
 This can be used to check if all supports or distributed loads are de-activated.
 
-The following snippet from the Feedback variables sets OK to true if the objects with numbers `i_bar1, i_bar2, i_bar3` are activated and the objects `i_A` and `i_B` are not.
+The following snippet from the Feedback variables sets OK to true if the object with number `i_beam` are activated and the objects `i_S1`, `i_S2` and `i_S3` are not.
 
+    i_beam: 2; i_S1: 5; i_S2: 6; i_S3: 7; 
     OK: is(
-      names[i_bar1]="show" and 
-      names[i_bar2]="show" and
-      names[i_bar3]="show" and 
-      names[i_A]   #"show" and
-      names[i_B]   #"show");
+      names[i_S1]   # "show" and 
+      names[i_S2]   # "show" and 
+      names[i_S3]   # "show" and 
+      names[i_beam] = "show");
+    txt: if OK then "&nbsp;Die Systemgrenzen stimmen." 
+      else "&nbsp;Die Systemgrenzen stimmen nicht. Nur der Balken gehört zum System. Mindestens die Stäbe müssen entfernt (deaktiviert) werden.";
 
-Use AlgEquiv question test with OK as sans and true as tans.
+Use AlgEquiv question test with `OK` as `sans` and `true` as `tans`.
 
-In the true branch, say
+In both branches, say
 
-    &nbsp;Die Systemgrenzen stimmen.
-
-In the false branch, say
-
-    &nbsp;Die Systemgrenzen stimmen nicht. Alle zum System gehörenden Teile bleiben aktiviert, die angrenzende Umgebung wird deaktiviert.
+    {@txt@}
 
 ### Attached Forces and Moments
 
