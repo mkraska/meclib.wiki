@@ -23,20 +23,30 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 
 ### Duplicate Names
 
-Sometimes you want to check if reactions have duplicate names. The following snippet can do that:
-
-- first, the set `sym` is pre-allocated with the indices of pre-existing names in the diagram.
-- then, the indices from the proximity check are merged.
-- then, a list of names `lon` is created from the list of indices.
-- if some of the names occures more than once in the list, the feedback is set to a corresponding message. Only one case of duplicates is reported (the last one).
+This is a temporary state of a function which finds duplicate names,
+- `names` contents of the input field 
+- `res` list of reserved names (perhaps used for external loads)
+- `user` list of indices of supports (where reactions can appear)
 
 ```
-sym: {8};
-sym: union(sym,setify(names[i_S1]),setify(names[i_S2]), setify(names[i_S3]));
-lon: map(lambda([i], names[i]), listify(sym));
-txt: "Alle Reaktionsnamen sind unterschiedlich."; OK: true
-for nam in lon do
-  if length(sublist(lon, lambda([x],x=nam)))>1 then (txt:castext("Der Name \\({@nam@}\\) tritt mehrfach auf."), OK:false);
+fb_duplicates(%_names, %_res, %_user):=block( 
+  [%_loi: [], %_unames, %_tmp: [], %_dup: [], %_i, %_n],
+  /* user supplied names */
+  for %_i in %_user do (
+    if listp(%_names[%_i]) then %_loi: append(%_loi, %_names[%_i])
+  ),
+  return([%_loi, true]),
+  %_unames: map(lambda([%_i], names[%_i]), %_loi),
+  /* check for duplicates */
+  for %_n in %_unames do (
+    if member(%_n,%_tmp) 
+      then %_dup: append(%_dup, [%_n]) 
+      else %_tmp: append(%_tmp, [%_n])
+  ),
+  if not emptyp(%_dup) then return([castext("Der Name \\({@%_dup[1]@}\\) tritt mehrfach auf."), false]),
+  ["", true]
+);
+
 ```
 
 ### Activation/Deactivation 
