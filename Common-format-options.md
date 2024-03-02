@@ -20,7 +20,7 @@ Declare units:
  
     stack_unit_si_declare(true);
 
-If you just display the variable, then it can happen, that a numerical value of 1 is cancelled, i.e. you get $\mathrm{m}$ instead of $L=1\,\mathrm{m}$.
+If you just display the variable, then it can happen, that a numerical value of 1 is cancelled, i.e. you get $\mathrm{m}$ instead of $L=1\\,\mathrm{m}$.
 
 If `L` is defined as `L: 1*m`, then display the value using
 
