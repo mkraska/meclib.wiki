@@ -65,4 +65,9 @@ fb_angle(%_o, %_n, %_i):= block([%_o1,%_o2],
 );
 ```
 
+### Display in the function if angle is not correct
+
+```
+ \\({@dispdp(angle(R, o[i])*180/pi,2)@}\\)° 
+```
 
