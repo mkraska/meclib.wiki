@@ -10,6 +10,7 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[direction()]] Identify the direction of objects, e.g. for parallelity check
 - [[moment_of_force()]] Moment of a [["force"]] object about a given point
 - [[parallelp()]] Check if two directional objects are parallel
+- [[fb_reactions()]] Check the number of reaction forces and reaction moments.
 
 
 - [[Feedback for "fix1"]]
