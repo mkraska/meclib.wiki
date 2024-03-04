@@ -1,3 +1,31 @@
+### `[txt, OK]: fb_system(names, sys, emv, hint)`
+
+- `names` list from the `names` input field
+- `sys` list of indices of elements which belong to the system (to be active)
+- `env` list of indices of elements which belong to the environment and have to be deactivated and replaced by reactions
+- `hint' text, problem-specific hint if the system boundaries aren't correct.
+
+### Templates
+
+Question text
+
+    [[feedback:System]]
+
+Feedback variables
+
+    obj: stackjson_parse(objects);
+    [txt, OK]: fb_reactions(obj, 3, 1);
+
+Feedback:
+
+|Field|Value|
+|---|---|
+| sans | OK |
+| tans | true |
+| feedback true | {@txt@}
+| feedback false| {@txt@}
+
+
 ### Activation/Deactivation 
 
 `names[n]="show"` is true if element with index n is activated and false if not.
