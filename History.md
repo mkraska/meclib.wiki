@@ -1,3 +1,11 @@
+2024 03 04 
+- Add [[MatchByParallel()]]
+- Add [[fb_system()]]
+
+2024 03 02
+- Fix snap behaviour of [["force"]]
+- Add [[fb_reactions()]]
+
 2024 02 23
 - Fix label offset for [["rope"]]
 
