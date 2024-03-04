@@ -4,6 +4,8 @@
 - `f` expected number of force reactions
 - `m` expected number of moment reactions
 
+This is a function for [[Feedback for Free Body Diagrams]].
+
 ### Templates
 
 Question text
