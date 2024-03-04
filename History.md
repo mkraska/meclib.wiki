@@ -1,6 +1,7 @@
 2024 03 04 
 - Add [[MatchByParallel()]]
 - Add [[fb_system()]]
+- Fix `fb_fix1()`
 
 2024 03 02
 - Fix snap behaviour of [["force"]]
