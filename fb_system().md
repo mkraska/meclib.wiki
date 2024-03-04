@@ -3,7 +3,7 @@
 - `names` list from the `names` input field
 - `sys` list of indices of elements which belong to the system (to be active)
 - `env` list of indices of elements which belong to the environment and have to be deactivated and replaced by reactions
-- `hint' text, problem-specific hint if the system boundaries aren't correct.
+- `hint` text, problem-specific hint if the system boundaries aren't correct.
 
 ### Templates
 
