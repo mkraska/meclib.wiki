@@ -60,7 +60,7 @@ Copy this text to the question variables (remove the div if you don't want a flo
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
-    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
+    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/imeclib.js" /]]
     [[/jsxgraph]]</div>
 
 
@@ -78,7 +78,7 @@ Add the following lines to the question text:
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
-    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
+    [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/imeclib.js" /]]
     [[/jsxgraph]]</div>
 
 ### Input fields (for interactive mode)
