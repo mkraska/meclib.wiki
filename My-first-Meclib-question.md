@@ -57,6 +57,21 @@ The question must be filled with minimum contents to be saveable.
 - Open **Potential response tree: Ha** 
   - In **Node 1** enter **SAns** `S_Ha` and **TAns** `Ha`
     ![image](https://github.com/mkraska/meclib/assets/12987918/4054e8b7-99b3-4fb2-859f-406b55babc22)
+- Press **Save changes and continue editing**. The **Preview** button should appear.
+- Press **Preview**
+
+In the preview window:
+- Set **Preview options> How questions behave** to "Adaptive mode"
+- Press **Start again with these options**
+- Press **Fill in correct responses** 
+- Press **Check**
+
+
+![image](https://github.com/mkraska/meclib/assets/12987918/76e52498-6546-482e-b8f2-6d5555d59d5b)
+
+Now we have a minimum question which is the starting point to make it more useful.
+
+
 
 
 
