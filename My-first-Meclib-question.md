@@ -71,9 +71,41 @@ In the preview window:
 
 Now we have a minimum question which is the starting point to make it more useful.
 
+### Adding solution and instruction
 
+- **Question variables**: Add a line:<br>
+  `Ha: sqrt(a^2+b^2);`
+- **Question text**: Add the following text:
+   ```
+   <p>Give the general formula for the length of the hypotenuse \(c\) 
+   of a right-angled triangle with sides \(a\) and \(b\).</p>
+   ```
+- Press **Save changes and continue editing**
+- Press **Preview**
+In the preview window:
+- Press **Fill in correct responses** 
+- Press **Check**
 
+![image](https://github.com/mkraska/meclib/assets/12987918/24a7047e-ab12-425b-be31-aceb84974efa)
 
+### Compact Validation and Feedback
+
+Now we want to have validation (direct input processing) and feedback to be more compact. This is useful in multipart questions.
+
+**Input: S_Ha**
+- Insert stars: "Insert stars for spaces only* (this allows input of `a b` instead of `a*b`, a conveniency feature for the students)
+- Show the validation: "Yes, compact"
+**Potential response tree: Ha**
+- PRT feedback style: "Compact"
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/b4d130ab-777f-4db3-a72f-0e1abaf3361f)
+
+Up to here there is nothing specific to Meclib. This changes now.
+
+[[Meclib tutorial: Add an image]]
 
 
 
