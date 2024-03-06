@@ -95,4 +95,8 @@ dist: sqrt(vec[1]^2+vec[2]^2);
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/483dd43c-0d65-4c63-94d1-68a02c7d82cc)
 
+Note that we did not define the model answer for `objects` yet. Therefore, pressing **Fill in the correct responses** will fail. We are going to add this now.
+
 Back to [[My first Meclib question]]
+
+
