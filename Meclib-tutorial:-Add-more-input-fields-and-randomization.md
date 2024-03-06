@@ -114,6 +114,7 @@ This is mitigated by adding `a` and `b` to the allowed words. This is not very s
 **Input S_Ha**
 - Allowed words: `a,b`
 
+**Preview**
 - Press **Save changes and continue editing**
 - Press **Preview**
 - Press **Fill in correct responses**
@@ -121,7 +122,7 @@ This is mitigated by adding `a` and `b` to the allowed words. This is not very s
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/664a962c-8450-4e97-a27c-1e05ae35ded3)
 
-
+Note that there is still a glitch: the symbol $L$ in the validiation isn't italic, because it is interpreted as the unit Liter.
 
 Back to [[My first Meclib question]]
 
