@@ -63,6 +63,10 @@ The exact length of c is added as an algebraic input.
 
 - Press **Save changes and continue editing**
 - Press **Preview**
+- Press **Fill in correct responses**
+- Press **Check**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/64b5cc27-93a8-437c-b86a-5a502fc02394)
 
 
 
