@@ -13,3 +13,30 @@ We want to create random triangles.
 Randomized questions need a question note. It must be unique for each variant of the question but it may contain added information.
 
 - Add `{@'a=aa@},{@'b=bb@}` to the Question note field.
+
+**Preview**
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/c4658422-acd3-4e46-8f79-361380e2e3cc)
+
+
+## Add Input for Exact Length of c
+
+The exact length of c is added as an algebraic input.
+
+**Question variables**
+
+- Add this `H: sqrt(aa^2+bb^2)*L; Hnum: float(sqrt(aa^2+bb^2));` below the random variable definition. This defines the reference solution for exact algebraic and approximate numeric input.
+
+**Question text**
+- Add the following lines to the question text (at the end)
+
+```
+<p>What is the exact length of the hypotenuse \(c\) if the grid width is \(L\)?</p>
+<p>[[input:S_H]] [[validation:S_H]] [[feedback:H]]</p>
+```
+
+
+ 
