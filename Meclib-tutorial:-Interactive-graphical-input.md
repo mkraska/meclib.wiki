@@ -97,6 +97,21 @@ dist: sqrt(vec[1]^2+vec[2]^2);
 
 Note that we did not define the model answer for `objects` yet. Therefore, pressing **Fill in the correct responses** will fail. We are going to add this now.
 
+## Model Answer for Graphical Input
+
+The model answer is just the same as the `init` variable, just with the crosshair at the correct position.
+
+**Question variables**
+- Add the definition of `tans` by copying the list of objects, replacing the coordinate entry in the crosshair definition list and convert to string format.
+```
+tansdata: initdata;
+tansdata[ic][3]: CG;
+tans: stackjson_stringify(tansdata);
+```
+
+![image](https://github.com/mkraska/meclib/assets/12987918/9b24d390-c627-41f9-9b7e-0770afcd2803)
+
+
 Back to [[My first Meclib question]]
 
 
