@@ -1,3 +1,5 @@
+Back to [[My first Meclib question]]
+
 ## Add Randomization
 
 We want to create random triangles.
@@ -37,6 +39,35 @@ The exact length of c is added as an algebraic input.
 <p>What is the exact length of the hypotenuse \(c\) if the grid width is \(L\)?</p>
 <p>[[input:S_H]] [[validation:S_H]] [[feedback:H]]</p>
 ```
+- Press **Verify the question text and update the form**
+
+**Input S_H** Make some adjustments:
+- Model answer: `H`
+- Insert stars: Insert stars for spaces only
+- Syntax hint: `expression`
+- Hint attribute: Placeholder
+- Show the validation: Yes, compact
+
+**Input S_Ha** Make some adjustments (could have been done earlier):
+- Syntax hint: `expression`
+- Hint attribute: Placeholder
+
+**Potential response tree H**
+- PRT feedback style: Compact
+- Node 1
+  - Answer test: AlgEquiv (default)
+  - SAns: `S_H`
+  - TAns: `H`
+
+**Preview**
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+
+
+
+
+Back to [[My first Meclib question]]
 
 
  
