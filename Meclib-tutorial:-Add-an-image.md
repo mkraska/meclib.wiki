@@ -69,6 +69,8 @@ init: stackjson_stringify(initdata);
 ```
 It is essential that the lists in `initdata` are separated by commas and that there is no comma after the last element. This frequently causes error messages when copy-pasting lines.
 
+We use the variable names `aa` and `bb` instead of single characters because we want to keep them undefined for the algebraic input of the hypotenuse. 
+
 - Press **Save changes and continue editing**
 - Press **Preview**
 
