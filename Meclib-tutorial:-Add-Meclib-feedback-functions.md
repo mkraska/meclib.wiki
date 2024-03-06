@@ -57,4 +57,6 @@ This is an example of the feedback that the function [[fb_unit]] can provide.
 
 Note that we see interference of the unit definitions with the formatting of algebraic expressions. $A$ and $L$ should be italic.
 
+Nonetheless this type of feedback handles some very basic errors in wrong usage of variables. There may be cases where the feedback would give away too much of the solution. Usually it does not harm to add the feedback functions shown here to every algebraic or numeric input.
+
 Back to [[My first Meclib question]]
