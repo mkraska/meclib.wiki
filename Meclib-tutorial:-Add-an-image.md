@@ -38,6 +38,7 @@ const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0],
 <p>[[input:S_Ha]] [[validation:S_Ha]] [[feedback:Ha]]</p>```
 - Press **Save changes and continue editing**
 - Press **Preview**
+```
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/b6b845df-14bf-47cd-af2d-ca8314ae35d5)
 
