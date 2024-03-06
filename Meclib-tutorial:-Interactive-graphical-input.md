@@ -1,3 +1,5 @@
+Back to [[My first Meclib question]]
+
 Objective: Let the student specify the center of gravity in the sketch and give feedback on how close it is.
 
 ## Setup of Interactive Graphics
@@ -93,4 +95,4 @@ dist: sqrt(vec[1]^2+vec[2]^2);
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/483dd43c-0d65-4c63-94d1-68a02c7d82cc)
 
-
+Back to [[My first Meclib question]]
