@@ -111,4 +111,5 @@ Up to here there is nothing specific to Meclib. This changes now.
 
 [[Meclib tutorial: Add Meclib feedback functions]]
 
+[[Meclib tutorial: Interactive graphical input]]
 
