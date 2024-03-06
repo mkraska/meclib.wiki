@@ -1,3 +1,5 @@
+Back to [[My first Meclib question]]
+
 ## Add a Meclib Image
 
 **Question variables**
@@ -75,3 +77,5 @@ We use the variable names `aa` and `bb` instead of single characters because we 
 - Press **Preview**
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/707c7081-27a3-4ac2-8603-20dac6c3f5a9)
+
+Back to [[My first Meclib question]]
