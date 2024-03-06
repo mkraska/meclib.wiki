@@ -68,6 +68,58 @@ The exact length of c is added as an algebraic input.
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/64b5cc27-93a8-437c-b86a-5a502fc02394)
 
+## Add Input for the Approximate Length of c
+
+The approximate length of c is added as an numeric input.
+
+**Question text**
+- Add the following lines to the question text (at the end)
+
+```
+<p>What is the numeric value of the length of the hypotenuse if the grid width is \(1\,\rm{cm}\)?</p>
+<p>[[input:S_Hnum]] [[validation:S_Hnum]] [[feedback:Hnum]]</p>
+
+```
+- Press **Verify the question text and update the form**
+
+**Input S_Hnum** Make some adjustments:
+- Input type: Units
+- Model answer: `Hnum*cm`
+- Insert stars: Insert stars for spaces only
+- Syntax hint: `number with unit`
+- Hint attribute: Placeholder
+- Forbid floats: No
+- Show the validation: Yes, compact
+
+**Potential response tree Hnum**
+- PRT feedback style: Compact
+- Node 1
+  - Answer test: UnitsRelative
+  - SAns: `S_Hnum`
+  - TAns: `Hnum*cm`
+  - Test options: `0.05`
+
+**Preview**
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+- Press **Fill in correct responses**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/49611c3f-b881-4fac-bb82-443871630895)
+
+The Units input type triggers STACK to inject units in the namespace of the complete question. This seem to interfere with the validation of the algebraic expression. 
+
+This is mitigated by adding `a` and `b` to the allowed words. This is not very smart, as occasional usage of wrong variables would again trigger the validation error, which has no chance to be understood by the student. What do units matter in algebraic input?
+
+**Input S_Ha**
+- Allowed words: `a,b`
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+- Press **Fill in correct responses**
+- Press **Check**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/664a962c-8450-4e97-a27c-1e05ae35ded3)
 
 
 
