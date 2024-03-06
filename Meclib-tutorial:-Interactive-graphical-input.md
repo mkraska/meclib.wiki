@@ -109,6 +109,14 @@ tansdata[ic][3]: CG;
 tans: stackjson_stringify(tansdata);
 ```
 
+**Preview**
+
+- Press **Save changes and continue editing**
+- Press **Preview**
+- Press **Fill in the correct responses**
+- Press **Check**
+
+
 ![image](https://github.com/mkraska/meclib/assets/12987918/9b24d390-c627-41f9-9b7e-0770afcd2803)
 
 
