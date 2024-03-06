@@ -11,6 +11,7 @@
      + [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
      + [[Moving objects by scripts]]
 - Question authoring
+    - [[My first Meclib question]]
     - [[Links to STACK/Maxima doc]]
     - [[Editor and Browser Settings]]
     - [[Maxima Naming Restrictions]]
