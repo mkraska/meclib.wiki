@@ -86,7 +86,7 @@ In the preview window:
 
 ### Compact Validation and Feedback
 
-Now we want to have validation (direct input processing) and feedback to be more compact. This is useful in multipart questions.
+Now we want to have more compact validation (direct input processing) and feedback. This is useful in multipart questions.
 
 **Input: S_Ha**
 - Insert stars: "Insert stars for spaces only* (this allows input of `a b` instead of `a*b`, a conveniency feature for the students)
@@ -99,6 +99,6 @@ Now we want to have validation (direct input processing) and feedback to be more
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/b4d130ab-777f-4db3-a72f-0e1abaf3361f)
 
-Up to here there is nothing specific to Meclib. This changes now.
+Up to here there is nothing specific to Meclib.
 
 Back to [[My first Meclib question]]
