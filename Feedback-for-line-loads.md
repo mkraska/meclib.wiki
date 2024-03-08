@@ -46,7 +46,7 @@ Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
 - `isOK` correctness flag
 - `o` list of objects
 - `n` names field
-- `i` index of [["fix13"]] object
+- `i` index of [["q"]] object
 - `description` string with Text to identify the object for the user
 - `q1` value at startpoint
 - `q2` value at endpoint
