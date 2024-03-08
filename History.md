@@ -1,3 +1,6 @@
+2024 03 08
+- Fix of #47, detection of resultants of [["q"]]
+
 2024 03 04 
 - Add [[MatchByParallel()]]
 - Add [[fb_system()]]
