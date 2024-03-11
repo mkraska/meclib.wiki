@@ -77,6 +77,7 @@ dist: sqrt(vec[1]^2+vec[2]^2);
   - Answer test: NumAbsolute
   - SAns: `dist`
   - TAns: 0
+  - Test options: 0.05 (half of the grid snap distance, which defaults to 0.1 in grid units)
   - true feedback: Set format to HTML. Add text: `The distance to the actual CG is {@dispdp(dist,2)@} grid units.`
   - false feedback: Set format to HTML. Add text: `The distance to the actual CG is {@dispdp(dist,2)@} grid units. Must be smaller than 0.05.`
 
