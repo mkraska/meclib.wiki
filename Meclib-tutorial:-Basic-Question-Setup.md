@@ -48,7 +48,9 @@ The question must be filled with minimum contents to be saveable.
 - Press **"Verify the question text and update the form"**. This creates setting fields for input and feedback
 - Open **Input: ans1** and confirm removal (Generic names for input and feedback are hard to track in more complex questions).
 - Open **Input: S_Ha**
-  - Model answer: Ha
+  - Model answer: `Ha`
+  - Syntax hint: `expression` (optional, can be done later)
+  - Hint attribute: Placeholder (optional, can be done later)
 - Open **Potential response tree: prt1** and confirm removal
 - Open **Potential response tree: Ha** 
   - In **Node 1** enter **SAns** `S_Ha` and **TAns** `Ha`
