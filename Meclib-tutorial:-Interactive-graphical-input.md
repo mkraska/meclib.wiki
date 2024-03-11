@@ -110,6 +110,33 @@ tansdata[ic][3]: CG;
 tans: stackjson_stringify(tansdata);
 ```
 
+Here we show the complete contents of the question variables:
+
+```
+Ha: sqrt(a^2+b^2);
+
+[aa,bb]: rand([ [1,4], [1,3], [2,4], [2,3], [2,2], [3,3], [3,2], [3,1], [4,2], [4,1] ]); 
+H: sqrt(aa^2+bb^2)*L; Hnum: float(sqrt(aa^2+bb^2));
+pB: [0,0]; pC: [aa,0]; pA: [aa,bb];
+initdata: [
+  [ "grid", "","", -1,aa+1,-1,bb+1, 40 ],
+  [ "crosshair", "", [0, bb], [0,0], [1,1], [2,2] ],
+  [ "polygon", "", pA, pB, pC ],
+  [ "label", "\\(a\\)", (pB+pC)/2 +[ 0,-0.4] ],
+  [ "label", "\\(b\\)", (pA+pC)/2 +[0.2,0] ],
+  [ "label", "\\(c\\)", (pA+pB)/2 +[-0.4,0.4] ]
+];
+init: stackjson_stringify(initdata);
+ic: 2;
+CG: [2/3*aa, 1/3*bb];
+
+tansdata: initdata;
+tansdata[ic][3]: CG;
+tans: stackjson_stringify(tansdata);
+
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
+```
+
 **Preview**
 
 - Press **Save changes and continue editing**
