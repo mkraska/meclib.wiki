@@ -78,4 +78,34 @@ We use the variable names `aa` and `bb` instead of single characters because we 
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/707c7081-27a3-4ac2-8603-20dac6c3f5a9)
 
+## Add the Edge Labels
+
+Now we want to label the edges. This is done using the [["label"]] object.
+
+- Goto the Wiki, find the [[List of Objects]] page and navigate to the [["label"]] page.   
+- You see that labels can be specified using a `[ "label", "name", [x, y] ]` entry in the list of objects. For parametric randomized questions , it is good practice to place the label at some geometry point plus a manually adjusted correction. 
+- In our case we use the edge midpoints and add some correction which is found by try and error.
+- Note that the label text must be bracketed in `\\(` and `\\)` to put it to math mode. This is normally not needed in names of objects. Yet the label object is also used for ordinary text, where math mode would not be appropriate.
+- When adding the `"label"` lines as shown below, take care that all lines except the last one are followed by a comma. Missing that rule is a frequent source of unspecific error messages.
+
+**Question variables**
+```
+Ha: sqrt(a^2+b^2);
+
+aa:4; bb: 3;
+pB: [0,0]; pC: [aa,0]; pA: [aa,bb];
+initdata: [
+  [ "grid", "","", -1,aa+1,-1,bb+1, 40 ],
+  [ "polygon", "", pA, pB, pC ]
+  [ "label", "\\(a\\)", (pB+pC)/2 +[ 0,-0.4] ],
+  [ "label", "\\(b\\)", (pA+pC)/2 +[0.2,0] ],
+  [ "label", "\\(c\\)", (pA+pB)/2 +[-0.4,0.4] ]
+];
+init: stackjson_stringify(initdata);
+```
+- Press **Save changes and continue editing**
+- Press **Preview**
+
+![image](https://github.com/mkraska/meclib/assets/12987918/a04cbaa6-05c4-458e-9af7-c076cd06f2ca)
+
 Back to [[My first Meclib question]]
