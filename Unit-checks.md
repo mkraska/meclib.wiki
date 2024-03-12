@@ -12,4 +12,10 @@ They compare the calculated feedback texts with reference texts. This can be don
 
 To compare castext() expressions, STACK 4.4.2 is required. 
 
+### Using `s_assert()`
+
+See [Stack documentation](https://docs.stack-assessment.org/en/Authoring/Testing/#testing-values-of-variables)
+
+
+
 
