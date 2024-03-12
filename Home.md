@@ -36,6 +36,7 @@
     - [[Unit checks]]
     - [[Layers of objects]]
     - [[Multilingual questions]]
+    - [[STACK integration]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
 
