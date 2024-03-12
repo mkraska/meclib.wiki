@@ -16,6 +16,10 @@ To compare castext() expressions, STACK 4.4.2 is required.
 
 See [Stack documentation](https://docs.stack-assessment.org/en/Authoring/Testing/#testing-values-of-variables)
 
+### CI in STACK
+
+
+
 
 
 
