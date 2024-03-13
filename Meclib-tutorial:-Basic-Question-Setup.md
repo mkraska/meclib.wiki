@@ -1,6 +1,6 @@
 Back to [[My first Meclib question]]
 
-### Editor Settings
+## Editor Settings
 
 - In your Moodle profile, select „Preferences“ 
 - Select „Editor preferences“ 
@@ -11,7 +11,7 @@ Back to [[My first Meclib question]]
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/80942004-d6eb-44db-a9d6-63cf43539857)
 
-### Create a quiz
+## Create a quiz
 
 - Enter a moodle course where you are trainer with editing rights. 
 - Turn editing on 
@@ -22,7 +22,7 @@ Back to [[My first Meclib question]]
 
 This creates a quiz with no question.
 
-### Create a question template
+## Create a question template
 
 In the quiz administration page, go to the "Questions" tab.
 - Press "Add" 
@@ -30,7 +30,7 @@ In the quiz administration page, go to the "Questions" tab.
 - In the Dialog select "STACK"
 - Press "Add" to create an empty unsaved question
 
-### Create minimum question context
+## Create minimum question context
 
 The question must be filled with minimum contents to be saveable.
 
@@ -69,7 +69,7 @@ In the preview window:
 
 Now we have a minimum question which is the starting point to make it more useful.
 
-### Adding solution and instruction
+## Adding solution and instruction
 
 - **Question variables**: Add a line:<br>
   `Ha: sqrt(a^2+b^2);`
@@ -86,7 +86,7 @@ In the preview window:
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/24a7047e-ab12-425b-be31-aceb84974efa)
 
-### Compact Validation and Feedback
+## Compact Validation and Feedback
 
 Now we want to have more compact validation (direct input processing) and feedback. This is useful in multipart questions.
 
