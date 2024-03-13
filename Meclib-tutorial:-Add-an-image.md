@@ -96,7 +96,7 @@ aa:4; bb: 3;
 pB: [0,0]; pC: [aa,0]; pA: [aa,bb];
 initdata: [
   [ "grid", "","", -1,aa+1,-1,bb+1, 40 ],
-  [ "polygon", "", pA, pB, pC ]
+  [ "polygon", "", pA, pB, pC ],
   [ "label", "\\(a\\)", (pB+pC)/2 +[ 0,-0.4] ],
   [ "label", "\\(b\\)", (pA+pC)/2 +[0.2,0] ],
   [ "label", "\\(c\\)", (pA+pB)/2 +[-0.4,0.4] ]
