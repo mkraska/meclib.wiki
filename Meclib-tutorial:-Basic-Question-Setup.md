@@ -67,7 +67,7 @@ In the preview window:
 
 ![image](https://github.com/mkraska/meclib/assets/12987918/76e52498-6546-482e-b8f2-6d5555d59d5b)
 
-Now we have a minimum question which is the starting point to make it more useful.
+Now we have a minimum question which is the starting point to make it more useful. This is save point P1.
 
 ## Adding solution and instruction
 
