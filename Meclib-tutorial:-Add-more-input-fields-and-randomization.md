@@ -109,10 +109,15 @@ The approximate length of c is added as an numeric input.
 
 The Units input type triggers STACK to inject units in the namespace of the complete question. This seem to interfere with the validation of the algebraic expression. 
 
-This is mitigated by adding `a` and `b` to the allowed words. This is not very smart, as occasional usage of wrong variables would again trigger the validation error, which has no chance to be understood by the student. What do units matter in algebraic input?
+This is mitigated by adding the extra option `nounits` to the algebraic input field. This still doesn't avoid unit formatting (roman instead of italic)  of symbols which coincide with unit names but avoids the validation error message.
 
 **Input S_Ha**
-- Allowed words: `a,b`
+- Extra options: `nounits`
+
+To be safe we do the same in the other algebraic input:
+
+**Input S_Ha**
+- Extra options: `nounits`
 
 **Preview**
 - Press **Save changes and continue editing**
