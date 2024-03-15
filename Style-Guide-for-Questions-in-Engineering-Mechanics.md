@@ -20,15 +20,15 @@ This creates the fields **Input: S_FA** and **PRT: FA**
 - Model answer: `FA` (can be guessed from the name of the PRT)
 - Insert stars: Insert stars for spaces only
 - Syntax hint: 
- - expression (Ausdruck) for algebraic expressions
- - number (Zahl) for numerical values
- - number with unit (Zahl mit Einheit) for numerical values with unit
+  - expression (Ausdruck) for algebraic expressions
+  - number (Zahl) for numerical values
+  - number with unit (Zahl mit Einheit) for numerical values with unit
 - Hint attribute: Placeholder
 - Show the validation: Yes, compact
 
 **PRT: FA**
 - PRT Feedback style: compact
 - PRT node:
- - SAns: `S_FA` (can be guessed from the name of the PRT)
- - TAns: `FA` (can be guessed from the name of the PRT)
+  - SAns: `S_FA` (can be guessed from the name of the PRT)
+  - TAns: `FA` (can be guessed from the name of the PRT)
 
