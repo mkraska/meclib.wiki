@@ -12,6 +12,7 @@
      + [[Moving objects by scripts]]
 - Question authoring
     - [[My first Meclib question]]
+    - [[Style Guide for Questions in Engineering Mechanics]]
     - [[Links to STACK/Maxima doc]]
     - [[Editor and Browser Settings]]
     - [[Maxima Naming Restrictions]]
