@@ -34,8 +34,7 @@ Checks done by the `fb_fix1_name()`:
 
 
 
-
-### Typical PRT
+### Two-node PRT
 
 **Feedback variables:**
 
