@@ -14,8 +14,10 @@
 - Force and moment balance (equations of equillibrium)
   - Expression for resultant forces and moments match the free body diagram
   - Reference point for moment balance appropriately selected (such that two reactions go through that point)
-- Solution for the unknown reactions
-  - Are the balances satisfied?
+- Solution for the unknown reactions, given as list of equations
+  - Are the balances satisfied? Apply `ev(balance, solution)`
+  - No tricky additional equations (solution might contain all zero reactions and setting the external load to zero).
+  - No spurious equations for other variables not being part of the problem (use fb_vars()).
 
 The input scaffold of the question should not give away too much of the solution.
 - Name and number of the reactions
