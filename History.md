@@ -1,3 +1,6 @@
+2024 04 02
+- Fix serialization of [["circle"]] (method `data()`)
+
 2024 03 08
 - Fix of #47, detection of resultants of [["q"]]
 - Fix tick label digits in [["grid"]]
