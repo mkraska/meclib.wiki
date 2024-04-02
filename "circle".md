@@ -11,9 +11,11 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
 - `radius` radius
 - `angle` (optional, default: `0` ) angular position of the radial dimension glyph (arrow with label). If negative, the arrow is inside the circle, otherwise it is outside.
 - `state` (optionl, default: `"locked"`) state, can be set to 
-  - `"locked"` immutable by mouse actions
   - `"show"` initally activated, can be deactivated by doubleclick
   - `"hide"` initally deactivated, can be activated by doubleclick
+  - `"HIDE"` locked in deactivated state
+  - `"SHOW"` locked in activated state
+
 
 ![image](https://user-images.githubusercontent.com/12987918/180446108-4db7108b-58b8-4deb-a8b9-2d66d88a0f91.png)
 
