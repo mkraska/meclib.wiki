@@ -1,3 +1,7 @@
+2024 09 24
+- Takeover of dynamic objects
+- Fix default of drawZero option for grid 
+
 2024 04 02
 - Fix serialization of [["circle"]] (method `data()`)
 
