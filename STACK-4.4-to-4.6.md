@@ -24,3 +24,11 @@ In the case of availability of a "forgiving" separator handling scheme I would s
 
 Yet, it remains to make the JSXGraph display consistent with the setting (axes labels, info box with coordinate values). But that is not a STACK issue.
 
+### Axes and Grid
+
+The reversed axes example does not work any more.
+
+[
+    [ "grid", "x","y", 2,-3,-1,2, 40 ],
+    [ "fix12", "A", [1,1], 0]
+]
