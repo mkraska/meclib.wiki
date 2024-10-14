@@ -1,3 +1,6 @@
+2024 10 14
+- Adjust color and layer of axes defined by [["grid"]]
+
 2024 09 24
 - Takeover of dynamic objects
 - Fix default of drawZero option for grid 
