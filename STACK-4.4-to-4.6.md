@@ -28,7 +28,9 @@ Yet, it remains to make the JSXGraph display consistent with the setting (axes l
 
 The reversed axes example does not work any more.
 
-[
-    [ "grid", "x","y", 2,-3,-1,2, 40 ],
-    [ "fix12", "A", [1,1], 0]
-]
+`[`
+    `[ "grid", "x","y", 2,-3,-1,2, 40 ],`
+    `[ "fix12", "A", [1,1], 0]`
+`]`
+
+The axes are behind the grid. Fix layer organization.
