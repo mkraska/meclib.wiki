@@ -36,3 +36,9 @@
 </details>
 [[/lang]]
 ```
+
+# Localization of decimal separator
+
+STACK questions have an option "Decimal separator", which can be "." or ",". This value is reflected in the variable `stackfltsep`
+
+JSXGraph can be localized accordingly. 
