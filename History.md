@@ -1,3 +1,6 @@
+2024 11 16
+- Re-implementation of [[ "rope" ]] (only in meclib.js, not in imeclib.js)
+
 2024 10 24
 - Fix [[ "polygon" ]] (only in meclib.js, not in imeclib.js)
 
