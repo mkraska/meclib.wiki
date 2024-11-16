@@ -36,5 +36,7 @@ Represents ropes running between disks.
   - `l.point1` (point) start point 
   - `l.point2` (point) end point 
   - `l.L()` (number) length 
+- `p1` center of first circle
+- `p2` center of second circle
 
 
