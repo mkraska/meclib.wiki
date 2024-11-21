@@ -14,7 +14,7 @@ Back to [[Feedback for Free Body Diagrams]]
       - Correct direction
   - No spurious forces or moments (students might create a force outside the system and forgot to delete). Use [[fb_reactions()]] to check if the number of forces and moments is correct.
 - Force and moment balance (equations of equillibrium)
-  - Expression for resultant forces and moments match the free body diagram
+  - Expression for resultant forces and moments match the free body diagram, see [[Feedback for balance equations]]
   - Reference point for moment balance appropriately selected (such that two reactions go through that point)
 - Solution for the unknown reactions, given as list of equations
   - Are the balances satisfied? Apply `ev(balance, solution)`
