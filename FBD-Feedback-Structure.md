@@ -8,7 +8,7 @@ Back to [[Feedback for Free Body Diagrams]]
       - Value (expression as name), 
       - Direction, 
       - Location (must go through CG of the distributed load)
-  - Supports must be replaced by appropriate reactions. See the object pages for links to feedback functions.
+  - Supports must be replaced by appropriate reactions. See [[Feedback for "fix1"]], [[Feedback for "fix12"]], [[Feedback for "fix123"]], [[Feedback for "fix13"]], [[Feedback for unidirectional supports]], [[fb_bar]], [[fb_bar_name]]
       - Correct Name (based on support names, bar or rope names)
       - Correct type (moment, force) and number
       - Correct direction
@@ -25,6 +25,6 @@ The input scaffold of the question should not give away too much of the solution
 - Name and number of the reactions
   - Don't use them in the input description of their values. Use matrix input with equations `A_x=2*F`
 - Choice of reference point for moment balance
-  - Let the student indicate the reference point using cross hair
+  - Let the student indicate the reference point using [["crosshair"]]
 
  
