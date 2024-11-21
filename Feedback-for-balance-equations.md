@@ -1,3 +1,5 @@
+Back to [[Feedback for Free Body Diagrams]]
+
 This page explains how to obtain the sums of forces and moments consistent to the free body diagram.
 
 In the Feedback variables:
