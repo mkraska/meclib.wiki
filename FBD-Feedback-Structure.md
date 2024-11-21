@@ -1,8 +1,10 @@
 ## Feedback Structure 
 
+Back to [[Feedback for Free Body Diagrams]]
+
 - Free Body Diagram
   - Correct isolation of the system? All elements inside the system must be activated (visible), all adjacent elements of the environment must be deactivated (hidden, grey). Use [[fb_system()]] to check.
-  - Distributed loads ([["q"]]) must be deactivated and replaced by one or two resultants. Use [["fb_q"]] for check and feedback.
+  - Distributed loads ([["q"]]) must be deactivated and replaced by one or two resultants. Use [[Feedback for Line Loads]] for check and feedback.
       - Value (expression as name), 
       - Direction, 
       - Location (must go through CG of the distributed load)
