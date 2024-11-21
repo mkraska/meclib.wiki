@@ -1,4 +1,4 @@
-### `[txt, OK]: fb_system(names, sys, emv, hint)`
+### `[txt, OK]: fb_system(names, sys, env, hint)`
 
 - `names` list from the `names` input field
 - `sys` list of indices of elements which belong to the system (to be active)
@@ -7,6 +7,11 @@
 
 ### Templates
 
+Question variables: Define the lists
+
+    i_sys: [....];
+    i_env: [....];
+
 Question text
 
     [[feedback:System]]
@@ -14,7 +19,7 @@ Question text
 Feedback variables
 
     obj: stackjson_parse(objects);
-    [txt, OK]: fb_reactions(obj, 3, 1);
+    [txt, OK]: fb_system(names, i_sys, i_env, "");
 
 Feedback:
 
