@@ -1,16 +1,16 @@
 ## Feedback Structure 
 
 - Free Body Diagram
-  - Correct isolation of the system? All elements inside the system must be activated (visible), all adjacent elements of the environment must be deactivated (hidden, grey).
-  - Distributed loads ([["q"]]) must be deactivated and replaced by one or two resultants
+  - Correct isolation of the system? All elements inside the system must be activated (visible), all adjacent elements of the environment must be deactivated (hidden, grey). Use [[fb_system()]] to check.
+  - Distributed loads ([["q"]]) must be deactivated and replaced by one or two resultants. Use [["fb_q"]] for check and feedback.
       - Value (expression as name), 
       - Direction, 
       - Location (must go through CG of the distributed load)
-  - Supports must be replaced by appropriate reactions
+  - Supports must be replaced by appropriate reactions. See the object pages for links to feedback functions.
       - Correct Name (based on support names, bar or rope names)
       - Correct type (moment, force) and number
       - Correct direction
-  - No spurious forces or moments (students might create a force outside the system and forgot to delete)
+  - No spurious forces or moments (students might create a force outside the system and forgot to delete). Use [[fb_reactions()]] to check if the number of forces and moments is correct.
 - Force and moment balance (equations of equillibrium)
   - Expression for resultant forces and moments match the free body diagram
   - Reference point for moment balance appropriately selected (such that two reactions go through that point)
