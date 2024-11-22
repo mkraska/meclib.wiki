@@ -8,7 +8,7 @@ TBD: Let the user select the direction for summing up the forces. This could be 
 ### Question Variables
 
 Make sure that `fb_fbd.mac` is included. It contains the relevant functions 
-- [[moment_of_force]]
+- [[moment_of_force()]] `moment_of_force( [px, py], f, fname, rname)`
 
 ```
 unitvec(l):=block( [v] , v:round((l[4]-l[3])*10),v/sqrt(v[1]^2+v[2]^2));
