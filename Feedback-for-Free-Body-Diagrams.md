@@ -23,9 +23,9 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[Feedback for "fix13"]]
 - [[Feedback for unidirectional supports]], [[fb_bar]], [[fb_bar_name]]
  
-- [[Feedback for line loads]] 
+- [[Feedback for line loads]] Check value, direction and position
 
-- [[[Sums of Forces and Moments]]
+- [[Sums of Forces and Moments]] Create the references solution for feedback on the balance equations
 
 
 ### Duplicate Names
