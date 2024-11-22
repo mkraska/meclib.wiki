@@ -25,7 +25,7 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
  
 - [[Feedback for line loads]] 
 
-- [[Feedback for balance equations]]
+- [[[Sums of Forces and Moments]]
 
 
 ### Duplicate Names
