@@ -1,3 +1,6 @@
+2024 11 21
+- Fix problem with [[fb_bar]]
+
 2024 11 16
 - Re-implementation of [[ "rope" ]] (only in meclib.js, not in imeclib.js)
 
