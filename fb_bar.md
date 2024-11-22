@@ -1,5 +1,3 @@
-To be implemented
-
 ### `[txt, isOK]: fb_bar(o, n, i, flags)`
 
 - `txt` feedback text
