@@ -1,8 +1,14 @@
 Extraction of sums of forces and moments from MecLib images. 
 
+Currently the sum of forces in x and y direction and the sum of moments about a given reference point are handled.
+The reference point can be input by the [["crosshair"]] object or given in the task description.
+
+TBD: Let the user select the direction for summing up the forces. This could be done by two interactive [["disp"]] objects, possibly with a helper point perpendicular to the direction, much like the [["line"]] object used in constructing centers of rotation.
+
 ### Question Variables
 
-Unit vector from a `force` object
+Make sure that `fb_fbd.mac` is included. It contains the relevant functions 
+- [[moment_of_force]]
 
 ```
 unitvec(l):=block( [v] , v:round((l[4]-l[3])*10),v/sqrt(v[1]^2+v[2]^2));
@@ -27,10 +33,12 @@ moment(l,p):=block( [f,r] , f:unitvec(l),r:l[3]-p, r[1]*f[2]-r[2]*f[1]);
 - `objects` Input field with object list
 - `names` Input field with object names
 
+Example with a preset reference point (you have to ask the students to use that point for the moment balance.
+
 ```
 rp:[0,0];
 lu:a;
-data: stackjson_parse(objects);
+obj: stackjson_parse(objects);
 f:[0,0];
 for i:1 thru length(data)  do ( if (data[i][1]="force") then f: f+names[i]*unitvec(data[i])); 
 m:0;
