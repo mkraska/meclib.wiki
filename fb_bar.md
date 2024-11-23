@@ -33,9 +33,13 @@ Checks done by the `fb_bar()`:
 ```
 obj: stackjson_parse(objects);
 [text, isOK]: fb_bar(obj, names, i1, "T");
+[ntext,nOK]: fb_bar_name(obj, names, i1);
 
 ```
 **PRT node** 
 
+Node 1:
 Algebraic test for `isOK = true` and feedback of `{@text@}` for both branches.
+Node 2:
+Algebraic test for `nOK = true` and feedback of `{@ntext@}` for both branches.
 
