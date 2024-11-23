@@ -8,7 +8,10 @@ Back to [[Feedback for Free Body Diagrams]]
       - Value (expression as name), 
       - Direction, 
       - Location (must go through CG of the distributed load)
-  - Supports must be replaced by appropriate reactions. See [[Feedback for "fix1"]], [[Feedback for "fix12"]], [[Feedback for "fix123"]], [[Feedback for "fix13"]], [[Feedback for unidirectional supports]], [[fb_bar]], [[fb_bar_name]]
+  - Supports must be replaced by appropriate reactions. Available feedback functions:
+    - [[Feedback for "fix1"]], [[Feedback for "fix12"]], [[Feedback for "fix123"]], [[Feedback for "fix13"]], 
+    - [[Feedback for unidirectional supports]], generic feedback for [["bar"]], [["dashpot"]], [["springt"]], [["springc"]], [["fix1"]], [["rope"]]), 
+    - [[fb_bar]], [[fb_bar_name]] more specific feedback for bars
       - Correct Name (based on support names, bar or rope names)
       - Correct type (moment, force) and number
       - Correct direction
