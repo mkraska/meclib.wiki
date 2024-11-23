@@ -15,10 +15,6 @@
 - `n` names field
 - `i` index of [["fix13"]] object
 
-Requires: [[fb_force_hvxy]], function for detailled feedback on force names.
-
-
-
 These functions provide [[Feedback for Free Body Diagrams]].
 
 [Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_fbd.mac)
