@@ -26,3 +26,4 @@ https://jsxgraph.uni-bayreuth.de/wiki/index.php/Working_with_layers
 - fix12.t fill:7 borders 8
 - line 8
 - rope defaultMecLayer
+- crosshair: 11
