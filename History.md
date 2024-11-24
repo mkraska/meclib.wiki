@@ -1,3 +1,6 @@
+2024 11 24 
+- Add snap parameter to [["crosshair"]], adjust layer 
+
 2024 11 21
 - Fix problem with [[fb_bar]]
 
