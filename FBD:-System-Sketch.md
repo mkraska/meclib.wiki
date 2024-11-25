@@ -1,3 +1,5 @@
+[[FBD Example Question]]
+
 Let us create a system sketch like this:
 
 ![image](https://github.com/user-attachments/assets/69cd5387-8e8b-44f6-9a64-11b1c9c50bc5)
