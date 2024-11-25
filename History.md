@@ -1,3 +1,7 @@
+2024 11 25
+- `fb_reactions()` corrected
+- `sums_xyM()` created 
+
 2024 11 24 
 - Add snap parameter to [["crosshair"]], adjust layer 
 
@@ -5,10 +9,10 @@
 - Fix problem with [[fb_bar]]
 
 2024 11 16
-- Re-implementation of [[ "rope" ]] (only in meclib.js, not in imeclib.js)
+- Re-implementation of [["rope"]] (only in meclib.js, not in imeclib.js)
 
 2024 10 24
-- Fix [[ "polygon" ]] (only in meclib.js, not in imeclib.js)
+- Fix [["polygon"]] (only in meclib.js, not in imeclib.js)
 
 2024 10 14
 - Adjust color and layer of axes defined by [["grid"]]
