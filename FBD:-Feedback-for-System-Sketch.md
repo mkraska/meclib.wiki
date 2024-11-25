@@ -2,6 +2,9 @@ We create PRTs for
 - General properties of the sketch 
 - Each support
 
+![image](https://github.com/user-attachments/assets/7481b6c9-df08-459a-8925-d1a717a6a1a1)
+
+
 ### Question Variables
 
 - Create indices for the relevant objects (number of the object in the list)
@@ -37,16 +40,99 @@ Set all PRT feedback styles to "Compact". This get's us rid of texts like "Well 
 Set all node feedback texts to HTML format. This ensures yellow background of the feedback.
 
 
-### PRT `fb_A`
+### PRT `fb_A` Feedback for bar 1 at point A
 
-The [["bar"]] at support A is to be replaced by a force with index 1 in it's name because it replaces bar 1. Other names might be acceptable (e.g. A), but that would require a different name checking logic.
+The [["bar"]] at support A is to be replaced by a force with index 1 in it's name because it replaces bar 1. Other names might be acceptable (e.g. A), but that would require a different name checking logic. See [[fb_bar]] for details on the checks performed by the feedback function.
 
-#### Feedback variables 
+**Feedback variables** 
 
 ```
 obj: stackjson_parse(objects);
 [text, isOK]: fb_bar(obj, names, i_A);
 [ntext, nOK]: fb_bar_name(obj, names, i_A);
 ```
+**PRT node** 
+
+Node 1:
+- Algebraic test for `isOK = true`.
+- feedback of `{@text@}` for both branches.
+- Set "Next" to "Node 2" for both branches.
+
+Node 2:
+- Algebraic test for `nOK = true` and 
+- feedback of `{@ntext@}` for both branches.
+
+### PRT `fb_B` Feedback for the sliding support at point B
+
+
+The [["fix13"]] at support A is to be replaced by a force $B$ and a moment $M_B$. See [[Feedback for "fix13"]] for details on the checks performed by the feedback function.
+
+**Feedback variables** 
+
+```
+obj: stackjson_parse(objects);
+[text, isOK]: fb_fix13(obj, names, i_B, "Parallelführung bei B: ");
+[ntext, nOK]: fb_fix13_names(obj, names, i_B);
+```
+**PRT node** 
+
+Node 1:
+- Algebraic test for `isOK = true`.
+- feedback of `{@text@}` for both branches.
+- Set "Next" to "Node 2" for both branches.
+
+Node 2:
+- Algebraic test for `nOK = true` and 
+- feedback of `{@ntext@}` for both branches.
+
+### PRT `fb_q` Feedback for the distributed load
+
+
+The distributed load [["q"]]  is to be replaced by a force $3/2\,a\,q_0$ with correct location (through the center of gravity) and the correct direction. and a moment $M_B$. See [[Feedback for line loads]] for details on the checks performed by the feedback function.
+
+**Feedback variables** 
+
+```
+obj: stackjson_parse(objects);
+[text, isOK]: fb_q(obj, names, i_q, "Streckenlast: ", 0, q_0, a);
+```
+**PRT node** 
+
+Node 1:
+- Algebraic test for `isOK = true`.
+- feedback of `{@text@}` for both branches.
+
+### PRT `fb_A` Feedback system boundaries and number of reactions
+
+This check is used to complain about deactivated elements, which belong to the isolated system. It also complains about spurious forces or moments, which were generated in the editor but aren't sensible reactions or resultants. See [[fb_system]] and [[fb_reaction]] for details on the checks performed by the feedback function.
+
+**Feedback variables** 
+
+We rely on the variables `sys` and `env` which contain the indices of the objects that must be kept active or must be deactivated, respectively.
+We expect 2 forces and 1 moment as reactions. The resultant of the distributed load is not counted here.
+
+```
+[txt, OK]: fb_system(names, sys, env, " Der Balken gehört zum System, der Stab, das Lager und die Streckenlast gehören zur Umgebung." );
+obj: stackjson_parse(objects);
+[rtxt, rOK]: fb_reactions(obj, 2, 1);
+```
+**PRT node** 
+
+Node 1:
+- Algebraic test for `isOK = true`.
+- feedback of `{@txt@}` for both branches.
+- Set "Next" to "Node 2" for both branches.
+
+Node 2:
+- Algebraic test for `rOK = true` and 
+- feedback of `{@rtxt@}` for both branches.
+
+### Check
+
+- Save and continue editing, Preview
+- Fill in correct responses, Check.
+
+
+
 
 
