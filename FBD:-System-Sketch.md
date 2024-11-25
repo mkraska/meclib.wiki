@@ -91,4 +91,20 @@ Gegeben: Gitterweite \\(a\\), Streckenlast \\(q_0\\).
 [[/lang]]
 ```
 
+### Configure the Input fields
+
+Specify properties of the input fields: 
+- `objects` 
+  - Input type: String (Zeichenkette), 
+  - Model answer: `[]` 
+  - Students must verify: no
+  - Show validation: no
+
+- `names` 
+  - Input type: algebraic, 
+  - Model answer: []
+  - Forbid float: no
+  - Students must verify: no
+  - Show validation: no
+
 Set the **Default mark** to `0`, otherwise you can't save the question without PRTs.
