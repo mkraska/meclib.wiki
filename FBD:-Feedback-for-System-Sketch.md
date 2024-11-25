@@ -1,3 +1,7 @@
+This is part of the tutorial [[FBD Example Question]]. We assume that you already did the steps
+- [[FBD: System Sketch]]
+- [[FBD: Model Answer for System Sketch]]
+
 We create PRTs for
 - General properties of the sketch 
 - Each support
