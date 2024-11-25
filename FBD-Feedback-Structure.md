@@ -30,13 +30,7 @@ The input scaffold of the question should not give away too much of the solution
 - Choice of reference point for moment balance
   - Let the student indicate the reference point using [["crosshair"]]
 
-## How to do it:
-
-- [[FBD: System Sketch]]
-- [[FBD: Model Answer for System Sketch]]
-- [[FBD: Feedback for System Sketch]]
-- [[FBD: Equations]]
-- [[FBD: Reactions]]
+[[FBD Example Question]]
 
 
  
