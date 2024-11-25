@@ -10,8 +10,8 @@ Interactive crosshair for indicating or reading off co-ordinate values. The cros
 - `[fx, fy]` (optional, default: `[1, 1]`) x and y values of a single grid unit (scaling factors)
 - `[dpx, dpy]` (optional, default: `[1, 1]`) decimal precision of the co-ordinate display
 - `snap` (optional, default: none) snap mode. 
- - if missing: no snap to grid, just to targets
- - `"grid"` snap to grid with a snap according to dpx, dpy (1 means 0.1 grid spacing, 0 means snap to grid points)
+   - if missing: no snap to grid, just to targets
+   - `"grid"` snap to grid with a snap according to dpx, dpy (1 means 0.1 grid spacing, 0 means snap to grid points)
 
 Return value in `names`: scaled co-ordinates `[x,y]`
 
