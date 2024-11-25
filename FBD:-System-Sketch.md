@@ -2,9 +2,6 @@ Let us create a system sketch like this:
 
 ![image](https://github.com/user-attachments/assets/69cd5387-8e8b-44f6-9a64-11b1c9c50bc5)
 
-
-
-
 ### Question Variables
 
 You create the list of objects for the system sketch. You can use jsfiddle for rapid prototyping and then copy the list of objects to STACK.
@@ -95,16 +92,20 @@ Gegeben: Gitterweite \\(a\\), Streckenlast \\(q_0\\).
 
 Specify properties of the input fields: 
 - `objects` 
-  - Input type: String (Zeichenkette), 
-  - Model answer: `[]` 
-  - Students must verify: no
-  - Show validation: no
+  |Field                |Value                 |
+  |--                   |--                    |
+  |Input type           | String (Zeichenkette)|
+  |Model answer         | `[]`                 |
+  |Students must verify | no                   |
+  |Show validation      | no                   |
 
 - `names` 
-  - Input type: algebraic, 
-  - Model answer: []
-  - Forbid float: no
-  - Students must verify: no
-  - Show validation: no
+  |Field                |Value                 |
+  |--                   |--                    |
+  |Input type           | algebraic|
+  |Model answer         | `[]`                 |
+  |Forbid floats        | no                   |
+  |Students must verify | no                   |
+  |Show validation      | no                   |
 
 Set the **Default mark** to `0`, otherwise you can't save the question without PRTs.
