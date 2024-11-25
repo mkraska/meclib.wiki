@@ -20,8 +20,8 @@ initdata: [
   [ "fix13", "B", [3, 0], 180, "show"],
   [ "node", "A", [0,0] ],
   [ "q", "","q_0", [0, 0.2], [3,0.2], 0 , 1, 0, "show"],
-  [ "forceGen", "F_1", [-1, 3.5]],
-  [ "momentGen", "M_1", [1, 3.5]]
+  [ "forceGen", "F_1", [-1, 3]],
+  [ "momentGen", "M_1", [1, 3]]
 ];
 init: stackjson_stringify(initdata);
 ```
