@@ -4,7 +4,9 @@
 - `f` expected number of force reactions
 - `m` expected number of moment reactions
 
-This is a function for [[Feedback for Free Body Diagrams]].
+This is a function for [[Feedback for Free Body Diagrams]]. The function counts 
+- All [["force"]] objects, with state "active" and no space character in their name (as it would be the case for resultants of distributed loads). 
+- All [["moment"]] objects with state "active".
 
 ### Templates
 
