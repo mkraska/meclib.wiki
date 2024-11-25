@@ -1,6 +1,7 @@
 This is part of the [[FBD Example Question]] tutorial.
 
 Previous step: [[FBD: Equations from Sketch]]
+Next step: [[FBD: Reactions]]
 
 Here we want to ask the student for input of the sums of forces and moments and check these against the system sketch. The feedback assumes that the correct answer can be represented without floating point numbers, because approximate equality of algebraic expressions is still to investigate.
 
