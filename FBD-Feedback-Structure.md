@@ -32,11 +32,11 @@ The input scaffold of the question should not give away too much of the solution
 
 ## How to do it:
 
-[[FBD: System Sketch]]
-[[FBD: Model Answer for System Sketch]]
-[[FBD: Feedback for System Sketch]]
-[[FBD: Equations]]
-[[FBD: Reactions]]
+- [[FBD: System Sketch]]
+- [[FBD: Model Answer for System Sketch]]
+- [[FBD: Feedback for System Sketch]]
+- [[FBD: Equations]]
+- [[FBD: Reactions]]
 
 
  
