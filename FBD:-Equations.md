@@ -59,7 +59,7 @@ GG: sum_xyM(obj,names,names[i_P],a);
 Test for algebraic equivalence of
 - `GGx` versus `GG[1]`
 - `GGy` versus `GG[2]`
-- `GGx` versus `GG[3]`
+- `GGM` versus `GG[3]`
 
 **Node 1 false feedback**
 
