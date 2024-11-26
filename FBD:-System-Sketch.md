@@ -2,7 +2,9 @@
 
 We start with an empty new STACK question. 
 
-**Make sure to use a simple text editor, e.g. Marklar**
+- **Make sure to use a simple text editor, e.g. Marklar**
+- Set the Question text to Markdown format
+- Set the feedback text fields always to HTML format
 
 Let us create a system sketch like this:
 
