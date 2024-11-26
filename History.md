@@ -1,3 +1,6 @@
+2024 11 26
+- `cleanupName()` in `meclib.js` modified to avoid spurious spaces 
+
 2024 11 25
 - `fb_reactions()` corrected
 - `sums_xyM()` created 
