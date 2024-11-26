@@ -90,7 +90,13 @@ Gegeben: Gitterweite \\(a\\), Streckenlast \\(q_0\\).
 [[/lang]]
 ```
 
+### Specific Feedback
+
+- Remove everything here.
+
 ### Configure the Input fields
+
+- Verify the question text and update the form
 
 Specify properties of the input fields: 
 - `objects` 
