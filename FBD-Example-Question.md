@@ -1,3 +1,8 @@
+We create a question with the following features:
+- Interactive Editor for the free body diagram (FBD)
+- Input of sums of forces and moment about an interactively selected point. Check of consistency with the FBD
+- Input of support reactions. Check of consistency with force and moment balance.
+
 - [[FBD: System Sketch]]
 - [[FBD: Model Answer for System Sketch]]
 - [[FBD: Feedback for System Sketch]]
