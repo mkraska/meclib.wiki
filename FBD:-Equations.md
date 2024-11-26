@@ -61,7 +61,7 @@ Test for algebraic equivalence of
 - `GGy` versus `GG[2]`
 - `GGx` versus `GG[3]`
 
-**Node 1 true feedback**
+**Node 1 false feedback**
 
 Use these lines in the respective PRTs
 ```
