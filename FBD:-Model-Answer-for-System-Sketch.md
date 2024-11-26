@@ -1,4 +1,4 @@
-We assume that you have created the [[FBD System Sketch]] of the [[FBD Example Question]].
+We assume that you have created the [[FBD: System Sketch]] of the [[FBD Example Question]].
 
 Now we provide the model answer for the free body diagram, so that the correct sketch will be produced in the preview upon [Fill in the correct responses]
 
