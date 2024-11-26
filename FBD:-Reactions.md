@@ -74,7 +74,7 @@ Node 2:
 - When false, set score to zero
 
 Node 3:
-- NumAbsolute test for `Sy = 0` with tolerance `0.01`
+- NumAbsolute test for `SM = 0` with tolerance `0.01`
 - True feedback: `<br>\(\Sigma M_\oplus=0\) ist erfüllt.`
 - False feedback: `<br>\(\Sigma M_\oplus={@SM*q_0*a^2@}\). Die Gleichgewichtsbedingung ist nicht erfüllt.`
 - When false, set score to zero
