@@ -7,6 +7,7 @@ Now we provide the model answer for the free body diagram, so that the correct s
 ### How to Obtain the Model Answer?
 
 - Remove the `hidden` attributes from the paragraphs with the input blocks in the Question text.
+- (optional) Set the width of the input fields to 50
 - Save and continue editing, Preview
 - Edit the sketch to produce a correct FBD (there are usually multiple correct variants, differing e.g. by assumed orientation of the reactions),
 - Copy the contents of the `objects` input field (the first one).
