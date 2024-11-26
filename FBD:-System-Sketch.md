@@ -2,6 +2,8 @@
 
 We start with an empty new STACK question. 
 
+**Make sure to use a simple text editor, e.g. Marklar**
+
 Let us create a system sketch like this:
 
 ![image](https://github.com/user-attachments/assets/69cd5387-8e8b-44f6-9a64-11b1c9c50bc5)
