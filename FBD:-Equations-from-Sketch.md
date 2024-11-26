@@ -49,3 +49,10 @@ GG: sum_xyM(obj,names,names[i_P],a);
 <p>\( \displaystyle \Sigma F_y={@GG[2]@}\) </p>
 <p>\( \displaystyle \Sigma M_\oplus={@GG[3]@}\) </p>
 ```
+
+### Check
+
+- Save and continue editing, Preview
+- Fill in the correct response
+- Check
+
