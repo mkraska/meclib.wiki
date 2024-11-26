@@ -68,7 +68,12 @@ We show the random variable and the solution for the support reaction (as to rem
 **Question variables**
 ```
 obj: stackjson_parse(objects);
-[text, isOK]: fb_q(obj, names, i_q, "Streckenlast: ", q1, q2, a);
+[text, isOK]: fb_q(obj, names, i_q, "Streckenlast: ", q1*q_0, q2*q_0, a);
 ```
 
+### Check
+
+Use the "Variants and Question Test" page to verify the variants.
+
+This allows you to browse the variants easily.
 
