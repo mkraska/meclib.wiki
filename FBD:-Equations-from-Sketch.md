@@ -32,7 +32,7 @@ See [[Sums of Forces and Moments]] for details of the function `sums_xyM()`. It 
 
 The index `i_P` points to the [["crosshair"]] object. It's return value in the `names` input are the current coordinates. 
 
-Set PRT feedback style to "Formative".
+- Set PRT feedback style to "Formative".
 
 **Feedback variables**
 
