@@ -106,7 +106,7 @@ Node 1:
 - Algebraic test for `isOK = true`.
 - feedback of `{@text@}` for both branches.
 
-### PRT `fb_A` Feedback system boundaries and number of reactions
+### PRT System
 
 This check is used to complain about deactivated elements, which belong to the isolated system. It also complains about spurious forces or moments, which were generated in the editor but aren't sensible reactions or resultants. See [[fb_system()]] and [[fb_reactions()]] for details on the checks performed by the feedback function.
 
