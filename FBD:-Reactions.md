@@ -79,3 +79,11 @@ Node 3:
 - False feedback: `<br>\(\Sigma M_\oplus={@SM*q_0*a^2@}\). Die Gleichgewichtsbedingung ist nicht erfüllt.`
 - When false, set score to zero
 
+### Options
+
+- Set matrix delimiter to None
+
+### Check
+
+- Save and continue editing, Preview
+- Fill in correct responses, Check 
