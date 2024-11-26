@@ -116,7 +116,7 @@ We rely on the variables `sys` and `env` which contain the indices of the object
 We expect 2 forces and 1 moment as reactions. The resultant of the distributed load is not counted here.
 
 ```
-[txt, OK]: fb_system(names, sys, env, " Der Balken gehört zum System, der Stab, das Lager und die Streckenlast gehören zur Umgebung." );
+[txt, isOK]: fb_system(names, sys, env, " Der Balken gehört zum System, der Stab, das Lager und die Streckenlast gehören zur Umgebung." );
 obj: stackjson_parse(objects);
 [rtxt, rOK]: fb_reactions(obj, 2, 1);
 ```
