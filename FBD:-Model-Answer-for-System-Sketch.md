@@ -41,3 +41,12 @@ tansdata: [
 tans: stackjson_stringify(tansdata);
 tansnames: [0,[12],"show",[0,0],"a","show",[13,14],"A",[15],0,0,F_1,M_B,B,3/2*q_0*a]; 
 ```
+
+### Input `objects`
+
+- Set Model answer to `tans`
+
+### Check
+
+- Save and continue editing, Preview
+- Fill in correct responses
