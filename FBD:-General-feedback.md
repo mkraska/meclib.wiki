@@ -1,4 +1,12 @@
+
+Here we show the basic steps of the worked solutions. In fact, it is just a reference as to what possible correct responses could be. 
+
+![image](https://github.com/user-attachments/assets/ccaf4632-ec03-4b15-a98a-e0e6c414e9e3)
+
+
 ### Question Variables
+
+Here we add the specification of a correct free body diagram. The sketch is static, without interactive editing. Deactivated objects are locked in that state using the flag `"HIDE"` (uppercase). Forces and moments aren't flagged as `"active"` any more.
 
 ```
 /* Für die Musterlösung: */
@@ -22,6 +30,10 @@ ref: stackjson_stringify(refdata);
 
 ### General Feedback
 
+In the General feedback, we use the standard non-interactive JSXGraph text block from [[Meclib Question Setup]] and replace the reference to variable `init` by `ref` as just defined in the question variables.
+
+Further we add a display of the equillibrium conditions and the solution for the reactions.
+
 ```
 <div style="float:right">
 [[jsxgraph width='250px' height='250px' ]] 
@@ -33,7 +45,6 @@ const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0],
 // End of STACK header
 [[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
 [[/jsxgraph]]</div>
-
 
 Rechts sehen Sie einen möglichen richtigen Freischnitt.
 
@@ -54,3 +65,8 @@ Die daraus berechneten Auflagerreaktionen sind:
 
 {@TR[3]@}
 ```
+
+### Check
+
+- Save and continue editing, Preview
+- Submit and finish
