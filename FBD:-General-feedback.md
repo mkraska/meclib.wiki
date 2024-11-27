@@ -1,5 +1,6 @@
 ### Question Variables
 
+```
 /* Für die Musterlösung: */
 refdata: [
   ["grid","","",-2,5,-4,3,40],
@@ -17,3 +18,4 @@ refdata: [
   ["force", Rq,[xcg,1.6],[xcg,0.5],10]
 ];
 ref: stackjson_stringify(refdata);
+```
