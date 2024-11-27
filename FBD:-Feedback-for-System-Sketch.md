@@ -132,6 +132,7 @@ Node 1:
 Node 2:
 - Algebraic test for `rOK = true` and 
 - feedback of `<br>{@rtxt@}` for both branches.
+- Adjust scoring if false.
 
 ### Check
 
