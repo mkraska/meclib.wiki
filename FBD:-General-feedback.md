@@ -19,3 +19,38 @@ refdata: [
 ];
 ref: stackjson_stringify(refdata);
 ```
+
+### General Feedback
+
+```
+<div style="float:right">
+[[jsxgraph width='250px' height='250px' ]] 
+var mode  = "STACK";
+var stateRef;
+const initstring = {#ref#};
+const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
+  anchorX:'left', anchorY:'middle'}};
+// End of STACK header
+[[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
+[[/jsxgraph]]</div>
+
+
+Rechts sehen Sie einen möglichen richtigen Freischnitt.
+
+Die dazu gehörigen Gleichgewichtsbedingungen lauten:
+
+\\\(\Sigma F_x={@GG[1]@}=0\\\)
+
+\\\(\Sigma F_y={@GG[2]@}=0\\\)
+
+\\\(\Sigma M_\oplus=M_A={@GG[3]@}=0\\\)
+
+
+Die daraus berechneten Auflagerreaktionen sind: 
+
+{@TR[1]@}
+
+{@TR[2]@}
+
+{@TR[3]@}
+```
