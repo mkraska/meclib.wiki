@@ -4,7 +4,7 @@ bar, thick black line with hinge points (nodes) at the ends. The label is placed
 
 - `"<name>"` label text, typeset in text mode
 - `[x1, y1], [x2, y2] ` start and end point
-- `state` (optional, default: `"locked"`) can be `"hide"` or `"show"`. If locked, object can't be switched interactively.
+- `state` (optional, default: `"SHOW"`) can be `"hide"` or `"show"` or `"HIDE"` or `"SHOW"`. The uppercase versions lock the object in the given state, otherwise it can be changed interactively.
 
 ![image](https://user-images.githubusercontent.com/105876203/176689120-f3c8f04b-edd4-4672-9d2b-bc2d26ac8376.png)
 
