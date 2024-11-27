@@ -63,6 +63,12 @@ We show the random variable and the solution for the support reaction (as to rem
 {@pC@}, {@[q1,q2]@}, {@TR@}
 ```
 
+### Input names
+
+This is required for the question test in the deployment form
+
+- Add the model answer: `tansnames`
+
 ### PRT fb_q
 
 **Question variables**
