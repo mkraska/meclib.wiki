@@ -65,6 +65,7 @@ Node 1:
 Node 2:
 - Algebraic test for `nOK = true` and 
 - feedback of `{@ntext@}` for both branches.
+- Adjust scoring if false.
 
 ### PRT `fb_B` Feedback for the sliding support at point B
 
@@ -88,6 +89,7 @@ Node 1:
 Node 2:
 - Algebraic test for `nOK = true` and 
 - feedback of `{@ntext@}` for both branches.
+- Adjust scoring if false.
 
 ### PRT `fb_q` Feedback for the distributed load
 
