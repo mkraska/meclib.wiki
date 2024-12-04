@@ -1,3 +1,5 @@
+This example is the base for a 6 hr workshop.
+
 We create a question with the following features:
 - Interactive Editor for the free body diagram (FBD)
 - Input of sums of forces and moment about an interactively selected point. Check of consistency with the FBD
