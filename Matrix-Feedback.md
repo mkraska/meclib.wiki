@@ -45,3 +45,12 @@ Row vector F
     <br>\(N\): {@fb_unit(S_F[1,1], F[1,1], 0.005)@}
     <br>\(Q_y\): {@fb_unit(S_F[1,2], F[1,2], 0.005)@}
     <br>\(Q_z\): {@fb_unit(S_F[1,3], F[1,3], 0.005)@}
+
+### Using the AlgEquiv Test for numerical values
+
+Normalize teacher's and student's answer using round(). This example rounds to 3 d.p.
+
+    SA: float(round(S_A*1000)/1000);
+    TA: float(round(A*1000)/1000);
+
+Then you can use the algebraic equivalence test.
