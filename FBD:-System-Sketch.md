@@ -12,7 +12,7 @@ Let us create a system sketch like this:
 
 ### Question Variables
 
-You create the list of objects for the system sketch. You can use jsfiddle for rapid prototyping and then copy the list of objects to STACK.
+You create the list of objects for the system sketch. You can use jsfiddle for rapid prototyping and then copy the list of objects to STACK. In the side bar you find links to jsfiddle pages pre-configured with specific JSXGraph versions. Use one matching your Moodle/STACK setting.
 
 ```
 initdata: [
