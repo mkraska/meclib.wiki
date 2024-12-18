@@ -12,13 +12,15 @@ Helper function for [[Feedback for Free Body Diagrams]]
 ### Example
 
 Let's say you want to check if a force object from some interactive input has the correct direction. 
-In the question variables you define the system sketch with the movable object
+In the question variables you define the system sketch with the movable object and provide index values for later access. Don't forget to include the meclib macro file.
 
     initdata: ...
     i_o: 3;
 
     tansdata: ...
     ti_o: 3;
+
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_fbd.mac");
 
 This is what you do in the feedback variables:
 
