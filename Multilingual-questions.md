@@ -39,6 +39,14 @@
 
 # Localization of decimal separator
 
-STACK questions have an option "Decimal separator", which can be "." or ",". This value is reflected in the variable `stackfltsep`
+STACK questions have an option "Decimal separator", which can be "." or ",". This value is reflected in the variable `stackfltsep` and in attributes of input fields.
 
-JSXGraph can be localized accordingly. 
+JSXGraph can be localized accordingly, starting with Meclib 2005 02 17.
+
+Interactive sketches using the `objects` and `names` input fields take the setting from the input field attributes. If you want to use a non-default separator setting then you just need to recompile the question for use of the most recent Meclib version.
+
+Non-interactive sketches need an injection of the `stackfltsep` value. This is part of the text templates given in [[Meclib question setup]].
+If you want to enable the sync in a legacy question, then just add the following line to the STACK header in the `[[JSXGraph]]` block.
+
+    var decsep = {#stackfltsep#};
+
