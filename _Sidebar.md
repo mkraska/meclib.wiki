@@ -4,7 +4,7 @@ In order to try code snippets in jsfiddle,
 1. copy the code from the wiki page to the clipboard
 2. follow the link for the JSXGraph version you want to try
 3. Replace the code in the HTML section (contents of `<p hidden id="init">`) with the content of the clipboard
-
+- [jsfiddle with JSXGraph 1.10.1 and Meclib 2025 02 17](https://jsfiddle.net/qa3z7x4v/)
 - [jsfiddle with JSXGraph 1.9.2 and Meclib 2024 11 24](https://jsfiddle.net/ug0p6q95/3/)
 - [jsfiddle with JSXGraph 1.8.0 and Meclib 2024 11 24](https://jsfiddle.net/ug0p6q95/2/)
 - [jsfiddle with JSXGraph 1.5.0 and iMeclib 2024 04 02](https://jsfiddle.net/2fka7b0x/)
