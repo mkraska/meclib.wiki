@@ -1,3 +1,7 @@
+2025 02 17
+- Implemented [#51](https://github.com/mkraska/meclib/issues/51) (decimal separator synchronized with STACK)
+- Adjust placement of version info
+
 2024 11 26
 - `cleanupName()` in `meclib.js` modified to avoid spurious spaces 
 
