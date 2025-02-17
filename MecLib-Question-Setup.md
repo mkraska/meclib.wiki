@@ -66,15 +66,16 @@ Copy this text to the question variables (remove the div if you don't want a flo
 
 ### Question text, Non-interactive mode
 
-Modifications, if possible, aren't stored. 
+In non-interactive mode, modifications of the objects, if possible, aren't stored. 
 
 Add the following lines to the question text:
    
     <div style="float:right">
     [[jsxgraph width='250px' height='250px' ]] 
-    var mode  = "STACK";
-    var stateRef;
-    const initstring = {#init#};
+    var mode  = "STACK";  // as opposed to "jsfiddle" which is used in the test environment
+    var stateRef;         // is empty in the non-interactive case
+    const initstring = {#init#}; // injection of the list of objects
+    var decsep = {#stackfltsep#};  // injection of the decimal separator setting
     const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
       anchorX:'left', anchorY:'middle'}};
     // End of STACK header
