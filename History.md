@@ -1,3 +1,6 @@
+2025 03 02
+- Bilingual version of [[fb_vars]] with updated interactive and unit test questions
+
 2025 02 18
 - Handle missing decsep attribute if fbd_names object is available (as in ONYX)
 
