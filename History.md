@@ -1,3 +1,6 @@
+2025 03 04
+- Bilingual version of [[fb_unit]] with updated unit test question
+
 2025 03 02
 - Bilingual version of [[fb_vars]] with updated interactive and unit test questions
 
