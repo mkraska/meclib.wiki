@@ -11,6 +11,7 @@ Meclib has been updated such that the JSXGraph block respects the setting for th
 Interactive graphics obtain the decimal separator setting from the properties of the `names` input field.
 
 Non-interactive graphics get the setting by injection of `{#stackfltsep#}`. In these cases, the generic JSXGraph block has to be updated in the question.
+(see [[MecLib Question Setup]]
 
 ### Axes and Grid
 
