@@ -32,6 +32,15 @@ English version:
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
 ```
 
+### Question Text
+
+The question text must contain a `[[lang ]]` block to activate localization in the feedback functions.
+
+```
+[[lang code="de"]] [[/lang]]
+[[lang code="other"]] [[/lang]]
+```
+
 ### Feedback tree
 
     {@fb_vars(sans, tans, vars, label)@}
