@@ -30,6 +30,16 @@ English version:
 ```
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
 ```
+
+### Question Text
+
+The question text must contain a `[[lang ]]` block to activate localization in the feedback functions.
+
+```
+[[lang code="de"]] [[/lang]]
+[[lang code="other"]] [[/lang]]
+```
+
 ### PRT
 
 - Set `simp` to `false`. This enables input like `0*kg` to keep the unit factor for feedback.
