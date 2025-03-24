@@ -30,13 +30,9 @@ tans: stackjson_stringify(initdata);
 
 #### Feedback on symbolic and numeric values with and without units
 
-German version:
+German/English version:
 ```
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
-```
-English version:
-```
-stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
 ```
 
 #### Feedback on interactive free body diagrams
