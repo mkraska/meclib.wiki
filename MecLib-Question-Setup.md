@@ -70,6 +70,7 @@ In non-interactive mode, modifications of the objects, if possible, aren't store
 
 Add the following lines to the question text:
    
+    [[lang code="de"]] [[/lang]][[lang code="other"]] [[/lang]]
     <div style="float:right">
     [[jsxgraph width='250px' height='250px' ]] 
     var mode  = "STACK";  // as opposed to "jsfiddle" which is used in the test environment
