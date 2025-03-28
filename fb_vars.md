@@ -23,13 +23,8 @@ Based on this [Github issue](https://github.com/maths/moodle-qtype_stack/issues/
 
 ### Question variables
 
-German version:
 ```
 stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
-```
-English version:
-```
-stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value_EN.mac");
 ```
 
 ### Question Text
