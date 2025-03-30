@@ -1,3 +1,6 @@
+2025 03 28
+- Fix the decimal separator in the feedback provided by [[fb_unit]]
+
 2025 03 04
 - Bilingual version of [[fb_unit]] with updated unit test question
 
