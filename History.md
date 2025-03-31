@@ -1,3 +1,6 @@
+2025 03 30
+- Fix grid spacing for JSXGraph 1.10.1
+
 2025 03 28
 - Fix the decimal separator in the feedback provided by [[fb_unit]]
 
