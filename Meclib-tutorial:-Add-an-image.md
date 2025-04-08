@@ -26,15 +26,17 @@ The question text should look like this:
 <p>Give the general formula for the length of the hypotenuse \(c\) 
    of a right-angled triangle with sides \(a\) and \(b\).</p>
 
+[[lang code="de"]] [[/lang]][[lang code="other"]] [[/lang]]
 <div style="float:right">
 [[jsxgraph width='250px' height='250px' ]] 
-var mode  = "STACK";
-var stateRef;
-const initstring = {#init#};
+var mode  = "STACK";  // as opposed to "jsfiddle" which is used in the test environment
+var stateRef;         // is empty in the non-interactive case
+const initstring = {#init#}; // injection of the list of objects
+var decsep = {#stackfltsep#};  // injection of the decimal separator setting
 const centeredLabelStyle = {size:0, showInfobox:false, label:{offset:[-6,0], 
   anchorX:'left', anchorY:'middle'}};
 // End of STACK header
-[[include src="https://raw.githubusercontent.com/mkraska/meclib/main/imeclib.js" /]]
+[[include src="https://raw.githubusercontent.com/mkraska/meclib/main/meclib.js" /]]
 [[/jsxgraph]]</div>
 
 <p>[[input:S_Ha]] [[validation:S_Ha]] [[feedback:Ha]]</p>
