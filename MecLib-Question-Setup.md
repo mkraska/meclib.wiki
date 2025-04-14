@@ -99,7 +99,6 @@ Specify properties of the input fields:
 
     {@fb_vars(sans, tans, vars, label)@}
     {@fb_unit(S_, , 0.005)@}
-    {@fb_number(S_, , 0.005)@}
 
 see [[Feedback Overview]]
 
