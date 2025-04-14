@@ -94,7 +94,7 @@ Node 2:
 ### PRT `fb_q` Feedback for the distributed load
 
 
-The distributed load [["q"]]  is to be replaced by a force $3/2\,a\,q_0$ with correct location (through the center of gravity) and the correct direction. and a moment $M_B$. See [[Feedback for line loads]] for details on the checks performed by the feedback function.
+The distributed load [["q"]]  is to be replaced by a force $3/2 \\,a\\, q_0$ with correct location (through the center of gravity) and the correct direction. See [[Feedback for line loads]] for details on the checks performed by the feedback function.
 
 **Feedback variables** 
 
