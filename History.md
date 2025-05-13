@@ -1,3 +1,6 @@
+2025 05 13
+- Bilingual and separator-aware version of `fb_spline()` [[Values and Slope of Splines]]
+
 2025 03 30
 - Fix grid spacing for JSXGraph 1.10.1
 
