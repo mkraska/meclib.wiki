@@ -10,6 +10,8 @@ The test consists of checking the value and the slope at the boundaries with tol
 
 Note that standard grid snap is 0.1 times the grid spacing. So it might be necessary to round teacher's answer accordingly.
 
+This function is bilingual (German/English) and obeys the setting of the floating point separator.
+
 
 
 ### Question Variables
@@ -43,3 +45,8 @@ Use this in both branches of the node.
 ### Example: TM1 09 05
 
 ![image](https://user-images.githubusercontent.com/12987918/168266963-2aac2c0d-94aa-4195-a858-4da1ee283b57.png)
+
+English version, decimal separator set to komma. Note that the text "M für x/L" is generated outside the feedback function.
+
+<img width="177" alt="image" src="https://github.com/user-attachments/assets/bf88e789-4f51-4a79-97d1-e5338059e673" />
+
