@@ -1,9 +1,11 @@
+For a systematic introduction see [[FBD Example Question]].
+
 ### Authoring steps
 
 - prepare an interactive meclib question according to [[MecLib Question Setup]] in interactive mode.
 - for debugging purposes keep the input fields unhidden.
 - set up the meclib control list `initdata` as shown below.
-- in the preview, compose the correct solution and transfer the result to another set of variables `tansdata` and `tans` much like `initdata` and `init`. Use `tans` as model answer for the `objects` input field. This allows you to generate the correct answer in the preview.
+- in the STACK question preview, compose the correct solution and transfer the result (contents of the `objects` input field) to another set of variables `tansdata` and `tans` much like `initdata` and `init`. Use `tans` as model answer for the `objects` input field. This allows you to generate the correct answer in the preview.
 - Add PRTs as required. Use the specific feedback functions.
 
 ### Force and Moment Generators
