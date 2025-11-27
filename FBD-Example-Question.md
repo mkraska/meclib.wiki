@@ -1,5 +1,7 @@
 This example is the base for a 6 hr workshop.
 
+[Tryout in our Demo Moodle Course](https://extmoodle.th-brandenburg.de/mod/quiz/view.php?id=8193)
+
 We create a question with the following features:
 - Interactive Editor for the free body diagram (FBD)
 - Input of sums of forces and moment about an interactively selected point. Check of consistency with the FBD
