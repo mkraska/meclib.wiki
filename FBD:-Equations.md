@@ -11,7 +11,7 @@ The model answer is generated from the model answer system sketch.
 
 ### Question variables
 
-Add the extraction of the sums from the system sketch. Note that this is only required for the question preview button "Model answer". For assessment of the equations, the reference answer is dynamically generated from the actual free body diagram.
+Add the extraction of the sums from the system sketch. Note that this is only required for the question preview button "Fill in correct responses". For assessment of the equations, the reference answer is dynamically generated from the actual free body diagram.
 
 ```
 GG: sum_xyM(tansdata,tansnames,tansnames[i_P],a);
