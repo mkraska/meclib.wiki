@@ -11,7 +11,7 @@ The model answer is generated from the model answer system sketch.
 
 ### Question variables
 
-Add the extraction of the sums from the system sketch. 
+Add the extraction of the sums from the system sketch. Note that this is only required for the question preview button "Model answer". For assessment of the equations, the reference answer is dynamically generated from the actual free body diagram.
 
 ```
 GG: sum_xyM(tansdata,tansnames,tansnames[i_P],a);
@@ -51,6 +51,9 @@ Geben Sie die Summe der Kräfte in \\\(x\\\)- und \\\(y\\\)-Richtung sowie die S
 - Set format of the feedback texts to HTML
 
 **Feedback variables**
+
+Here we generate the reference answer (TAns) from the actual state of the system sketch (the free body diagram).
+
 ```
 obj: stackjson_parse(objects);
 GG: sum_xyM(obj,names,names[i_P],a);
