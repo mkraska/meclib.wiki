@@ -50,3 +50,16 @@ If you want to enable the sync in a legacy question, then just add the following
 
     var decsep = {#stackfltsep#};
 
+# Multilingual syntax hints
+
+**Question variables**
+
+Here you define the hint using castext and language blocks.
+
+    hintf: castext("[[lang code='de']]Vorfaktor[[/lang]][[lang code='other']]prefactor[[/lang]]");
+
+**Input**
+
+In the syntax hint field, inject the hint:
+
+    {@hintf@}
