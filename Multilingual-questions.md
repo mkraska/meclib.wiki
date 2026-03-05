@@ -56,7 +56,7 @@ If you want to enable the sync in a legacy question, then just add the following
 
 Here you define the hint using castext and language blocks.
 
-    hintf: castext("[[lang code='de']]Vorfaktor[[/lang]][[lang code='other']]prefactor[[/lang]]");
+    hintf: castext("[[lang code='de']]Vorfaktor[[/lang]][[lang code='en,other']]prefactor[[/lang]]");
 
 **Input**
 
