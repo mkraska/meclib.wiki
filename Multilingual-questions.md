@@ -57,9 +57,11 @@ If you want to enable the sync in a legacy question, then just add the following
 Here you define the hint using castext and language blocks.
 
     hintf: castext("[[lang code='de']]Vorfaktor[[/lang]][[lang code='en,other']]prefactor[[/lang]]");
+    h_number: castext("[[lang code='de']]Zahl[[/lang]][[lang code='en,other']]number[[/lang]]");
 
 **Input**
 
 In the syntax hint field, inject the hint:
 
     {@hintf@}
+    {@h_number@}
