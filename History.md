@@ -1,3 +1,7 @@
+2026 03 07
+- Make multilingual string constants in feedback functions local (for `fb_value.mac`)
+- Add constants for multilingual syntax hints [[Multilingual questions]]
+
 2025 05 13
 - Bilingual and separator-aware version of `fb_spline()` [[Values and Slope of Splines]]
 
