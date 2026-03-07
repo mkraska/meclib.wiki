@@ -1,3 +1,23 @@
+# AI-Prompts for translations
+
+Using multilang2 mechanism:
+
+```
+Translate the following to english using the syntax {mlang de}Deutscher text{mlang}{mlang en}English text{mlang}
+```
+
+Using the `[[lang]]` block in STACK (we are using ' instead of " for use in `castext("....")`)
+
+```
+Translate the following to english using the syntax [[lang code='de']]Deutscher text[[/lang]][[lang code="en,other"]]English text[[/lang]]
+```
+Once you did translations and want to switch syntax, it is sufficient to say:
+
+```
+Use [[lang]] syntax
+Use {mlang} syntax
+```
+
 # Multilingual text blocks
 
 ```
@@ -18,7 +38,7 @@
 </ul>
 </details>
 [[/lang]]
-[[lang code="other"]]
+[[lang code="en,other"]]
 <details><summary><strong>Hints for interactive input</strong></summary>
 <ul>
   <li>Activate/de-activate objects: double click </li>
