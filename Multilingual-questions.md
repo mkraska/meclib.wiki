@@ -9,7 +9,8 @@ Translate the following to english using the syntax {mlang de}Deutscher text{mla
 Using the `[[lang]]` block in STACK (we are using ' instead of " for use in `castext("....")`)
 
 ```
-Translate the following to english using the syntax [[lang code='de']]Deutscher text[[/lang]][[lang code="en,other"]]English text[[/lang]]
+Translate the following to english using the syntax [[lang code='de']]Deutscher text[[/lang]]
+[[lang code="en,other"]]English text[[/lang]]
 ```
 Once you did translations and want to switch syntax, it is sufficient to say:
 
