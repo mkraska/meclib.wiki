@@ -54,16 +54,22 @@ If you want to enable the sync in a legacy question, then just add the following
 
 **Question variables**
 
-Here you define the hint using castext and language blocks.
+Meclib provides definitions for multilingual syntax hints:
 
-    h_number: castext("[[lang code='de']]Zahl[[/lang]][[lang code='en,other']]number[[/lang]]");
-    h_unit: castext("[[lang code='de']]Zahl mit Einheit[[/lang]][[lang code='en,other']]number with unit[[/lang]]");
-    h_alg: castext("[[lang code='de']]Ausdruck[[/lang]][[lang code='en,other']]expression[[/lang]]");
+    meclib_h_number: castext("[[lang code='de']]Zahl[[/lang]][[lang code='en,other']]number[[/lang]]");
+    meclib_h_unit: castext("[[lang code='de']]Zahl mit Einheit[[/lang]][[lang code='en,other']]number with unit[[/lang]]");
+    meclib_h_alg: castext("[[lang code='de']]Ausdruck[[/lang]][[lang code='en,other']]expression[[/lang]]");
+
+They are defined in `fb_value.mac`
+
+    stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 
 **Input**
 
 In the syntax hint field, inject the hint:
 
-    {@h_number@}
-    {@h_unit@}
-    {@h_alg@}
+    {@meclib_h_number@}
+    {@meclib_h_unit@}
+    {@meclib_h_alg@}
+
+Tje
