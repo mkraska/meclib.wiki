@@ -32,3 +32,17 @@ This creates the fields **Input: S_FA** and **PRT: FA**
   - SAns: `S_FA` (can be guessed from the name of the PRT)
   - TAns: `FA` (can be guessed from the name of the PRT)
 
+## Compact Feedback
+
+Set the feedback style in the PRTs to `compact`. This avoids spurious line breaks and saves space (important for long multi-input questions).
+
+Don't use any HTML blocks like `<p>, <div>, <ol>, <ul>` in the feedback text, otherwise the text will go outside the light yellow feedback background and can easily be missed by the student.
+
+If such structures are required, then use `standard` feedback. This, however will use the text from the question options for correct, partially correct and incorrect. 
+
+To display the symbols as in compact feedback, replace the texts in the question options by
+
+```
+<span class="correct"><span style="font-size: 1.5em; color:green;"><i class="fa fa-check"></i></span></span>
+<span class="incorrect"><span style="font-size: 1.5em; color:red;"><i class="fa fa-times"></i></span></span>
+``` 
