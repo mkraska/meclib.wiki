@@ -93,4 +93,8 @@ In the syntax hint field, inject the hint:
     {@meclib_h_unit@}
     {@meclib_h_alg@}
 
-Tje
+# Multilingual Feedback
+
+Note that the standard feedback texts as defined in the question options are not language sensitive (they seem to be set upon system installation).
+
+If your PRTs use the `standard` format (as opposed to `compact`), then replace the standard texts in the question options by symbols as explained in [[Style Guide for Questions in Engineering Mechanics]]
