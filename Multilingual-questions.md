@@ -3,7 +3,9 @@
 Using multilang2 mechanism:
 
 ```
-Translate the following to english using the syntax {mlang de}Deutscher text{mlang}{mlang en}English text{mlang}
+Translate the following to english using the syntax {mlang de}Deutscher text{mlang}{mlang en}English text{mlang}.
+Show the result as code.
+
 ```
 
 Using the `[[lang]]` block in STACK (we are using ' instead of " for use in `castext("....")`)
