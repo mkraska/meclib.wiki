@@ -1,4 +1,3 @@
-**Due to a Github bug pages with quotes in their name are currently unavailable** [bug report](https://github.com/orgs/community/discussions/188603)
 
 - Public Demo Moodle Course
      - [[Demo Moodle Course]] at Brandenburg University of Applied Sciences
