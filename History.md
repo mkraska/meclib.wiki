@@ -1,3 +1,7 @@
+2026 04 08
+- Update jsfiddle link in wiki (still with limitations)
+- Fix #58 (text field size in [["momentGen"]] and [["forceGen"]])
+
 2026 03 07
 - Make multilingual string constants in feedback functions local (for `fb_value.mac`)
 - Add constants for multilingual syntax hints [[Multilingual questions]]
