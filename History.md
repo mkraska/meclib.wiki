@@ -1,3 +1,6 @@
+2026 04 09
+- Fix [#57](https://github.com/mkraska/meclib/issues/57), was due to buggy version comparison
+
 2026 04 08
 - Update jsfiddle link in wiki (still with limitations)
 - Fix [#58](https://github.com/mkraska/meclib/issues/58) (text field size in [["momentGen"]] and [["forceGen"]])
