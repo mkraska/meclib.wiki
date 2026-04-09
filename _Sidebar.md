@@ -5,7 +5,7 @@ In order to try code snippets in jsfiddle,
 2. follow the link for the JSXGraph version you want to try
 3. Replace the code in the HTML section (contents of `<p id="init">`) with the content of the clipboard
 
-- [jsfiddle with JSXGraph (current) and Meclib 2026 04 08](https://jsfiddle.net/qfoyenj9/1/)
+- [jsfiddle with JSXGraph (current) and Meclib 2026 04 09](https://jsfiddle.net/cqb4051p/)
 
 The remaining jsfiddle pages don't seem to work any more (as of 04/26)
 
