@@ -1,3 +1,6 @@
+2026 09 22
+- Fix [#63](https://github.com/mkraska/meclib/issues/63), Infobox not displayed for points with children, due to a temporary regression in JSXGraph 1.12.1 and 1.12.2
+
 2026 04 09
 - Fix [#57](https://github.com/mkraska/meclib/issues/57), was due to buggy version comparison
 
