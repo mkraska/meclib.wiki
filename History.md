@@ -1,3 +1,6 @@
+2026 09 26
+- Add [["contact"]] object for free body diagrams
+
 2026 09 22
 - Fix [#63](https://github.com/mkraska/meclib/issues/63), Infobox not displayed for points with children, due to a temporary regression in JSXGraph 1.12.1 and 1.12.2
 
