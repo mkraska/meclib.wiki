@@ -17,6 +17,7 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[MatchByParallel()]] Reduce reactions in `names` to those who are parallel to the support
 
 
+- [[Feedback for "contact"]]
 - [[Feedback for "fix1"]]
 - [[Feedback for "fix12"]]
 - [[Feedback for "fix123"]]
