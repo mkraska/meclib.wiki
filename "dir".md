@@ -12,7 +12,7 @@ small arrow with label (indication of coordinate axes).
   The live angle is written back into the object's own `angle` field, so it can be read via
   `direction()` on the Maxima side. Not meant to be toggled after creation.
 
-You can give [[Feedback for "dir"]] as a direction for summing up forces.
+You can give [[Feedback for "dir"]] to give feedback on what forces have components along the specified direction.
 
 ![image](https://user-images.githubusercontent.com/12987918/183075589-04e2787b-2124-471c-9a0c-59e2b0de138d.png)
 
