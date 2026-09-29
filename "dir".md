@@ -14,6 +14,8 @@ small arrow with label (indication of coordinate axes).
 
 You can give [[Feedback for "dir"]] to give feedback on what forces have components along the specified direction.
 
+See [[Sums of Forces and Moments]] to extract the sum of forces along the direction indicated by `"dir"`.
+
 ![image](https://user-images.githubusercontent.com/12987918/183075589-04e2787b-2124-471c-9a0c-59e2b0de138d.png)
 
 ```
