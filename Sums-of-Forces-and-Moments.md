@@ -1,4 +1,4 @@
-Extraction of sums of forces and moments from MecLib images. 
+### Sum of of forces and moments along the standard coordinate axes
 
 `[fx,fy,m]: sum_xyM(obj,names,rp,lu)` Returns the sums of forces `fx`, `fy` and moments `m` about reference point `rp` using length unit `lu`.
 - `objects` Input field with object list
@@ -6,10 +6,18 @@ Extraction of sums of forces and moments from MecLib images.
 - `rp` coordinates of the reference point in grid units `[x,y]`
 - `lu` symbolic length unit
 
-Currently the sum of forces in x and y direction and the sum of moments about a given reference point are handled.
-The reference point can be input by the [["crosshair"]] object or given in the task description.
+### Sum of forces along a custom direction
 
-TBD: Let the user select the direction for summing up the forces. This could be done by two interactive [["disp"]] objects, possibly with a helper point perpendicular to the direction, much like the [["line"]] object used in constructing centers of rotation.
+Use the [["dir"]] object to let the user specify custom coordinate directions for sums of forces.
+
+### `sum_dir(o, n, d)`
+- `o` list of objects
+- `n` names field
+- `d` direction vector, e.g. `direction(o[i_dir])`
+
+Returns the sum of all [["force"]] objects in `o`, projected onto direction `d`, as a symbolic
+linear combination of their names `n[i]` — this is the grading target for an equation of equilibrium
+in a student-chosen direction. 
 
 ### Question Variables
 
