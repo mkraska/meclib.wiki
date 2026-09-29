@@ -1,3 +1,12 @@
+2026 09 29
+- Add `active` option to [["dir"]] object for choosing a coordinate direction; new `sum_dir()`, `contributor()`,
+  and [[Feedback for "dir"]] (`fb_dir()`)
+- `fb_coeffs()`/`fb_vars()` gained a coefficient tolerance parameter, filtering out numerically
+  negligible terms before checking for missing/spurious variables
+- New `deg2rad()` in `fb_value.mac` for grading answers that use the `deg` unit symbolically
+- [[Feedback for "contact"]]: dropped the quotes around the referenced object's name in the
+  "not deactivated" message
+
 2026 09 26
 - Add [["contact"]] object for free body diagrams
 
