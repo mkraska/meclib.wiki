@@ -1,4 +1,4 @@
-`[ "dir", "name", [x,y], angle, offset, length]`
+`[ "dir", "name", [x,y], angle, offset, length, state]`
 
 
 small arrow with label (indication of coordinate axes). 
@@ -7,7 +7,10 @@ small arrow with label (indication of coordinate axes).
 - `angle` arrow direction, counter-clockwise from x-axis, in °. 
 - `offset` (optional, defaults to 10 pixels) distance from arrow to text anchor point in pixels. If `offset` < 0, then the label is placed at the tail of the arrow, otherwise at the head.
 - `length` (optional, defaults to equivalent of 24 pixels), in standard grid units 
-
+- `state` (optional, default: `"locked"`) can be set to `"active"`, then the tip point becomes
+  movable (the base point stays fixed) so the student can drag out a direction interactively.
+  The live angle is written back into the object's own `angle` field, so it can be read via
+  `direction()` on the Maxima side. Not meant to be toggled after creation.
 ![image](https://user-images.githubusercontent.com/12987918/183075589-04e2787b-2124-471c-9a0c-59e2b0de138d.png)
 
 ```
