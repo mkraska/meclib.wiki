@@ -11,6 +11,9 @@ small arrow with label (indication of coordinate axes).
   movable (the base point stays fixed) so the student can drag out a direction interactively.
   The live angle is written back into the object's own `angle` field, so it can be read via
   `direction()` on the Maxima side. Not meant to be toggled after creation.
+
+You can give [[Feedback for "dir"]] as a direction for summing up forces.
+
 ![image](https://user-images.githubusercontent.com/12987918/183075589-04e2787b-2124-471c-9a0c-59e2b0de138d.png)
 
 ```
