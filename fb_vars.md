@@ -4,7 +4,7 @@ Checks for missing and spurious vars by comparing the lists of variables in `tan
 
 If `tans` is zero, then no feedback is given.
 
-`fb_vars(sans, tans, vars, label)` Returns the text to be displayed for feedback.
+`fb_vars(sans, tans, vars, label, tol)` Returns the text to be displayed for feedback.
 
 `fb_varsOK(sans, tans, vars, label)` Returns the test result (true/false). Note that this also returns true if the test is not done because `tans` is zero.
 
@@ -12,6 +12,13 @@ If `tans` is zero, then no feedback is given.
 - `tans` teacher's answer (usually the same as in the PRT node)
 - `vars` (optional) list with vars, for which a check of coefficient is made. If not needed but you want a label, set it to `[]`
 - `label` (optional) Text to preceed the feedback text. Only used if there is actual feedback text (you won't get just the label with nothing to follow).
+- `tol` (optional, default 0) coefficient tolerance. With a positive value, a variable whose
+  (linear) coefficient in `sans`/`tans` does not exceed `tol` in absolute value is ignored when
+  checking for missing/spurious variables - protects against a variable being falsely flagged as
+  missing or extra due to pure floating-point noise (e.g. a coefficient that should be exactly
+  zero coming out as 1e-13 instead). Only meaningful for a variable that appears linearly; one
+  that only appears nonlinearly should be passed as its own sub-expression instead (e.g. `a^2`,
+  `sin(alpha)`).
 
 Returns a `castext()` expression in case anything is to say, otherwise returns an empty string `""`
 
@@ -51,6 +58,10 @@ If you don't want a label and don't want to check the coefficients:
 If you want to check the coefficients of all variables:
 
     {@fb_vars(sans, tans, listofvars(tans))@}`
+
+If you want to ignore numerically negligible coefficients:
+
+    {@fb_vars(sans, tans, listofvars(tans), "", 0.05)@}
 
 Feedback for vector components in a matrix answer test. Labels are provided to specify to which component the feedback applies.
 
