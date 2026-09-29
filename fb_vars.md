@@ -6,7 +6,7 @@ If `tans` is zero, then no feedback is given.
 
 `fb_vars(sans, tans, vars, label, tol)` Returns the text to be displayed for feedback.
 
-`fb_varsOK(sans, tans, vars, label)` Returns the test result (true/false). Note that this also returns true if the test is not done because `tans` is zero.
+`fb_varsOK(sans, tans, vars, label, tol)` Returns the test result (true/false). Note that this also returns true if the test is not done because `tans` is zero.
 
 - `sans` student's answer (usually the same as in the PRT node)
 - `tans` teacher's answer (usually the same as in the PRT node)
