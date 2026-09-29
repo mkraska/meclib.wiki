@@ -17,3 +17,9 @@ the same normalized projection `sum_dir` itself uses.
 Wraps `contributor()` into the usual `[text, flag]` shape. `flag` is always `true` — this is
 formative only, with no grading effect. `desc` is a phrase like `"in 1-Richtung"`, appended at
 the end of the sentence, kept language/direction-agnostic.
+
+### Usage (Feedback variables)
+
+```
+obj: stackjson_parse(objects);
+[text, ok]: fb_dir(obj, names, i_dir1, 0.05, "in 1-Richtung");```
