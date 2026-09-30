@@ -61,7 +61,7 @@ If you want to check the coefficients of all variables:
 
 If you want to ignore numerically negligible coefficients:
 
-    {@fb_vars(sans, tans, listofvars(tans), "", 0.05)@}
+    {@fb_vars(sans, tans, listofvars(tans), "", 0.005)@}
 
 Feedback for vector components in a matrix answer test. Labels are provided to specify to which component the feedback applies.
 
