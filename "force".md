@@ -31,3 +31,8 @@ In these cases, parallelity checks may fail due to supposed misalignment. A reme
  [ "force", "F_4", [2, 2], [2,3], 10, "dotted" ]
 ]
 ```
+
+### Relevant Feedback Functions
+
+- [[fb_force()]] checks for name, direction and point of application
+- [[fb_name()]]
