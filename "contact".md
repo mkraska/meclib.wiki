@@ -4,7 +4,7 @@ Point-type support representing a frictionless contact between the sketched body
 
 - `"name"` label, typeset in MathJax math mode (may be empty)
 - `[x, y]` contact point
-- `[dx, dy]` normal direction vector (need not be normalized); the tangent is perpendicular to it
+- `[dx, dy]` normal direction vector (**outward**, need not be normalized); the tangent is perpendicular to it
 - `targetRef` name (string) or 1-based index (integer) of the object that this contact replaces once cut away
 - `lineLength` (optional, default `1`) length of the gray cross indicating normal/tangent snap directions
 - `visible` (optional, default `true`) whether the gray cross is ever drawn; it is only shown while the referenced object is deactivated
