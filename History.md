@@ -3,7 +3,7 @@
 2026 10 07
 - `fb_fix13_names()`: removed a dead check on an unassigned variable (no H/V/x/y naming check for fix13, which has exactly one reaction force); wording of the "single letter" message aligned with `fb_fix1_name()`
 - `fb_unit()`: added the missing `&nbsp;` to four English messages (too large, too small, sign, mantissa)
-- `fb_coeffs()`: removed a double gap between the variable name and the coefficient feedback; new wiki page [[fb_coeffs]]
+- `fb_coeffs()`: removed a double gap between the variable name and the coefficient feedback; new wiki page [[fb_coeffs()]]
 - `fb_q()`: relative magnitude check now uses the absolute relative error, so too large values are detected as well
 - `fb_fix1()`, `fb_fix12()`, `fb_fix123()`, `fb_fix13()`: removed a double space in the "not deactivated" message
 - Offline regression tests for the Maxima feedback functions (`Maxima/tests/`), see `Maxima/tests/README.md`
