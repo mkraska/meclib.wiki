@@ -1,3 +1,38 @@
+### Uncommitted
+
+2026 10 06
+- Internationalization (`[[lang]]`) completed for the remaining Group-2 feedback functions (`fb_fix13`, `fb_fix13_names`, `fb_force_hvxy`)
+- Restructured all internationalized free-body-diagram feedback functions (`fb_name`, `fb_force`, `fb_force_hvxy`, `fb_fix1`, `fb_fix12`, `fb_fix12_name`, `fb_fix123`, `fb_fix123_name`, `fb_fix13`, `fb_fix13_names`, `fb_unidir`, `fb_contact`) to a "split-parts" architecture: every language-specific text fragment is a named local variable declared once at block entry; dynamic values are plain-concatenated at the point of use instead of being rebuilt per call
+- Settled convention: developer-facing diagnostic messages (question-authoring errors, not student mistakes) stay English, inline, unhoisted
+- Fixed inconsistency in `fb_contact()`'s unresolved-`targetRef` message (was German/unwrapped, now English, matching the above)
+
+### Dev Branch
+
+2026 10 05
+- `fb_force()`: signature extended for a unit-tagged `toldist` (grid-scaled distance tolerance)
+- `fb_name()`: made more robust — new optional `[opt]` parameter to silence the "no match" message; name comparison now normalizes CAS symbols vs. strings before comparing
+- `fb_contact()`: add a compression/tension sign check (a contact can only push, never pull)
+
+2026 10 04
+- `fb_force()`: added a line-of-action distance tolerance (plain number or unit-tagged `[tol,"unit"]`); multi-name LaTeX rendering and `castext()` formatting fixes
+- Add `fb_force()`: general-purpose check for a single active force not tied to a support/contact index (direction + line-of-action-through-a-point check)
+
+2026 10 03
+- `fb_contact()` / `fb_resolve_ref()`: `targetRef` may now be a list, so one contact can cut away several environment objects at once (e.g. two wall segments meeting at a corner)
+
+2026 09 30
+- Adjust the formatting of result strings in `fb_system()` and `fb_reactions()`
+- Fix the error handling in `fb_unit()`
+- Avoid unintended units activation in `fb_unit()`
+- Fixed problem in `fb_coeffs()` and make it bilingual
+- Extend `fb_dir()` and add `fb_reaction_name()`
+- Adjust the signature of `fb_varsOK()` to match `fb_vars()`
+
+### Main Branch
+
+2026 09 29
+- Adjust a feedback string in `fb_contact()`
+
 2026 09 29
 - Add `active` option to [["dir"]] object for choosing a coordinate direction; new `sum_dir()`, `contributor()`,
   and [[Feedback for "dir"]] (`fb_dir()`)
