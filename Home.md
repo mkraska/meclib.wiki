@@ -36,6 +36,7 @@
 - MecLib Development
     - [[History]]
     - [[Test examples]]
+    - [[Offline Maxima Tests]]  
     - [[Updating Meclib]]
     - [[JSXGraph samples]] Arrow types
     - [[Unit checks]]
