@@ -1,6 +1,6 @@
 `text: checksign(expr, var, refsign, text)`
 
-This procedure is meant for analytical expressions `expr` where you want to check if the coefficient for some variable `var` is correct. An example is the sign of forces in an equllibrium condition. The method consists in testing the derivative of `expr` with respect to `var`. If it is zero, then the variable probably is missing. Then the response is 
+(obsolete) This procedure is meant for analytical expressions `expr` where you want to check if the coefficient for some variable `var` is correct. An example is the sign of forces in an equllibrium condition. The method consists in testing the derivative of `expr` with respect to `var`. If it is zero, then the variable probably is missing. Then the response is 
 
 Are you sure that `var` doesn't matter here?
 
