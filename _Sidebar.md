@@ -1,5 +1,10 @@
 ## Tryout Space
 
+Note: The jsfiddle based tryout is not supported any more.
+
+For tryout use the [[Meclib Workbench]]. It requires a local clone of this repository and a local Maxima installation. The workbench includes a rich editor for STACK questions with fast preview including CAStext and Mathjax rendering.
+
+
 In order to try code snippets in jsfiddle, 
 1. copy the code from the wiki page to the clipboard
 2. follow the link for the JSXGraph version you want to try
