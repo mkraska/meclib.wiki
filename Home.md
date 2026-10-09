@@ -12,6 +12,7 @@
      + [[Interactive Diagrams with Background Images]] (Generic JSXGraph, in german)
      + [[Moving objects by scripts]]
 - Question authoring
+    - [[Meclib Workbench]] Author and test STACK questions with or without Meclib scenes locally on your computer
     - [[My first Meclib question]] Tutorial for a simple question with interactive input (center of gravity of a triangle)
     - [[FBD Example Question]] Tutorial for a STACK question with interactive free body diagram editor, input of equillibrium conditions and support reactions
     - [[Spline Example Question]] Tutorial for a STACK question with interactive graph editor using the [["spline"]] object
