@@ -10,7 +10,7 @@ Circle with centerpoint, point on perimeter or radius, angle for dimension. The 
 - `[xp,yp]` point on perimeter (alternative to specification of radius)
 - `radius` radius
 - `angle` (optional, default: `0` ) angular position of the radial dimension glyph (arrow with label). If negative, the arrow is inside the circle, otherwise it is outside.
-- `state` (optionl, default: `"locked"`) state, can be set to 
+- `state` (optional, default: `"SHOW"`; the legacy value `"locked"` looks like `"SHOW"` but is not counted as shown by `fb_system()`), can be set to 
   - `"show"` initally activated, can be deactivated by doubleclick
   - `"hide"` initally deactivated, can be activated by doubleclick
   - `"HIDE"` locked in deactivated state
