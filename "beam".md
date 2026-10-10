@@ -6,7 +6,7 @@ Rectangle with black border and light gray filling. The rectangle essentially is
 - `""` or `"<color1>","<color2>"` colors for the gradient filling. If empty, the default light gray filling is used. The gradient is tried to be in lateral direction if possible (only horizontal or vertical gradients are possible)
 - `[x1, y1], [x2, y2]` start and end point. Multiple pairs of start and end points can be specified.
 - `r` radius (half width) of the beam
-- `state` (default: `"locked"`) `"hide"` or `"show"`. If missing, object can't be switched interactively.
+- `state` (optional, default: `"SHOW"`) `"show"` or `"hide"` (can be switched by double click), or `"SHOW"` or `"HIDE"` (locked in that state). The legacy value `"locked"` is still accepted and looks like `"SHOW"`, but feedback functions such as `fb_system()` only count `"SHOW"`/`"show"` as shown; use `"SHOW"` instead.
 
 ### Examples
 
