@@ -6,7 +6,7 @@ fixed bearing with label, horizontal base line for angle = 0
 - `"name"` label, typeset in MathJax math mode.
 - `[x, y]` pivot point
 - `angle `angle counter-clockwise from horizontal direction, in °
-- `state` (optional, default: `"locked"`) `"hide"` or `"show"`. If missing, object can't be switched interactively.
+- `state` (optional, default: `"SHOW"`) `"show"` or `"hide"` (can be switched by double click), or `"SHOW"` or `"HIDE"` (locked in that state). The legacy value `"locked"` is still accepted and looks like `"SHOW"`, but feedback functions such as `fb_system()` only count `"SHOW"`/`"show"` as shown; use `"SHOW"` instead.
 
 See [[Feedback for "fix12"]] for feedback functions in free body diagrams.
 
