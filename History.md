@@ -4,10 +4,7 @@
 
 2026 10 11
 - [["line2p"]]: control points no longer stick to intersections that depend on the line itself (questions that add such intersections to `targets`, see [[Dynamic intersection of two "line2p" obbjects]]); while a control point is dragged, those elements are neither attractors nor snap points
-- Regression test scenes can simulate drags (`drags` field in `tests/scenes`), new scene `line2p_intersections`
-- [[Meclib Workbench]]: 
-
-2026 10 11
+- Regression test scenes can simulate drags (`drags` field in `tests/scenes`), new scene `line2p_intersections` 
 - New matrix feedback functions [[fb_unit_matrix()]] and [[fb_vars_matrix()]] in `fb_value.mac`: element-wise check of vector and matrix answers, feedback only for wrong elements, with labels (x-component, Row 1 column 2, or own labels like `['x_A, 'y_A]`); see [[Matrix Feedback]] and [[Matrix input]] (question text as a table row with label, input, unit and validation)
 - `fb_system()`: system elements must be shown and environment elements must not be shown; feedback text starts with `<br>` like the other feedback functions
 - [["q"]]: missing angle (`phi`) in the state data defaults to 0
