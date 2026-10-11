@@ -1,4 +1,26 @@
-### Uncommitted
+### Dev Branch
+
+### Main Branch
+
+2026 10 11
+- [["line2p"]]: control points no longer stick to intersections that depend on the line itself (questions that add such intersections to `targets`, see [[Dynamic intersection of two "line2p" obbjects]]); while a control point is dragged, those elements are neither attractors nor snap points
+- Regression test scenes can simulate drags (`drags` field in `tests/scenes`), new scene `line2p_intersections`
+- [[Meclib Workbench]]: 
+
+2026 10 11
+- New matrix feedback functions [[fb_unit_matrix()]] and [[fb_vars_matrix()]] in `fb_value.mac`: element-wise check of vector and matrix answers, feedback only for wrong elements, with labels (x-component, Row 1 column 2, or own labels like `['x_A, 'y_A]`); see [[Matrix Feedback]] and [[Matrix input]] (question text as a table row with label, input, unit and validation)
+- `fb_system()`: system elements must be shown and environment elements must not be shown; feedback text starts with `<br>` like the other feedback functions
+- [["q"]]: missing angle (`phi`) in the state data defaults to 0
+- [[Meclib Workbench]]:
+  - input dialog for vector/matrix inputs (numbers or expressions) creating input, PRT and table row
+  - PRT editor (nodes, feedback variables, add/delete nodes and PRTs) with the node tree in the preview column, taken branches highlighted after Check
+  - Undo/Redo, kept in `.workbench-history` next to the question file
+  - inputs and PRTs sorted by their position in the question text
+  - new review rules: math delimiters in Markdown (`\\\(` recommended), old matrix feedback, unused embedded files (shown with the option to delete them)
+  - embedded images in the preview, section navigation buttons, split of multi-question files into one file per question in category folders
+  - review rule for missing `;` at line ends of Maxima code
+  - split files contain no category entry, so they can be imported as a new version
+- Offline tests for `fb_name()`, `fb_spline()`, `fb_system()` and the matrix functions ([[Offline Maxima Tests]]); object scenes for supports, loads, bodies and annotations
 
 2026 10 07
 - `fb_fix13_names()`: removed a dead check on an unassigned variable (no H/V/x/y naming check for fix13, which has exactly one reaction force); wording of the "single letter" message aligned with `fb_fix1_name()`
@@ -15,10 +37,6 @@
 - Restructured all internationalized free-body-diagram feedback functions (`fb_name`, `fb_force`, `fb_force_hvxy`, `fb_fix1`, `fb_fix12`, `fb_fix12_name`, `fb_fix123`, `fb_fix123_name`, `fb_fix13`, `fb_fix13_names`, `fb_unidir`, `fb_contact`) to a "split-parts" architecture: every language-specific text fragment is a named local variable declared once at block entry; dynamic values are plain-concatenated at the point of use instead of being rebuilt per call
 - Settled convention: developer-facing diagnostic messages (question-authoring errors, not student mistakes) stay English, inline, unhoisted
 - Fixed inconsistency in `fb_contact()`'s unresolved-`targetRef` message (was German/unwrapped, now English, matching the above)
-
-
-
-### Dev Branch
 
 2026 10 05
 - `fb_force()`: signature extended for a unit-tagged `toldist` (grid-scaled distance tolerance)
@@ -39,8 +57,6 @@
 - Fixed problem in `fb_coeffs()` and make it bilingual
 - Extend `fb_dir()` and add `fb_reaction_name()`
 - Adjust the signature of `fb_varsOK()` to match `fb_vars()`
-
-### Main Branch
 
 2026 09 29
 - Adjust a feedback string in `fb_contact()`
