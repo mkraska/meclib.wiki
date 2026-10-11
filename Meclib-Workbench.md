@@ -31,7 +31,7 @@ Paste an object list (`initdata`), choose the meclib.js version (local working c
 ### Questions
 
 - **Files:** add your question folders (folder dialog or pasted path), drop Moodle XML files onto the page, create new files and questions from the meclib template, duplicate questions, save single questions as new files, split multi-question files.
-- **Editor:** question variables and texts with syntax highlighting (Maxima, castext, JSXGraph), inputs table, question options, text snippets (e.g. the `[[jsxgraph]]` block, operating hints for free-body diagrams), and a dialog that creates an input together with a matching PRT (number with unit, number, expression) using the meclib feedback functions.
+- **Editor:** question variables and texts with syntax highlighting (Maxima, castext, JSXGraph), inputs table, question options, potential response trees (with a graph of each tree and undo/redo of all changes), text snippets (e.g. the `[[jsxgraph]]` block, operating hints for free-body diagrams), and a dialog that creates an input together with a matching PRT (number with unit, number, expression) using the meclib feedback functions.
 - **Preview:** the question as students see it, with working graphics, German/English, decimal point or comma, and simplification on/off. **Model answers** fills in the model answers, **Check** evaluates the PRTs with the current answers and shows feedback, score, penalty and answer notes.
 - **Review:** checks the question against the conventions for meclib questions (style guide, wiki pages of the feedback functions) and offers fixes with a preview, to be accepted or rejected per item — useful when updating older questions. Rejected proposals are recorded in the internal question description.
 - **Saving:** every change is written into the XML file after a short pause (with a `.bak` copy of the file as it was when opened). Import the file into Moodle with *Import → Moodle XML* or *Import as new version*.
@@ -52,4 +52,4 @@ The regression scenes of meclib (`tests/scenes/`): run all cases, compare the ac
 
 ## Limitations
 
-The workbench approximates STACK closely, but not completely: STACK's input validation is not reproduced, answer test messages appear as message keys, and `[[jsxgraph]]` blocks inside PRT feedback are not rendered. Editing of PRTs is planned; for now they are shown read only. Check the final question in Moodle before using it with students.
+The workbench approximates STACK closely, but not completely: STACK's input validation is not reproduced, answer test messages appear as message keys, and `[[jsxgraph]]` blocks inside PRT feedback are not rendered. Check the final question in Moodle before using it with students.
