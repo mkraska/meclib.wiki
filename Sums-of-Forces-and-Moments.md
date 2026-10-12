@@ -6,6 +6,23 @@
 - `rp` coordinates of the reference point in grid units `[x,y]`
 - `lu` symbolic length unit
 
+### `sumF(obj, names, d, options)` and `sumM(obj, names, rp, lu, options)`
+
+- `sumF` sum of all forces projected onto the direction `d`: a vector such as `[1,0]`, or the index of a [["dir"]] object whose direction is taken
+- `sumM` sum of the moments of all forces and moments about the point `rp` (sketch coordinates, e.g. `names[i_P]` of a [["crosshair"]]), counterclockwise positive, with the length unit `lu`
+- `options` (optional) list of options `name = value`:
+  - `contacts` indices of [["contact"]] objects. A force found at one of them (normal or tangential, with the tolerance of [[Feedback for "contact"]]) gets the exact normal or tangent direction of the contact, with the sense of the drawn arrow, and the contact point as point of application. Drawn arrows snap to 0.1 grid units and are only roughly along the contact, so without this option a correct equation such as `N_B*sin(alpha)` may not match `7/sqrt(149)*N_B`. Give the direction of the contact with exact numbers, e.g. `[-2, -3]`.
+  - `at` (`sumM`) list of `[k, r]`: load `k` acts at point `r`, given in length units (like `rp*lu`), e.g. a centre of gravity that depends on symbols of the problem: `at = [[i_G, pA*a + rS]]`.
+
+Without options the directions of the arrows (rounded to 0.1) and the points of the sketch are used. `sum_xyM()` returns `[sumF(..., [1,0]), sumF(..., [0,1]), sumM(...)]` and takes the same options; it is kept for existing questions.
+
+The sums are the references for [[fb_EE()]]:
+
+```
+obj: stackjson_parse(objects);
+[textGGx, okGGx]: fb_EE(S_GGx, sumF(obj, names, [1,0], [contacts = [i_A, i_B]]), [subst = [alpha = atan(yB/xA)], kind = "x"]);
+```
+
 ### Sum of forces along a custom direction
 
 Use the [["dir"]] object to let the user specify custom coordinate directions for sums of forces.
