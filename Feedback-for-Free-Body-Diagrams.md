@@ -12,10 +12,15 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 - [[direction()]] Identify the direction of objects, e.g. for parallelity check
 - [[moment_of_force()]] Moment of a [["force"]] object about a given point
 - [[parallelp()]] Check if two directional objects are parallel
+- [[fb_fbd()]] Generic checks of a free-body diagram in one call: system boundaries, names (missing, taken, the same at several supports), number of forces and moments
+- [[fb_objects()]] Read the objects input (fast replacement of `stackjson_parse(objects)`)
+- [[fb_EE()]] Feedback on equations of equilibrium against the sums of the student's free-body diagram
 - [[fb_force()]] Check name, direction and line of action of a force
 - [[fb_name()]] Check if the name of an object is in a given list.
 - [[fb_reactions()]] Check the number of reaction forces and reaction moments.
 - [[fb_system()]] Check of activation/deactivation of elements.
+- [[fb_unique_names()]] Check that the reactions at several supports have different names.
+- [[fb_contact_reactions()]] Names of the normal and the friction force at a contact, for reference solutions with the student's names.
 - [[MatchByParallel()]] Reduce reactions in `names` to those who are parallel to the support
 
 
@@ -33,33 +38,7 @@ These functions are defined in [fb_fbd.mac](https://raw.githubusercontent.com/mk
 
 ### Duplicate Names
 
-This is a temporary state of a function which finds duplicate names,
-- `names` contents of the input field 
-- `res` list of reserved names (perhaps used for external loads)
-- `user` list of indices of supports (where reactions can appear)
-
-```
-fb_duplicates(%_names, %_res, %_user):=block( 
-  [%_loi: [], %_unames, %_tmp: [], %_dup: [], %_i, %_n],
-  /* user supplied names */
-  for %_i in %_user do (
-    if listp(%_names[%_i]) then %_loi: append(%_loi, %_names[%_i])
-  ),
-  return([%_loi, true]),
-  %_unames: map(lambda([%_i], names[%_i]), %_loi),
-  /* check for duplicates */
-  for %_n in %_unames do (
-    if member(%_n,%_tmp) 
-      then %_dup: append(%_dup, [%_n]) 
-      else %_tmp: append(%_tmp, [%_n])
-  ),
-  if not emptyp(%_dup) then return([castext("Der Name \\({@%_dup[1]@}\\) tritt mehrfach auf."), false]),
-  ["", true]
-);
-
-```
-
-
+[[fb_unique_names()]] checks that the reactions at a list of supports all have different names, e.g. when two contacts accept the same name `N`. Other loads are not compared.
 
 ### Attached Forces and Moments
 
