@@ -1,5 +1,25 @@
 ### Dev Branch
 
+2026 10 12
+- [[Meclib Workbench]]: 
+  - MathJax 3.2.2 (default of Moodle 5) can be chosen for the graphics
+  - syntax help in the code editors (signatures, argument descriptions, wiki/STACK documentation links, autocomplete, castext snippets, closing brackets), built by `build_help.py` from code, wiki and STACK documentation
+  - the preview keeps the answers after an edit and checks again, **Restart** clears them
+  - each PRT sees only its own feedback variables (as in STACK)
+  - profiling: The messages show where Maxima spends the time
+  - side bars beside editor and preview with the buttons of the column and its sections (side set in the bar's `⋯` menu, which also holds the editor settings)
+- [["contact"]]: default length of the gray cross is 3 grid units (was 1)
+- [[Feedback for "contact"]]: forces at the contact with other names are commented as probable reactions (normal, tangential, or with their angle), unless listed in the new optional argument `ignoreNames`; wrong directions are reported with their angle
+- [["forceGen"]], [["momentGen"]]: no load is created while the name field is empty; the field is outlined in red instead
+- New function [[fb_objects()]]: reads the objects input like `stackjson_parse(objects)`, about 60 times faster (0.02 s instead of 1.2 s for 25 objects, in every PRT)
+- New feedback function [[fb_EE()]]: one equation of equilibrium against the sums of the student's free-body diagram (sign of the sum, names, terms; empty if right)
+- [[Sums of Forces and Moments]]: new `sumF()` (sum of forces in a direction, also of a [["dir"]] object) and `sumM()` (moments about a point) with the options `contacts` (forces at contacts with the exact direction of the contact and the contact point) and `at` (symbolic point of application, e.g. a centre of gravity); `sum_xyM()` uses them and is kept for existing questions
+- New feedback function [[fb_fbd()]]: the checks of a free-body diagram that do not depend on a single support (system boundaries, names: missing, taken by given loads or reserved symbols, the same at several supports, form; number of drawn forces and moments)
+- New function [[fb_contact_reactions()]]: names of the normal and the friction force the student drew at a contact, to build reference equations with the student's names
+- New feedback function [[fb_unique_names()]]: reactions at several supports must have different names (replaces the unfinished draft `fb_duplicates()` on [[Feedback for Free Body Diagrams]])
+- Offline Maxima tests use the newest STACK version in `config/stack/`, as the workbench does; new wiki page [[Testing a new STACK version]]
+
+
 ### Main Branch
 
 2026 10 11
