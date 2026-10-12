@@ -1,4 +1,4 @@
-`[ "angle", "name", [xc, yc], [xs,ys], radius, angle ] `
+`[ "angle1", "name", [xc, yc], [xs,ys], radius, angle ] `
 
 angular dimension consisting of two radial lines, arc with a single arrow and label. 
 
@@ -23,4 +23,3 @@ See also [["angle"]] and [["angle2"]] for versions with no or two arrows.
   ["dim", "r", [2,-2],[2.6,-2],-0.6 ]
 ]
 ```
-

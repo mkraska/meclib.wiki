@@ -7,7 +7,7 @@
 - `tol` relative tolerance, as for [[fb_unit]], e.g. `0.005`
 - `labels` (optional) names of the elements in the feedback, see below
 
-[[Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_value.mac)](https://github.com/mkraska/meclib/blob/main/Maxima/fb_value.mac)
+[Source](https://github.com/mkraska/meclib/blob/main/Maxima/fb_value.mac)
 
 `fb_unit_matrix()` checks every element of a matrix (or vector) answer with [[fb_unit]] and collects the messages. Each element with a message gets a line of its own, starting with its label; correct elements are not mentioned. The texts are bilingual (German and English).
 

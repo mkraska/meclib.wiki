@@ -1,4 +1,4 @@
-`[ "springt", "name", [x1, y1], [x2,y2], r, lf, (n (, off)) ]` 
+`[ "springt", "name", [x1, y1], [x2,y2], r, lf, n, off ]` 
 
 symbol for a tensile spring
 - `"name"` label, typeset in MathJax math mode
