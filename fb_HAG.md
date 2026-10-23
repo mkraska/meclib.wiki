@@ -2,27 +2,26 @@
 
 `fb_HAG(H, A, G)`
 
-- `H` hypothenuse
-- `A`, `G` kathetes
+- `H` hypotenuse
+- `A`, `G` legs (Katheten)
 
-Returns a string with feedback text, to be displayed in a feedback branch, where the variables have been checked already using [[fb_vars]].
-The values are displayed using `float()` and any stars `*` are replaced by small spaces. It is not recommended to have more than one symbolic variable in the expressions. This variable must have a declared sign (e.g. `assume(a>0)`).
+Part of `fb_value.mac`:
 
 ```
-fb_HAG(%_H, %_A, %_G):=block([fpprintprec:3,txt:""],
-    if %_H <= max(%_G, %_A) then txt: sconcat(
-            " Die Hypotenuse (\\(", float(%_H), 
-            "\\)) muss gr&ouml;&szlig;er als die gr&ouml;&szlig;te der beiden Katheten (\\(",
-             float(%_A), ", ", float(%_G),"\\)) sein."),
-    if %_H >= %_G+%_A then txt: sconcat(
-            " Die Hypotenuse (\\(", float(%_H), 
-            "\\)) muss kleiner als die Summe der beiden Katheten (\\(",
-             float(%_A), "+", float(%_G),"=",float(%_G+%_A),"\\)) sein."),
-   ssubst("\\,", "*", txt)
-);
+stack_include("https://raw.githubusercontent.com/mkraska/meclib/main/Maxima/fb_value.mac");
 ```
 
-### PRT Node
+Returns a feedback text for a feedback branch, after the variables have been checked with [[fb_vars]]:
+
+- the hypotenuse is not longer than the longer leg: "The hypotenuse (1.41·a) must be longer than the longer of the two legs (3·a and 2.24·a)."
+- the hypotenuse is not shorter than the sum of the legs: "The hypotenuse (7·a) must be shorter than the sum of the two legs (3·a + 2.24·a = 5.24·a)."
+- otherwise `""`.
+
+The texts are in German and English (see [[Multilingual questions]]). The values are shown as formulas with 3 significant figures and with the decimal separator of the question (`1,41·a` with the decimal comma). It is not recommended to have more than one symbolic variable in the expressions. This variable must have a declared sign (e.g. `assume(a>0)`), otherwise the comparisons cannot be decided.
+
+Older questions define their own copy of `fb_HAG()` in the question variables. That copy writes the numbers with a decimal point regardless of the question's setting. The [[Meclib Workbench]] review offers to delete it and include `fb_value.mac` instead.
+
+### PRT node
 
 If you don't need the result of the test elsewhere, then you just put the function call where you want the feedback.
 
