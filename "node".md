@@ -3,7 +3,7 @@
 
 
 Node (small white circle, typically indicates hinge point) with label. 
-- `"name"` label text, typeset in MathJax math mode.
+- `"name"` label text, typeset in MathJax math mode (see [[Labels and names]]).
 - `[x,y]` center point
 - `off` (optional, default: 10 pixel) offset of label text anchor from center point
 - `color` (optional, default: fillcolor white, labelcolor black) set the color for label and fill

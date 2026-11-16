@@ -2,7 +2,7 @@
 
 
 small red arrow with label (indication of displacement). Same as [[dir]], except for the color.
-- `"name"` label, typeset in MathJax math mode
+- `"name"` label, typeset in MathJax math mode (see [[Labels and names]])
 - `[x,y]` start point
 - `angle` arrow direction, counter-clockwise from x-axis, in °. 
 - `offset` (optional, defaults to 10 pixels) distance from arrow to text anchor point in pixels. If `offset` < 0, then the label is placed at the tail of the arrow, otherwise at the head.
@@ -21,4 +21,3 @@ small red arrow with label (indication of displacement). Same as [[dir]], except
   [ "disp", "name", [-2,1], 45, -10, 2]
 ]
 ```
-

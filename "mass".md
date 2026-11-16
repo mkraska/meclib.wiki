@@ -3,7 +3,7 @@
 
 
 black filled circle with label
-- `"name"` label, typeset in MathJax math mode
+- `"name"` label, typeset in MathJax math mode (see [[Labels and names]])
 - `[x1, y1]` center position 
 - `r` (optional, default: 4 pixel) radius of the circle in pixel
 - `off` (optional, default: 11 pixel) distance to text anchor of the label, in pixel

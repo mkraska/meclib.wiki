@@ -2,7 +2,7 @@
 
 angular dimension consisting of two radial lines, arc with two arrows and label. 
 
-- `"name"` label text, typeset in MathJax math mode
+- `"name"` label text, typeset in MathJax math mode (see [[Labels and names]])
 - `[xc, yc]` center point
 - `[xs,ys]` end point of radial baseline 
 - `radius` radius of the arc
@@ -23,6 +23,3 @@ See also [["angle"]] and [["angle1"]] for versions with no or just one arrow.
   ["dim", "r", [2,-2],[2.6,-2],-0.6 ]
 ]
 ```
-
-
-

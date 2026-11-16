@@ -3,7 +3,7 @@
 
 angular dimension consisting of two radial lines, arc and label
 
-- `"name"` label text, typeset in MathJax math mode
+- `"name"` label text, typeset in MathJax math mode (see [[Labels and names]])
 - `[xc, yc]` center point
 - `[xs,ys]` end point of radial base line 
 - `radius` radius of the arc

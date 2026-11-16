@@ -4,6 +4,7 @@
 - Use of Meclib (with graphics)
      + [[MecLib Question Setup]]
      + [[List of Objects]]
+     + [[Labels and names]] how object names are typeset (Greek letters, accents, subscripts)
      + [[Moving and Switching Objects]]
      + [[Diagrams with scaling and crosshair]]
      + [[Interactive Diagrams with "spline"]]
@@ -46,4 +47,3 @@
     - [[STACK integration]]
 - JSXGraph outside STACK
     - [[JSXGraph filter]]
-

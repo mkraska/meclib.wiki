@@ -4,7 +4,7 @@
 
 
 Interactive moment generator. It consists of an input field for the label and a moment prototype, which can be dragged to produce new moments. Moments can be deleted by dragging one of their control points outside of the canvas.
-- `"name"` initial value for the label input field.
+- `"name"` initial value for the label input field. The name typed by the students is brought into the form base, accent, subscript (`M1` → `M_1`, `phi_ddot Theta` → `phiddot Theta`) and typeset as described in [[Labels and names]].
 - `[x,y]` anchor point of the input field (left, vertically centered)
 
 The input field automatically corrects non-valid names (in terms of STACK). Example: `Fax` -> `F_ax`. 

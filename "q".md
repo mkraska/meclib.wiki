@@ -2,7 +2,7 @@
 
 
 Line load.
-- `"q1","q2"` labels, in latex math mode.
+- `"q1","q2"` labels, in latex math mode (see [[Labels and names]]).
 - `[x1, y1]` start point
 - `[x2, y2]` end point
 - `q1, q2` height values

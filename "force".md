@@ -7,7 +7,7 @@
 force vector (blue arrow with blue label). In the active version, the vector has two control point for interactive modification. Dragging the arrow translates the object, dragging the tail or head point changes direction and length. 
 
 Doubleclick on the arrow deletes an active force vector. 
-- `"name"` label, typeset in MathJax math mode (stars `*` are replaced by small spaces `\;`). For input to STACK, spaces are converted to stars.
+- `"name"` label, typeset in MathJax math mode (see [[Labels and names]]). For input to STACK, spaces are converted to stars.
 - `[x1, y1], [x2,y2]` start and end point 
 - `offset` (optional, default: 10 pixel) distance from start/end point to label text anchor in pixel. if `offset` is negative, the label is drawn at the tail, if positiv or not given the label is at the head of the arrow.
 - `state` (optional, default: `"locked"`) can be set to 

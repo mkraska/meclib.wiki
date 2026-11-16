@@ -2,7 +2,7 @@
 
 
 
-- `"name"` initial value for the label input field.
+- `"name"` initial value for the label input field. The name typed by the students is brought into the form base, accent, subscript (`F1` → `F_1`, `F_hat` → `Fhat`, `x_ddot m` → `xddot m`) and typeset as described in [[Labels and names]].
 - `[x,y]` position of the upper left border of the label input field.
 
 see also: [["force"]]

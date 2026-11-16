@@ -5,7 +5,7 @@ Interactivity legend:
 - "Delete": object can be deleted by double-click (if active)
 - "Generate": object can generate [["force"]] or [["moment"]] objects by dragging sample objects with the mouse.
 
-Return value: only relevant for interactive input
+Return value: only relevant for interactive input. How names are typeset as labels: [[Labels and names]]
 
 The input for the images in the table are found [here](https://github.com/mkraska/meclib/wiki/Test-examples#overview-of-objects)
 
@@ -45,4 +45,3 @@ The input for the images in the table are found [here](https://github.com/mkrask
 | [["springc"]]   | Switch   | "show" or list of load indices if hidden             |![image](https://user-images.githubusercontent.com/12987918/184488450-84547a5e-6449-430c-a213-14b1026e93fb.png) |
  | [["springt"]]   | Switch    | "show" or list of load indices if hidden              | ![image](https://user-images.githubusercontent.com/12987918/184488681-e67fce42-c2f1-4b30-8a31-621b3353c9dd.png)| 
 | [["wall"]]      | Switch    | "show" or list of load indices if hidden              |![image](https://user-images.githubusercontent.com/12987918/184488914-08e82ffa-d4f4-4718-8a14-ea27f60e4d91.png) | 
-

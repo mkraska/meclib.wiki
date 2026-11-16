@@ -2,7 +2,7 @@
 
 
 small arrow with label (indication of coordinate axes). 
-- `"name"` label, typeset in MathJax math mode
+- `"name"` label, typeset in MathJax math mode (see [[Labels and names]])
 - `[x,y]` start point
 - `angle` arrow direction, counter-clockwise from x-axis, in °. 
 - `offset` (optional, defaults to 10 pixels) distance from arrow to text anchor point in pixels. If `offset` < 0, then the label is placed at the tail of the arrow, otherwise at the head.
@@ -31,4 +31,3 @@ See [[Sums of Forces and Moments]] to extract the sum of forces along the direct
   [ "label", "offset &gt; 0", [-0.5,2.2]]
 ]
 ```
-
